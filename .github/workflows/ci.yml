@@ -1,10 +1,13 @@
 # Tests on .NET 10 and 11 incl. the DAVE interop tests against Davey, the voice sample, and the NuGet packages as an
-# artifact. The live tests need a bot token and are not run here.
+# artifact. release.yml runs it before publishing. The live tests need a bot token and are not run here.
 name: CI
 
 on:
   push:
+    # Tags run it through release.yml
+    branches: ['**']
   pull_request:
+  workflow_call:
 
 permissions:
   contents: read

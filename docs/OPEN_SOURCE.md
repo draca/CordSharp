@@ -183,7 +183,10 @@ await receiver.Commands.UpdateDiscord();
 - Done (2026-12-11): MIT (`CordSharp/LICENSE`, author draca); package metadata in `CordSharp/CordSharp.Package.props`
   (version 0.1.0-preview.1, exact-version dependencies between the four packages, README, XML docs, symbols, SourceLink);
   User-Agent `DiscordBot (https://github.com/draca/CordSharp, <version>)`; CI in `.github/workflows/cordsharp.yml` (tests on
-  .NET 10 and 11 incl. Davey interop, sample build, packages as artifact). Publishing to nuget.org is not set up.
+  .NET 10 and 11 incl. Davey interop, sample build, packages as artifact).
+- Done (2026-12-13): publishing. `.github/workflows/release.yml` runs on a tag `v<Version>`: CI tests, a check that the
+  tag matches `<Version>`, then pushes the four packages with symbols to nuget.org (Trusted Publishing, no stored API
+  key) and makes a GitHub release. See "Releasing" in the README.
 - SourceLink and the package's commit point at the repository the packages are built in: right once they are built
   in `github.com/draca/CordSharp`.
 - A separate repository (`git subtree split` keeps the history) or the same one with the bot consuming the package.

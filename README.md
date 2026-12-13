@@ -69,6 +69,19 @@ cd tests/CordSharp.Tests/Interop && npm ci   # optional: Davey for the DAVE inte
 | `samples/VoiceSample` | Join, play a tone, record each speaker. |
 | `docs/` | `MISSING_FEATURES.md` (gaps against API v10), `OPEN_SOURCE.md` (release notes and plans). |
 
+## Releasing
+
+1. Set `<Version>` in `src/CordSharp/CordSharp.Package.props` and commit.
+2. `git tag v<Version> && git push origin v<Version>`.
+
+`.github/workflows/release.yml` runs the tests, checks the tag against `<Version>`, pushes all four packages (with
+symbols) to nuget.org and creates a GitHub release; a version with a `-suffix` is a prerelease. It signs in with
+nuget.org Trusted Publishing, set up once:
+
+- nuget.org → Trusted Publishing: a policy for owner `draca`, repository `CordSharp`, workflow `release.yml`,
+  environment `nuget`.
+- GitHub repository secret `NUGET_USER`: the nuget.org user name (not the email).
+
 ## License
 
 MIT
