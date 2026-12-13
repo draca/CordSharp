@@ -1,0 +1,55 @@
+{
+  "test": "Gateway.RequestGuildMembers",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [],
+  "gateway": [
+    {
+      "t": "GUILD_MEMBERS_CHUNK",
+      "s": 7,
+      "op": 0,
+      "d": {
+        "not_found": [],
+        "nonce": "lt1114155416",
+        "members": [
+          {
+            "user": {
+              "username": "user_76f0f21d",
+              "public_flags": 0,
+              "primary_guild": null,
+              "id": "1018540702304626715",
+              "global_name": null,
+              "display_name_styles": null,
+              "display_name": null,
+              "discriminator": "5758",
+              "collectibles": null,
+              "bot": true,
+              "avatar_decoration_data": null,
+              "avatar": null
+            },
+            "roles": [
+              "1571185462650081283"
+            ],
+            "premium_since": null,
+            "pending": false,
+            "nick": null,
+            "mute": false,
+            "joined_at": "2026-11-14T16:30:05.573873+01:00",
+            "flags": 0,
+            "deaf": false,
+            "communication_disabled_until": null,
+            "banner": null,
+            "avatar": null
+          }
+        ],
+        "guild_id": "5351030177824257598",
+        "chunk_index": 0,
+        "chunk_count": 1
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

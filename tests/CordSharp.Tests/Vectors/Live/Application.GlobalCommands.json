@@ -1,0 +1,28 @@
+{
+  "test": "Application.GlobalCommands",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "GET",
+      "path": "/applications/1018540702304626715/commands",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671778.546",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "dd84d9818020c27975c0d5ab4a794d44"
+      },
+      "response": []
+    }
+  ],
+  "gateway": [],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

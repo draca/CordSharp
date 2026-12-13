@@ -1,0 +1,13 @@
+bin/
+obj/
+artifacts/
+node_modules/
+.vs/
+.idea/
+*.user
+*.DotSettings.user
+
+# Live test secrets: bot token, and the salt + known identities that undo the vector anonymization
+tests/CordSharp.LiveTests/livetest.json
+tests/CordSharp.LiveTests/vectors.salt
+tests/CordSharp.LiveTests/vectors.known

@@ -1,0 +1,121 @@
+{
+  "test": "Channels.VoiceChannel",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "bitrate": 64000,
+        "name": "livetest-voice-create",
+        "parent_id": "1571191550632001576",
+        "type": 2,
+        "user_limit": 5
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1990",
+        "X-RateLimit-Reset": "1794758056.964",
+        "X-RateLimit-Reset-After": "86362.603",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "id": "1571191707544985802",
+        "type": 2,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-voice-create",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "bitrate": 64000,
+        "user_limit": 5,
+        "rtc_region": null,
+        "position": 3,
+        "permission_overwrites": [],
+        "nsfw": false,
+        "application_id": null
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "CHANNEL_CREATE",
+      "s": 75,
+      "op": 0,
+      "d": {
+        "version": 1794671694411,
+        "user_limit": 5,
+        "type": 2,
+        "rtc_region": null,
+        "rate_limit_per_user": 0,
+        "position": 3,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-voice-create",
+        "last_message_id": null,
+        "id": "1571191707544985802",
+        "guild_id": "5351030177824257598",
+        "flags": 0,
+        "bitrate": 64000,
+        "application_id": null
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 76,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191707544985802",
+        "reason": "live test",
+        "id": "1571191707544985803",
+        "changes": [
+          {
+            "new_value": "livetest-voice-create",
+            "key": "name"
+          },
+          {
+            "new_value": 2,
+            "key": "type"
+          },
+          {
+            "new_value": 64000,
+            "key": "bitrate"
+          },
+          {
+            "new_value": 5,
+            "key": "user_limit"
+          },
+          {
+            "new_value": [],
+            "key": "permission_overwrites"
+          },
+          {
+            "new_value": false,
+            "key": "nsfw"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 10,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

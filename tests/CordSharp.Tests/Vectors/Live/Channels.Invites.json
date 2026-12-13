@@ -1,0 +1,495 @@
+{
+  "test": "Channels.Invites",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/channels/1571191552057942217/invites",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "max_age": 300,
+        "max_uses": 1,
+        "unique": true
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671695.846",
+        "X-RateLimit-Reset-After": "3.000",
+        "X-RateLimit-Bucket": "b1efb5d172880458c9f9f65482781f7e"
+      },
+      "response": {
+        "type": 0,
+        "code": "5ZU9taU",
+        "inviter": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "max_age": 300,
+        "created_at": "2026-11-14T16:54:52.891867+01:00",
+        "expires_at": "2026-11-14T16:59:52+01:00",
+        "id": "1571191701182226575",
+        "guild": {
+          "id": "5351030177824257598",
+          "name": "Test Guild AE6A",
+          "splash": null,
+          "banner": null,
+          "description": null,
+          "icon": null,
+          "features": [],
+          "verification_level": 0,
+          "vanity_url_code": null,
+          "nsfw_level": 0,
+          "nsfw": false,
+          "premium_subscription_count": 0,
+          "premium_tier": 0
+        },
+        "guild_id": "5351030177824257598",
+        "channel": {
+          "id": "1571191552057942217",
+          "type": 0,
+          "name": "livetest-scratch"
+        },
+        "profile": {
+          "id": "5351030177824257598",
+          "name": "Test Guild AE6A",
+          "icon_hash": null,
+          "member_count": 8,
+          "online_count": 7,
+          "description": null,
+          "banner_hash": null,
+          "game_application_ids": [],
+          "game_activity": {},
+          "tag": null,
+          "badge": 0,
+          "badge_color_primary": "#ff0000",
+          "badge_color_secondary": "#800000",
+          "badge_hash": null,
+          "traits": [],
+          "features": [],
+          "visibility": 2,
+          "custom_banner_hash": null,
+          "premium_subscription_count": 0,
+          "premium_tier": 0
+        },
+        "uses": 0,
+        "max_uses": 1,
+        "temporary": false
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571191552057942217/invites",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671693.144",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "c86a320f19a332b10dcf94d60bf66512"
+      },
+      "response": [
+        {
+          "type": 0,
+          "code": "5ZU9taU",
+          "inviter": {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "max_age": 300,
+          "created_at": "2026-11-14T16:54:52.891+01:00",
+          "expires_at": "2026-11-14T16:59:52+01:00",
+          "id": "1571191701182226575",
+          "guild": {
+            "id": "5351030177824257598",
+            "name": "Test Guild AE6A",
+            "splash": null,
+            "banner": null,
+            "description": null,
+            "icon": null,
+            "features": [],
+            "verification_level": 0,
+            "vanity_url_code": null,
+            "nsfw_level": 0,
+            "nsfw": false,
+            "premium_subscription_count": 0,
+            "premium_tier": 0
+          },
+          "guild_id": "5351030177824257598",
+          "channel": {
+            "id": "1571191552057942217",
+            "type": 0,
+            "name": "livetest-scratch"
+          },
+          "uses": 0,
+          "max_uses": 1,
+          "temporary": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/invites",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671694.369",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "8cd9872137980365e5255a052013828e"
+      },
+      "response": [
+        {
+          "type": 0,
+          "code": "5ZU9taU",
+          "inviter": {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "max_age": 300,
+          "created_at": "2026-11-14T16:54:52.891+01:00",
+          "expires_at": "2026-11-14T16:59:52+01:00",
+          "id": "1571191701182226575",
+          "guild": {
+            "id": "5351030177824257598",
+            "name": "Test Guild AE6A",
+            "splash": null,
+            "banner": null,
+            "description": null,
+            "icon": null,
+            "features": [],
+            "verification_level": 0,
+            "vanity_url_code": null,
+            "nsfw_level": 0,
+            "nsfw": false,
+            "premium_subscription_count": 0,
+            "premium_tier": 0
+          },
+          "guild_id": "5351030177824257598",
+          "channel": {
+            "id": "1571191552057942217",
+            "type": 0,
+            "name": "livetest-scratch"
+          },
+          "uses": 0,
+          "max_uses": 1,
+          "temporary": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/invites/5ZU9taU",
+      "query": "?with_counts=true",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "50",
+        "X-RateLimit-Remaining": "49",
+        "X-RateLimit-Reset": "1794671693.717",
+        "X-RateLimit-Reset-After": "0.100",
+        "X-RateLimit-Bucket": "235631fae458588db988ccfc70ad1aaf"
+      },
+      "response": {
+        "type": 0,
+        "code": "5ZU9taU",
+        "inviter": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "expires_at": "2026-11-14T16:59:52+01:00",
+        "id": "1571191701182226575",
+        "guild": {
+          "id": "5351030177824257598",
+          "name": "Test Guild AE6A",
+          "splash": null,
+          "banner": null,
+          "description": null,
+          "icon": null,
+          "features": [],
+          "verification_level": 0,
+          "vanity_url_code": null,
+          "nsfw_level": 0,
+          "nsfw": false,
+          "premium_subscription_count": 0,
+          "premium_tier": 0
+        },
+        "guild_id": "5351030177824257598",
+        "channel": {
+          "id": "1571191552057942217",
+          "type": 0,
+          "name": "livetest-scratch"
+        },
+        "profile": {
+          "id": "5351030177824257598",
+          "name": "Test Guild AE6A",
+          "icon_hash": null,
+          "member_count": 8,
+          "online_count": 7,
+          "description": null,
+          "banner_hash": null,
+          "game_application_ids": [],
+          "game_activity": {},
+          "tag": null,
+          "badge": 0,
+          "badge_color_primary": "#ff0000",
+          "badge_color_secondary": "#800000",
+          "badge_hash": null,
+          "traits": [],
+          "features": [],
+          "visibility": 2,
+          "custom_banner_hash": null,
+          "premium_subscription_count": 0,
+          "premium_tier": 0
+        },
+        "approximate_member_count": 8,
+        "approximate_presence_count": 7
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/invites/5ZU9taU",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671694.895",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "ce0a605103373c55d2da81548dda9260"
+      },
+      "response": {
+        "type": 0,
+        "code": "5ZU9taU",
+        "inviter": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "expires_at": "2026-11-14T16:59:52+01:00",
+        "id": "1571191701182226575",
+        "guild": {
+          "id": "5351030177824257598",
+          "name": "Test Guild AE6A",
+          "splash": null,
+          "banner": null,
+          "description": null,
+          "icon": null,
+          "features": [],
+          "verification_level": 0,
+          "vanity_url_code": null,
+          "nsfw_level": 0,
+          "nsfw": false,
+          "premium_subscription_count": 0,
+          "premium_tier": 0
+        },
+        "guild_id": "5351030177824257598",
+        "channel": {
+          "id": "1571191552057942217",
+          "type": 0,
+          "name": "livetest-scratch"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/invites/5ZU9taU",
+      "query": "?with_counts=false",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 404,
+      "response_headers": {
+        "X-RateLimit-Limit": "50",
+        "X-RateLimit-Remaining": "49",
+        "X-RateLimit-Reset": "1794671694.263",
+        "X-RateLimit-Reset-After": "0.100",
+        "X-RateLimit-Bucket": "235631fae458588db988ccfc70ad1aaf"
+      },
+      "response": {
+        "message": "Invite is expired.",
+        "code": 50270
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 73,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191701182226575",
+        "reason": "live test",
+        "id": "1571191701182226576",
+        "changes": [
+          {
+            "new_value": "5ZU9taU",
+            "key": "code"
+          },
+          {
+            "new_value": "1571191552057942217",
+            "key": "channel_id"
+          },
+          {
+            "new_value": "1018540702304626715",
+            "key": "inviter_id"
+          },
+          {
+            "new_value": 0,
+            "key": "uses"
+          },
+          {
+            "new_value": 1,
+            "key": "max_uses"
+          },
+          {
+            "new_value": 300,
+            "key": "max_age"
+          },
+          {
+            "new_value": false,
+            "key": "temporary"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 40,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 74,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191701182226575",
+        "reason": "live test",
+        "id": "1571191705523191948",
+        "changes": [
+          {
+            "old_value": "5ZU9taU",
+            "key": "code"
+          },
+          {
+            "old_value": "1571191552057942217",
+            "key": "channel_id"
+          },
+          {
+            "old_value": "1018540702304626715",
+            "key": "inviter_id"
+          },
+          {
+            "old_value": 0,
+            "key": "uses"
+          },
+          {
+            "old_value": 1,
+            "key": "max_uses"
+          },
+          {
+            "old_value": 300,
+            "key": "max_age"
+          },
+          {
+            "old_value": false,
+            "key": "temporary"
+          },
+          {
+            "old_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 42,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

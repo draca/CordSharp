@@ -1,0 +1,506 @@
+{
+  "test": "Interactive.DirectMessageReply",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/channels/1571191669951565885/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "Live test: reply to this DM with anything."
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794672166.960",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "Live test: reply to this DM with anything.",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T17:02:46.009+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571193685578874962",
+        "channel_id": "1571191669951565885",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/channels/1571191552057942217/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "<@5936465347377827257> Reply to the DM the bot just sent you."
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794672167.245",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "<@5936465347377827257> Reply to the DM the bot just sent you.",
+        "mentions": [
+          {
+            "id": "5936465347377827257",
+            "username": "user_2823909d",
+            "avatar": "6531bfed693df9952cee06885073ae57",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_ac843e3c",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          }
+        ],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T17:02:46.333+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571193686937833544",
+        "channel_id": "1571191552057942217",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 289,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T17:02:46.009+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "id": "1571193685578874962",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "Live test: reply to this DM with anything.",
+        "components": [],
+        "channel_type": 1,
+        "channel_id": "1571191669951565885",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": []
+      }
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 290,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T17:02:46.333+01:00",
+        "pinned": false,
+        "mentions": [
+          {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "member": {
+              "roles": [
+                "966751330683215872",
+                "962811149110345798",
+                "1567112411075584141",
+                "921767144277041234",
+                "1400900073155596318"
+              ],
+              "premium_since": null,
+              "pending": false,
+              "nick": null,
+              "mute": false,
+              "joined_at": "2021-11-28T13:35:55.972+01:00",
+              "flags": 0,
+              "deaf": false,
+              "communication_disabled_until": null,
+              "banner": null,
+              "avatar": null
+            },
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          }
+        ],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571193686937833544",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "<@5936465347377827257> Reply to the DM the bot just sent you.",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": null,
+      "s": null,
+      "op": 11,
+      "d": null
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 291,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T17:02:53.307+01:00",
+        "pinned": false,
+        "nonce": "1571193715710492672",
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "966751330683215872",
+            "962811149110345798",
+            "1567112411075584141",
+            "921767144277041234",
+            "1400900073155596318"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2021-11-28T13:35:55.972+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571193716188909611",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "hello5416",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_2823909d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "5936465347377827257",
+          "global_name": "user_ac843e3c",
+          "display_name_styles": null,
+          "discriminator": "0",
+          "collectibles": null,
+          "clan": null,
+          "avatar_decoration_data": null,
+          "avatar": "6531bfed693df9952cee06885073ae57"
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_UPDATE",
+      "s": 292,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T17:02:53.307+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "966751330683215872",
+            "962811149110345798",
+            "1567112411075584141",
+            "921767144277041234",
+            "1400900073155596318"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2021-11-28T13:35:55.972+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571193716188909611",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": "2026-11-14T17:02:59.075982+01:00",
+        "content": "hello",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_2823909d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "5936465347377827257",
+          "global_name": "user_ac843e3c",
+          "display_name_styles": null,
+          "discriminator": "0",
+          "collectibles": null,
+          "clan": null,
+          "avatar_decoration_data": null,
+          "avatar": "6531bfed693df9952cee06885073ae57"
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_DELETE",
+      "s": 293,
+      "op": 0,
+      "d": {
+        "id": "1571193716188909611",
+        "channel_id": "1571191552057942217",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": null,
+      "s": null,
+      "op": 11,
+      "d": null
+    },
+    {
+      "t": "TYPING_START",
+      "s": 294,
+      "op": 0,
+      "d": {
+        "user_id": "5936465347377827257",
+        "timestamp": 1794672213,
+        "channel_id": "1571191669951565885"
+      }
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 295,
+      "op": 0,
+      "d": {
+        "type": 19,
+        "tts": false,
+        "timestamp": "2026-11-14T17:03:34.12+01:00",
+        "referenced_message": {
+          "type": 0,
+          "tts": false,
+          "timestamp": "2026-11-14T17:02:46.009+01:00",
+          "pinned": false,
+          "mentions": [],
+          "mention_roles": [],
+          "mention_everyone": false,
+          "id": "1571193685578874962",
+          "flags": 0,
+          "embeds": [],
+          "edited_timestamp": null,
+          "content": "Live test: reply to this DM with anything.",
+          "components": [],
+          "channel_type": 1,
+          "channel_id": "1571191669951565885",
+          "author": {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "clan": null,
+            "bot": true,
+            "avatar_decoration_data": null,
+            "avatar": null
+          },
+          "attachments": []
+        },
+        "pinned": false,
+        "nonce": "1571193886557077504",
+        "message_reference": {
+          "type": 0,
+          "message_id": "1571193685578874962",
+          "channel_id": "1571191669951565885"
+        },
+        "mentions": [
+          {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "clan": null,
+            "bot": true,
+            "avatar_decoration_data": null,
+            "avatar": null
+          }
+        ],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "id": "1571193887370772632",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "anything",
+        "components": [],
+        "channel_type": 1,
+        "channel_id": "1571191669951565885",
+        "author": {
+          "username": "user_2823909d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "5936465347377827257",
+          "global_name": "user_ac843e3c",
+          "display_name_styles": null,
+          "discriminator": "0",
+          "collectibles": null,
+          "clan": null,
+          "avatar_decoration_data": null,
+          "avatar": "6531bfed693df9952cee06885073ae57"
+        },
+        "attachments": []
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

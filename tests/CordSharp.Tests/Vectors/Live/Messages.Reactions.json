@@ -1,0 +1,490 @@
+{
+  "test": "Messages.Reactions",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/channels/1571191552057942217/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "react here"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671676.648",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "react here",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:54:35.675+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191628969017496",
+        "channel_id": "1571191552057942217",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496/reactions/%F0%9F%91%8D/@me",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671676.190",
+        "X-RateLimit-Reset-After": "0.250",
+        "X-RateLimit-Bucket": "acca06189c86c292e9013a444ec3184d"
+      },
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496/reactions/%F0%9F%91%8D",
+      "query": "?type=0&limit=25",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671681.152",
+        "X-RateLimit-Reset-After": "5.000",
+        "X-RateLimit-Bucket": "b7564769f84fb8727626deb4e6d7e199"
+      },
+      "response": [
+        {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496/reactions/%F0%9F%91%8D/@me",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671676.676",
+        "X-RateLimit-Reset-After": "0.250",
+        "X-RateLimit-Bucket": "acca06189c86c292e9013a444ec3184d"
+      },
+      "response": ""
+    },
+    {
+      "method": "PUT",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496/reactions/%F0%9F%91%8D/@me",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671677.145",
+        "X-RateLimit-Reset-After": "0.250",
+        "X-RateLimit-Bucket": "acca06189c86c292e9013a444ec3184d"
+      },
+      "response": ""
+    },
+    {
+      "method": "PUT",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496/reactions/%E2%9D%A4%EF%B8%8F/@me",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671677.672",
+        "X-RateLimit-Reset-After": "0.250",
+        "X-RateLimit-Bucket": "acca06189c86c292e9013a444ec3184d"
+      },
+      "response": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496/reactions/%F0%9F%91%8D",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671677.929",
+        "X-RateLimit-Reset-After": "0.250",
+        "X-RateLimit-Bucket": "acca06189c86c292e9013a444ec3184d"
+      },
+      "response": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496/reactions",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671678.216",
+        "X-RateLimit-Reset-After": "0.250",
+        "X-RateLimit-Bucket": "acca06189c86c292e9013a444ec3184d"
+      },
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571191552057942217/messages/1571191628969017496",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671679.222",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "d2d6d106b80cab1d648e20868579b3bb"
+      },
+      "response": {
+        "type": 0,
+        "content": "react here",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:54:35.675+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191628969017496",
+        "channel_id": "1571191552057942217",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 31,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:54:35.675+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571191628969017496",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "react here",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_REACTION_ADD",
+      "s": 32,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "type": 0,
+        "message_id": "1571191628969017496",
+        "message_author_id": "1018540702304626715",
+        "member": {
+          "user": {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "display_name": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "bot": true,
+            "avatar_decoration_data": null,
+            "avatar": null
+          },
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "emoji": {
+          "name": "👍",
+          "id": null
+        },
+        "channel_id": "1571191552057942217",
+        "burst": false,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_REACTION_REMOVE",
+      "s": 33,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "type": 0,
+        "message_id": "1571191628969017496",
+        "emoji": {
+          "name": "👍",
+          "id": null
+        },
+        "channel_id": "1571191552057942217",
+        "burst": false,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_REACTION_ADD",
+      "s": 34,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "type": 0,
+        "message_id": "1571191628969017496",
+        "message_author_id": "1018540702304626715",
+        "member": {
+          "user": {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "display_name": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "bot": true,
+            "avatar_decoration_data": null,
+            "avatar": null
+          },
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "emoji": {
+          "name": "👍",
+          "id": null
+        },
+        "channel_id": "1571191552057942217",
+        "burst": false,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_REACTION_ADD",
+      "s": 35,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "type": 0,
+        "message_id": "1571191628969017496",
+        "message_author_id": "1018540702304626715",
+        "member": {
+          "user": {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "display_name": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "bot": true,
+            "avatar_decoration_data": null,
+            "avatar": null
+          },
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "emoji": {
+          "name": "❤️",
+          "id": null
+        },
+        "channel_id": "1571191552057942217",
+        "burst": false,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_REACTION_REMOVE_EMOJI",
+      "s": 36,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "message_id": "1571191628969017496",
+        "emoji": {
+          "name": "👍",
+          "id": null
+        },
+        "channel_id": "1571191552057942217",
+        "burst": false,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_REACTION_REMOVE_ALL",
+      "s": 37,
+      "op": 0,
+      "d": {
+        "message_id": "1571191628969017496",
+        "channel_id": "1571191552057942217",
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

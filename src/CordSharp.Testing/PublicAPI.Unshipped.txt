@@ -1,0 +1,121 @@
+#nullable enable
+const CordSharp.Testing.FakeDiscord.BotId = 1000 -> ulong
+CordSharp.Testing.FakeDiscord
+CordSharp.Testing.FakeDiscordHandler
+CordSharp.Testing.FakeDiscordHandler.Fail(System.Exception? exception = null) -> CordSharp.Testing.FakeDiscordHandler!
+CordSharp.Testing.FakeDiscordHandler.FakeDiscordHandler() -> void
+CordSharp.Testing.FakeDiscordHandler.Requests.get -> System.Collections.Generic.List<CordSharp.Testing.RecordedRequest!>!
+CordSharp.Testing.FakeDiscordHandler.Respond(System.Net.HttpStatusCode status, string! body = "{}", System.Action<System.Net.Http.HttpResponseMessage!>? configure = null) -> CordSharp.Testing.FakeDiscordHandler!
+CordSharp.Testing.FakeDiscordHandler.RespondJson(string! json) -> CordSharp.Testing.FakeDiscordHandler!
+CordSharp.Testing.FakeDiscordHandler.RespondTo(string! path, System.Net.HttpStatusCode status, string! body = "{}") -> CordSharp.Testing.FakeDiscordHandler!
+CordSharp.Testing.RecordedRequest
+CordSharp.Testing.RecordedRequest.<Clone>$() -> CordSharp.Testing.RecordedRequest!
+CordSharp.Testing.RecordedRequest.Authorization.get -> System.Net.Http.Headers.AuthenticationHeaderValue?
+CordSharp.Testing.RecordedRequest.Authorization.init -> void
+CordSharp.Testing.RecordedRequest.Body.get -> string!
+CordSharp.Testing.RecordedRequest.Body.init -> void
+CordSharp.Testing.RecordedRequest.ContentType.get -> System.Net.Http.Headers.MediaTypeHeaderValue?
+CordSharp.Testing.RecordedRequest.ContentType.init -> void
+CordSharp.Testing.RecordedRequest.Deconstruct(out System.Net.Http.HttpMethod! Method, out string! Path, out string! Body, out System.Net.Http.Headers.MediaTypeHeaderValue? ContentType, out System.Net.Http.Headers.AuthenticationHeaderValue? Authorization, out System.Collections.Generic.IReadOnlyDictionary<string!, string!>? Headers) -> void
+CordSharp.Testing.RecordedRequest.Equals(CordSharp.Testing.RecordedRequest? other) -> bool
+CordSharp.Testing.RecordedRequest.Header(string! name) -> string?
+CordSharp.Testing.RecordedRequest.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>?
+CordSharp.Testing.RecordedRequest.Headers.init -> void
+CordSharp.Testing.RecordedRequest.Method.get -> System.Net.Http.HttpMethod!
+CordSharp.Testing.RecordedRequest.Method.init -> void
+CordSharp.Testing.RecordedRequest.Path.get -> string!
+CordSharp.Testing.RecordedRequest.Path.init -> void
+CordSharp.Testing.RecordedRequest.RecordedRequest(System.Net.Http.HttpMethod! Method, string! Path, string! Body, System.Net.Http.Headers.MediaTypeHeaderValue? ContentType, System.Net.Http.Headers.AuthenticationHeaderValue? Authorization, System.Collections.Generic.IReadOnlyDictionary<string!, string!>? Headers = null) -> void
+CordSharp.Testing.RecordingHandler
+CordSharp.Testing.RecordingHandler.Calls.get -> System.Collections.Generic.IReadOnlyList<(string! Name, object? Arg)>!
+CordSharp.Testing.RecordingHandler.RecordingHandler() -> void
+CordSharp.Testing.RecordingHandler.WaitFor(string! name) -> System.Threading.Tasks.Task<object?>!
+CordSharp.Testing.RecordingHandler.WaitFor(string! name, System.Func<object?, bool>! match) -> System.Threading.Tasks.Task<object?>!
+CordSharp.Testing.RecordingLogger
+CordSharp.Testing.RecordingLogger.Lines.get -> System.Collections.Generic.IReadOnlyList<(string! Message, CordSharp.Logging.LogLevel Level)>!
+CordSharp.Testing.RecordingLogger.RecordingLogger() -> void
+CordSharp.Testing.RecordingLogger.WriteLog(string! message, CordSharp.Logging.LogLevel level = CordSharp.Logging.LogLevel.Information) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordedRequest.Equals(object? obj) -> bool
+override CordSharp.Testing.RecordedRequest.GetHashCode() -> int
+override CordSharp.Testing.RecordedRequest.ToString() -> string!
+override CordSharp.Testing.RecordingHandler.ApplicationAuthorized(CordSharp.DiscordTypes.RestTypes.ApplicationAuthorized! authorized) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ApplicationCommandPermissionsUpdated(CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions! permissions) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ApplicationDeauthorized(CordSharp.DiscordTypes.RestTypes.ApplicationDeauthorized! deauthorized) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.AuditLogEntryCreated(CordSharp.DiscordTypes.RestTypes.AuditLogEntry! entry) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.AutoModerationActionExecuted(CordSharp.DiscordTypes.RestTypes.AutoModerationActionExecution! execution) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.AutoModerationRuleCreated(CordSharp.DiscordTypes.RestTypes.AutoModerationRule! rule) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.AutoModerationRuleDeleted(CordSharp.DiscordTypes.RestTypes.AutoModerationRule! rule) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.AutoModerationRuleUpdated(CordSharp.DiscordTypes.RestTypes.AutoModerationRule! rule) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ChannelCreated(CordSharp.DiscordTypes.RestTypes.Channel! channel) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ChannelDeleted(CordSharp.DiscordTypes.RestTypes.Channel! channel) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ChannelPinsUpdated(CordSharp.DiscordTypes.RestTypes.ChannelPinsUpdate! update) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ChannelUpdated(CordSharp.DiscordTypes.RestTypes.Channel! channel) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.EntitlementCreated(CordSharp.DiscordTypes.RestTypes.Entitlement! entitlement) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.EntitlementDeleted(CordSharp.DiscordTypes.RestTypes.Entitlement! entitlement) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.EntitlementUpdated(CordSharp.DiscordTypes.RestTypes.Entitlement! entitlement) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildBanAdded(CordSharp.DiscordTypes.RestTypes.GuildBanEvent! ban) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildBanRemoved(CordSharp.DiscordTypes.RestTypes.GuildBanEvent! ban) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildEmojisUpdated(CordSharp.DiscordTypes.RestTypes.GuildEmojisUpdate! update) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildIntegrationsUpdated(CordSharp.DiscordTypes.RestTypes.GuildChannelEvent! update) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildMembersChunk(CordSharp.DiscordTypes.RestTypes.GuildMembersChunk! chunk) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildMemberUpdated(CordSharp.DiscordTypes.RestTypes.GuildMember! guildMember) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildScheduledEventCancelled(CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent! guildScheduledEvent) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildScheduledEventCreated(CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent! guildScheduledEvent) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildScheduledEventUpdated(CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent! guildScheduledEvent) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildScheduledEventUserAdd(CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser! guildScheduledEventUser) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildScheduledEventUserRemove(CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser! guildScheduledEventUser) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildStickersUpdated(CordSharp.DiscordTypes.RestTypes.GuildStickersUpdate! update) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.GuildUpdated(CordSharp.DiscordTypes.RestTypes.GuildCreate! guild) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.IntegrationCreated(Newtonsoft.Json.Linq.JObject! integration) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.IntegrationDeleted(Newtonsoft.Json.Linq.JObject! integration) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.IntegrationUpdated(Newtonsoft.Json.Linq.JObject! integration) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.InteractionReceived(CordSharp.DiscordTypes.RestTypes.Interaction! interaction) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.InviteCreated(CordSharp.DiscordTypes.RestTypes.InviteEvent! invite) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.InviteDeleted(CordSharp.DiscordTypes.RestTypes.InviteEvent! invite) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.JoinedGuild(CordSharp.DiscordTypes.RestTypes.GuildCreate! guildCreate) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.LeftGuild(CordSharp.DiscordTypes.RestTypes.GuildUnavailable! guildCreate) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.MessageDeleted(CordSharp.DiscordTypes.RestTypes.MessageDelete! messageDelete) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.MessageReceived(CordSharp.DiscordTypes.RestTypes.Message! message) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.MessagesBulkDeleted(CordSharp.DiscordTypes.RestTypes.MessageDeleteBulk! deleted) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.MessageUpdated(CordSharp.DiscordTypes.RestTypes.Message! message) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.PollVoteAdded(CordSharp.DiscordTypes.RestTypes.PollVote! vote) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.PollVoteRemoved(CordSharp.DiscordTypes.RestTypes.PollVote! vote) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.PresenceUpdated(CordSharp.DiscordTypes.RestTypes.PresenceUpdate! presence) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ReactionAdded(CordSharp.DiscordTypes.RestTypes.MessageReactionAdd! messageReactionAdd) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ReactionEmojiCleared(CordSharp.DiscordTypes.RestTypes.MessageReactionClear! clear) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ReactionRemoved(CordSharp.DiscordTypes.RestTypes.MessageReactionRemove! messageReactionRemove) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ReactionsCleared(CordSharp.DiscordTypes.RestTypes.MessageReactionClear! clear) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.Ready() -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.Resumed() -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.RoleCreated(CordSharp.DiscordTypes.RestTypes.RoleUpdate! role) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.RoleDeleted(CordSharp.DiscordTypes.RestTypes.RoleDelete! role) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.RoleUpdated(CordSharp.DiscordTypes.RestTypes.RoleUpdate! role) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.SoundboardSoundCreated(CordSharp.DiscordTypes.RestTypes.SoundboardSound! sound) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.SoundboardSoundDeleted(CordSharp.DiscordTypes.RestTypes.SoundboardSoundDelete! sound) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.SoundboardSounds(CordSharp.DiscordTypes.RestTypes.SoundboardSoundsEvent! sounds) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.SoundboardSoundsUpdated(CordSharp.DiscordTypes.RestTypes.SoundboardSoundsEvent! sounds) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.SoundboardSoundUpdated(CordSharp.DiscordTypes.RestTypes.SoundboardSound! sound) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.StageInstanceCreated(CordSharp.DiscordTypes.RestTypes.StageInstance! stage) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.StageInstanceDeleted(CordSharp.DiscordTypes.RestTypes.StageInstance! stage) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.StageInstanceUpdated(CordSharp.DiscordTypes.RestTypes.StageInstance! stage) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ThreadCreated(CordSharp.DiscordTypes.RestTypes.Channel! thread) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ThreadDeleted(CordSharp.DiscordTypes.RestTypes.Channel! thread) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ThreadListSynced(CordSharp.DiscordTypes.RestTypes.ThreadListSync! sync) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ThreadMembersUpdated(CordSharp.DiscordTypes.RestTypes.ThreadMembersUpdate! update) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ThreadMemberUpdated(CordSharp.DiscordTypes.RestTypes.ThreadMember! member) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.ThreadUpdated(CordSharp.DiscordTypes.RestTypes.Channel! thread) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.TypingStarted(CordSharp.DiscordTypes.RestTypes.TypingStart! typing) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.UnhandledEvent(string! type, string! json) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.UserJoined(CordSharp.DiscordTypes.RestTypes.GuildMember! member) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.UserLeft(CordSharp.DiscordTypes.RestTypes.GuildMember! member) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.UserUpdated(CordSharp.DiscordTypes.RestTypes.User! user) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.UserVoiceStateUpdated(CordSharp.DiscordTypes.RestTypes.VoiceState! old, CordSharp.DiscordTypes.RestTypes.VoiceState! new) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.VoiceChannelEffectSent(CordSharp.DiscordTypes.RestTypes.VoiceChannelEffect! effect) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.VoiceChannelStartTimeUpdated(CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate! update) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.VoiceChannelStatusUpdated(CordSharp.DiscordTypes.RestTypes.VoiceChannelStatusUpdate! update) -> System.Threading.Tasks.Task!
+override CordSharp.Testing.RecordingHandler.WebhooksUpdated(CordSharp.DiscordTypes.RestTypes.GuildChannelEvent! update) -> System.Threading.Tasks.Task!
+static CordSharp.Testing.FakeDiscord.CreateClient(CordSharp.Testing.FakeDiscordHandler? handler = null, CordSharp.Logging.IDiscordLogger? logger = null) -> CordSharp.DiscordClient!
+static CordSharp.Testing.FakeDiscord.Dispatch(CordSharp.DiscordClient! client, string! eventType, string! dataJson, int sequence = 1) -> void
+static CordSharp.Testing.FakeDiscord.Receive(CordSharp.DiscordClient! client, string! packetJson) -> void
+static CordSharp.Testing.RecordedRequest.operator !=(CordSharp.Testing.RecordedRequest? left, CordSharp.Testing.RecordedRequest? right) -> bool
+static CordSharp.Testing.RecordedRequest.operator ==(CordSharp.Testing.RecordedRequest? left, CordSharp.Testing.RecordedRequest? right) -> bool

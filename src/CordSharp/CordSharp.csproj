@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <Import Project="CordSharp.Package.props"/>
+
+    <!-- Discord gateway, REST, interactions and voice state. No native libraries (voice is CordSharp.Voice) and no
+         dependencies on the bot itself. -->
+    <PropertyGroup>
+        <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
+        <AssemblyName>CordSharp</AssemblyName>
+        <RootNamespace>CordSharp</RootNamespace>
+        <Description>A small Discord library for bots: gateway with sharding, REST with rate limits, slash commands, HTTP interactions and webhook events. No native dependencies.</Description>
+        <Platforms>AnyCPU;x64</Platforms>
+        <Nullable>annotations</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <InternalsVisibleTo Include="CordSharp.Tests"/>
+        <InternalsVisibleTo Include="CordSharp.LiveTests"/>
+        <!-- Released together, same version: shares the websocket class and the client's logger -->
+        <InternalsVisibleTo Include="CordSharp.Voice"/>
+        <!-- The fake client is built on the internal constructor and dispatch -->
+        <InternalsVisibleTo Include="CordSharp.Testing"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <!-- Tracks the public API in PublicAPI.*.txt: a change to it shows as RS0016/RS0017 until the files are updated -->
+        <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Newtonsoft.Json" Version="14.0.1-beta2"/>
+    </ItemGroup>
+
+    <!-- For the ILogger adapter (MicrosoftDiscordLogger); the version of each framework, so .NET 10 apps stay on 10 -->
+    <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16"/>
+    </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1"/>
+    </ItemGroup>
+
+</Project>

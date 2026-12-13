@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <Import Project="..\CordSharp\CordSharp.Package.props"/>
+
+    <!-- ASP.NET Core endpoints for CordSharp's DiscordHttpReceiver: the Interactions Endpoint URL and Event Webhooks URL -->
+    <PropertyGroup>
+        <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
+        <AssemblyName>CordSharp.AspNetCore</AssemblyName>
+        <RootNamespace>CordSharp.AspNetCore</RootNamespace>
+        <Description>ASP.NET Core endpoints for CordSharp: Discord interactions and webhook events over HTTP, with signature checks.</Description>
+        <Platforms>AnyCPU;x64</Platforms>
+        <Nullable>annotations</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <FrameworkReference Include="Microsoft.AspNetCore.App"/>
+        <ProjectReference Include="..\CordSharp\CordSharp.csproj"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <!-- Tracks the public API in PublicAPI.*.txt: a change to it shows as RS0016/RS0017 until the files are updated -->
+        <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
+
+</Project>

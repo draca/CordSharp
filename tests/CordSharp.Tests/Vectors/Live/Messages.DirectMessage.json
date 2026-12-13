@@ -1,0 +1,151 @@
+{
+  "test": "Messages.DirectMessage",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/users/@me/channels",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "recipient_id": "5936465347377827257"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "100",
+        "X-RateLimit-Remaining": "99",
+        "X-RateLimit-Reset": "1794671685.425",
+        "X-RateLimit-Reset-After": "0.010",
+        "X-RateLimit-Bucket": "3f1ecb90c49938368145d0f8794b2707"
+      },
+      "response": {
+        "id": "1571191669951565885",
+        "type": 1,
+        "last_message_id": null,
+        "flags": 0,
+        "recipients": [
+          {
+            "id": "5936465347377827257",
+            "username": "user_2823909d",
+            "avatar": "6531bfed693df9952cee06885073ae57",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_ac843e3c",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/channels/1571191669951565885/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "Live test DM from run 1114155416. You can ignore this."
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671687.158",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "Live test DM from run 1114155416. You can ignore this.",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:54:48.47+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191682634883204",
+        "channel_id": "1571191669951565885",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 53,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:54:48.47+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "id": "1571191682634883204",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "Live test DM from run 1114155416. You can ignore this.",
+        "components": [],
+        "channel_type": 1,
+        "channel_id": "1571191669951565885",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": []
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

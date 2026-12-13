@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Live tests for the Discord library: runs every feature against the real Discord API with your own bot token.
+    Not part of `dotnet test`. See README.md for setup.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>CordSharp.LiveTests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CordSharp\CordSharp.csproj" />
+    <ProjectReference Include="..\..\src\CordSharp.Voice\CordSharp.Voice.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="livetest.example.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="livetest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

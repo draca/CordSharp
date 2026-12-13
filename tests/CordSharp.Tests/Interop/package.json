@@ -1,0 +1,9 @@
+{
+  "name": "cordsharp-dave-interop",
+  "private": true,
+  "description": "Davey (an independent Rust DAVE implementation) as the other member in CordSharp's DAVE interop tests",
+  "type": "module",
+  "dependencies": {
+    "@snazzah/davey": "0.2.0"
+  }
+}

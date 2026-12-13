@@ -1,0 +1,584 @@
+{
+  "test": "Threads.PublicThread",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/channels/1571191552057942217/threads",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "archived": null,
+        "auto_archive_duration": 60,
+        "flags": null,
+        "invitable": null,
+        "locked": null,
+        "name": "Test Guild 3E33",
+        "rate_limit_per_user": null,
+        "type": 11
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "50",
+        "X-RateLimit-Remaining": "49",
+        "X-RateLimit-Reset": "1794671994.896",
+        "X-RateLimit-Reset-After": "300.000",
+        "X-RateLimit-Bucket": "7ced0bc5b612b6797114f6ffc4b5fe04"
+      },
+      "response": {
+        "id": "7232371921112728608",
+        "type": 11,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "Test Guild 3E33",
+        "parent_id": "1571191552057942217",
+        "rate_limit_per_user": 0,
+        "bitrate": 64000,
+        "user_limit": 0,
+        "rtc_region": null,
+        "owner_id": "1018540702304626715",
+        "thread_metadata": {
+          "archived": false,
+          "archive_timestamp": "2026-11-14T16:54:54.805+01:00",
+          "auto_archive_duration": 60,
+          "locked": false,
+          "create_timestamp": "2026-11-14T16:54:54.805+01:00"
+        },
+        "message_count": 0,
+        "member_count": 1,
+        "total_message_sent": 0,
+        "member": {
+          "id": "7232371921112728608",
+          "user_id": "1018540702304626715",
+          "join_timestamp": "2026-11-14T16:54:54.95647+01:00",
+          "flags": 1,
+          "muted": false,
+          "mute_config": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/channels/7232371921112728608/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "in a thread"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671696.162",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "in a thread",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:54:55.193+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191710833184869",
+        "channel_id": "7232371921112728608",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "position": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/threads/active",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671695.419",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "5f5b8db6815a142a4586eff9d15a47ea"
+      },
+      "response": {
+        "threads": [
+          {
+            "id": "7232371921112728608",
+            "type": 11,
+            "last_message_id": "1571191710833184869",
+            "flags": 0,
+            "guild_id": "5351030177824257598",
+            "name": "Test Guild 3E33",
+            "parent_id": "1571191552057942217",
+            "rate_limit_per_user": 0,
+            "bitrate": 64000,
+            "user_limit": 0,
+            "rtc_region": null,
+            "owner_id": "1018540702304626715",
+            "thread_metadata": {
+              "archived": false,
+              "archive_timestamp": "2026-11-14T16:54:54.805+01:00",
+              "auto_archive_duration": 60,
+              "locked": false,
+              "create_timestamp": "2026-11-14T16:54:54.805+01:00"
+            },
+            "message_count": 1,
+            "member_count": 1,
+            "total_message_sent": 1
+          }
+        ],
+        "members": [
+          {
+            "id": "7232371921112728608",
+            "user_id": "1018540702304626715",
+            "join_timestamp": "2026-11-14T16:54:54.956+01:00",
+            "flags": 1,
+            "muted": false,
+            "mute_config": null
+          }
+        ],
+        "has_more": false
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/channels/7232371921112728608",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "archived": true
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671711.010",
+        "X-RateLimit-Reset-After": "15.000",
+        "X-RateLimit-Bucket": "9852e1a53c06ffc5a89d65fef85ca4ce"
+      },
+      "response": {
+        "id": "7232371921112728608",
+        "type": 11,
+        "last_message_id": "1571191710833184869",
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "Test Guild 3E33",
+        "parent_id": "1571191552057942217",
+        "rate_limit_per_user": 0,
+        "bitrate": 64000,
+        "user_limit": 0,
+        "rtc_region": null,
+        "owner_id": "1018540702304626715",
+        "thread_metadata": {
+          "archived": true,
+          "archive_timestamp": "2026-11-14T16:54:56.029725+01:00",
+          "auto_archive_duration": 60,
+          "locked": false,
+          "create_timestamp": "2026-11-14T16:54:54.805+01:00"
+        },
+        "message_count": 1,
+        "member_count": 1,
+        "total_message_sent": 1,
+        "member": {
+          "id": "7232371921112728608",
+          "user_id": "1018540702304626715",
+          "join_timestamp": "2026-11-14T16:54:54.956+01:00",
+          "flags": 1,
+          "muted": false,
+          "mute_config": null
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571191552057942217/threads/archived/public",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671696.394",
+        "X-RateLimit-Reset-After": "0.100",
+        "X-RateLimit-Bucket": "f961e1cc7b4c5f98b1ce03a554c46936"
+      },
+      "response": {
+        "threads": [
+          {
+            "id": "7232371921112728608",
+            "type": 11,
+            "last_message_id": "1571191710833184869",
+            "flags": 0,
+            "guild_id": "5351030177824257598",
+            "name": "Test Guild 3E33",
+            "parent_id": "1571191552057942217",
+            "rate_limit_per_user": 0,
+            "bitrate": 64000,
+            "user_limit": 0,
+            "rtc_region": null,
+            "owner_id": "1018540702304626715",
+            "thread_metadata": {
+              "archived": true,
+              "archive_timestamp": "2026-11-14T16:54:56.029+01:00",
+              "auto_archive_duration": 60,
+              "locked": false,
+              "create_timestamp": "2026-11-14T16:54:54.805+01:00"
+            },
+            "message_count": 1,
+            "member_count": 1,
+            "total_message_sent": 1
+          }
+        ],
+        "members": [
+          {
+            "id": "7232371921112728608",
+            "user_id": "1018540702304626715",
+            "join_timestamp": "2026-11-14T16:54:54.956+01:00",
+            "flags": 1,
+            "muted": false,
+            "mute_config": null
+          }
+        ],
+        "has_more": false
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 77,
+      "op": 0,
+      "d": {
+        "type": 18,
+        "tts": false,
+        "timestamp": "2026-11-14T16:54:54.805+01:00",
+        "pinned": false,
+        "message_reference": {
+          "type": 0,
+          "guild_id": "5351030177824257598",
+          "channel_id": "7232371921112728608"
+        },
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "7232371921112728608",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "Test Guild 3E33",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_UPDATE",
+      "s": 78,
+      "op": 0,
+      "d": {
+        "type": 18,
+        "tts": false,
+        "timestamp": "2026-11-14T16:54:54.805+01:00",
+        "pinned": false,
+        "message_reference": {
+          "type": 0,
+          "guild_id": "5351030177824257598",
+          "channel_id": "7232371921112728608"
+        },
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "7232371921112728608",
+        "flags": 32,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "Test Guild 3E33",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "THREAD_CREATE",
+      "s": 79,
+      "op": 0,
+      "d": {
+        "type": 11,
+        "total_message_sent": 0,
+        "thread_metadata": {
+          "locked": false,
+          "create_timestamp": "2026-11-14T16:54:54.805+01:00",
+          "auto_archive_duration": 60,
+          "archived": false,
+          "archive_timestamp": "2026-11-14T16:54:54.805+01:00"
+        },
+        "rate_limit_per_user": 0,
+        "parent_id": "1571191552057942217",
+        "owner_id": "1018540702304626715",
+        "newly_created": true,
+        "name": "Test Guild 3E33",
+        "message_count": 0,
+        "member_count": 1,
+        "last_message_id": null,
+        "id": "7232371921112728608",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "THREAD_MEMBER_UPDATE",
+      "s": 80,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "muted": false,
+        "mute_config": null,
+        "join_timestamp": "2026-11-14T16:54:54.95647+01:00",
+        "id": "7232371921112728608",
+        "guild_id": "5351030177824257598",
+        "flags": 1
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 81,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "7232371921112728608",
+        "id": "1571191709763768372",
+        "changes": [
+          {
+            "new_value": "Test Guild 3E33",
+            "key": "name"
+          },
+          {
+            "new_value": 11,
+            "key": "type"
+          },
+          {
+            "new_value": false,
+            "key": "archived"
+          },
+          {
+            "new_value": false,
+            "key": "locked"
+          },
+          {
+            "new_value": 60,
+            "key": "auto_archive_duration"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 110,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 82,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:54:55.193+01:00",
+        "position": 0,
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571191710833184869",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "in a thread",
+        "components": [],
+        "channel_type": 11,
+        "channel_id": "7232371921112728608",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "THREAD_UPDATE",
+      "s": 83,
+      "op": 0,
+      "d": {
+        "type": 11,
+        "total_message_sent": 1,
+        "thread_metadata": {
+          "locked": false,
+          "create_timestamp": "2026-11-14T16:54:54.805+01:00",
+          "auto_archive_duration": 60,
+          "archived": true,
+          "archive_timestamp": "2026-11-14T16:54:56.029725+01:00"
+        },
+        "rate_limit_per_user": 0,
+        "parent_id": "1571191552057942217",
+        "owner_id": "1018540702304626715",
+        "name": "Test Guild 3E33",
+        "message_count": 1,
+        "member_count": 1,
+        "last_message_id": "1571191710833184869",
+        "id": "7232371921112728608",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 84,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "7232371921112728608",
+        "id": "1571191714386026547",
+        "changes": [
+          {
+            "old_value": false,
+            "new_value": true,
+            "key": "archived"
+          }
+        ],
+        "action_type": 111,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

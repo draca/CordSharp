@@ -1,0 +1,306 @@
+{
+  "test": "Channels.Positions",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-pos-a",
+        "parent_id": "1571191550632001576",
+        "type": 0
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1992",
+        "X-RateLimit-Reset": "1794758056.963",
+        "X-RateLimit-Reset-After": "86365.254",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "id": "1571191696270827674",
+        "type": 0,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-pos-a",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "topic": null,
+        "position": 10,
+        "permission_overwrites": [],
+        "nsfw": false
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-pos-b",
+        "parent_id": "1571191550632001576",
+        "type": 0
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1991",
+        "X-RateLimit-Reset": "1794758056.964",
+        "X-RateLimit-Reset-After": "86364.921",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "id": "1571191698153803986",
+        "type": 0,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-pos-b",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "topic": null,
+        "position": 11,
+        "permission_overwrites": [],
+        "nsfw": false
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": null,
+      "request": [
+        {
+          "id": "1571191696270827674",
+          "position": 11
+        },
+        {
+          "id": "1571191698153803986",
+          "position": 10
+        }
+      ],
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671702.472",
+        "X-RateLimit-Reset-After": "10.000",
+        "X-RateLimit-Bucket": "6e836da6cef38ba2f3dfd8568a4e9631"
+      },
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571191696270827674",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671692.645",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "1fffbf023286f3010f01e4db70df9a2c"
+      },
+      "response": {
+        "id": "1571191696270827674",
+        "type": 0,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-pos-a",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "topic": null,
+        "position": 11,
+        "permission_overwrites": [],
+        "nsfw": false
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "CHANNEL_CREATE",
+      "s": 66,
+      "op": 0,
+      "d": {
+        "version": 1794671691778,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 10,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-pos-a",
+        "last_message_id": null,
+        "id": "1571191696270827674",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 67,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191696270827674",
+        "reason": "live test",
+        "id": "1571191696270827675",
+        "changes": [
+          {
+            "new_value": "livetest-pos-a",
+            "key": "name"
+          },
+          {
+            "new_value": 0,
+            "key": "type"
+          },
+          {
+            "new_value": [],
+            "key": "permission_overwrites"
+          },
+          {
+            "new_value": false,
+            "key": "nsfw"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 10,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "CHANNEL_CREATE",
+      "s": 68,
+      "op": 0,
+      "d": {
+        "version": 1794671692171,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 11,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-pos-b",
+        "last_message_id": null,
+        "id": "1571191698153803986",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 69,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191698153803986",
+        "reason": "live test",
+        "id": "1571191698153803987",
+        "changes": [
+          {
+            "new_value": "livetest-pos-b",
+            "key": "name"
+          },
+          {
+            "new_value": 0,
+            "key": "type"
+          },
+          {
+            "new_value": [],
+            "key": "permission_overwrites"
+          },
+          {
+            "new_value": false,
+            "key": "nsfw"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 10,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "CHANNEL_UPDATE",
+      "s": 70,
+      "op": 0,
+      "d": {
+        "version": 1794671692451,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 11,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-pos-a",
+        "last_message_id": null,
+        "id": "1571191696270827674",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 71,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": null,
+        "options": {
+          "count": "1"
+        },
+        "id": "1571191699307233423",
+        "action_type": 16,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "CHANNEL_UPDATE",
+      "s": 72,
+      "op": 0,
+      "d": {
+        "version": 1794671692471,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 10,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-pos-b",
+        "last_message_id": null,
+        "id": "1571191698153803986",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

@@ -1,0 +1,41 @@
+<Project>
+
+    <!-- NuGet metadata shared by the four CordSharp packages (CordSharp, .Voice, .AspNetCore, .Testing). They reach into
+         each other's internals, so they always ship together with one version. -->
+    <PropertyGroup>
+        <Version>0.1.0-preview.1</Version>
+        <Authors>draca</Authors>
+        <Copyright>Copyright (c) 2026 draca</Copyright>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageProjectUrl>https://github.com/draca/CordSharp</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/draca/CordSharp</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageTags>discord;discord-bot;discord-api;voice;dave;e2ee</PackageTags>
+        <IsPackable>true</IsPackable>
+
+        <!-- XML docs in the package; members without a comment, or with only some parameters described, are not a warning -->
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
+
+        <!-- Debugging into the package: symbols package, SourceLink (built into the SDK), deterministic in CI -->
+        <IncludeSymbols>true</IncludeSymbols>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+        <EmbedUntrackedSources>true</EmbedUntrackedSources>
+        <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="/" Visible="false"/>
+        <None Include="$(MSBuildThisFileDirectory)LICENSE" Pack="true" PackagePath="/" Visible="false"/>
+    </ItemGroup>
+
+    <!-- The packages reach into each other's internals: depend on exactly the same version, not "this or newer" -->
+    <Target Name="CordSharpExactDependencyVersions" AfterTargets="_GetProjectReferenceVersions">
+        <ItemGroup>
+            <_ProjectReferencesWithVersions Update="@(_ProjectReferencesWithVersions)"
+                                            ProjectVersion="[%(_ProjectReferencesWithVersions.ProjectVersion)]"/>
+        </ItemGroup>
+    </Target>
+
+</Project>

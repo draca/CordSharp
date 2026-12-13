@@ -1,0 +1,789 @@
+{
+  "test": "Interactive.ResponseWithResult",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/channels/1571191552057942217/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "<@5936465347377827257> Run `/livetest_1114155416 step:result` (type the value, ignore the suggestions)."
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671929.989",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "<@5936465347377827257> Run `/livetest_1114155416 step:result` (type the value, ignore the suggestions).",
+        "mentions": [
+          {
+            "id": "5936465347377827257",
+            "username": "user_2823909d",
+            "avatar": "6531bfed693df9952cee06885073ae57",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_ac843e3c",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          }
+        ],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:58:49.04+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571192691658719243",
+        "channel_id": "1571191552057942217",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/interactions/1571192748982272082/aW50ZXJhY3Rpb246MTU3MTE5Mjc0ODk4MjI3MjA4MjpnZUtmZFIzMHduNGFHenBvWHFUNk5HWThuYkhJNjFQRGdvSVlIWGltZnEzd3JlcjI1d2UyeE5PZ3BNSWlQRDNhemUxWXhmckZMMTMxalB4Nm9NcGF3ZGdzM3kwMGkyZnFYVUUwc1VlSk91TUVBTWF6V1pBS3hxb3ZOZDlPS3BhMA/callback",
+      "query": "?with_response=true",
+      "audit_log_reason": null,
+      "request": {
+        "data": {
+          "allowed_mentions": {
+            "parse": [
+              "users",
+              "roles"
+            ],
+            "replied_user": true
+          },
+          "content": "Response with result"
+        },
+        "type": 4
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671943.111",
+        "X-RateLimit-Reset-After": "0.200",
+        "X-RateLimit-Bucket": "432f6223265d156004ac81366c5a948f"
+      },
+      "response": {
+        "interaction": {
+          "id": "1571192748982272082",
+          "type": 2,
+          "response_message_id": "1571192750173323306",
+          "response_message_loading": false,
+          "response_message_ephemeral": false,
+          "channel_id": "1571191552057942217",
+          "guild_id": "5351030177824257598"
+        },
+        "resource": {
+          "type": 4,
+          "message": {
+            "type": 20,
+            "content": "Response with result",
+            "mentions": [],
+            "mention_roles": [],
+            "attachments": [],
+            "embeds": [],
+            "timestamp": "2026-11-14T16:59:02.991+01:00",
+            "edited_timestamp": null,
+            "flags": 0,
+            "components": [],
+            "id": "1571192750173323306",
+            "channel_id": "1571191552057942217",
+            "author": {
+              "id": "1018540702304626715",
+              "username": "user_76f0f21d",
+              "avatar": null,
+              "discriminator": "5758",
+              "public_flags": 0,
+              "flags": 0,
+              "bot": true,
+              "banner": null,
+              "accent_color": null,
+              "global_name": null,
+              "avatar_decoration_data": null,
+              "collectibles": null,
+              "display_name_styles": null,
+              "banner_color": null,
+              "clan": null,
+              "primary_guild": null
+            },
+            "pinned": false,
+            "mention_everyone": false,
+            "tts": false,
+            "application_id": "1018540702304626715",
+            "interaction": {
+              "id": "1571192748982272082",
+              "type": 2,
+              "name": "livetest_1114155416",
+              "user": {
+                "id": "5936465347377827257",
+                "username": "user_2823909d",
+                "avatar": "6531bfed693df9952cee06885073ae57",
+                "discriminator": "0",
+                "public_flags": 0,
+                "flags": 0,
+                "banner": null,
+                "accent_color": null,
+                "global_name": "user_ac843e3c",
+                "avatar_decoration_data": null,
+                "collectibles": null,
+                "display_name_styles": null,
+                "banner_color": null,
+                "clan": null,
+                "primary_guild": null
+              }
+            },
+            "nonce": "1571192747195367424",
+            "webhook_id": "1018540702304626715",
+            "interaction_metadata": {
+              "id": "1571192748982272082",
+              "type": 2,
+              "user": {
+                "id": "5936465347377827257",
+                "username": "user_2823909d",
+                "avatar": "6531bfed693df9952cee06885073ae57",
+                "discriminator": "0",
+                "public_flags": 0,
+                "flags": 0,
+                "banner": null,
+                "accent_color": null,
+                "global_name": "user_ac843e3c",
+                "avatar_decoration_data": null,
+                "collectibles": null,
+                "display_name_styles": null,
+                "banner_color": null,
+                "clan": null,
+                "primary_guild": null
+              },
+              "authorizing_integration_owners": {
+                "0": "5351030177824257598"
+              },
+              "name": "livetest_1114155416",
+              "command_type": 1
+            }
+          }
+        }
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 248,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:58:49.04+01:00",
+        "pinned": false,
+        "mentions": [
+          {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "member": {
+              "roles": [
+                "966751330683215872",
+                "962811149110345798",
+                "1567112411075584141",
+                "921767144277041234",
+                "1400900073155596318"
+              ],
+              "premium_since": null,
+              "pending": false,
+              "nick": null,
+              "mute": false,
+              "joined_at": "2021-11-28T13:35:55.972+01:00",
+              "flags": 0,
+              "deaf": false,
+              "communication_disabled_until": null,
+              "banner": null,
+              "avatar": null
+            },
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          }
+        ],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571192691658719243",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "<@5936465347377827257> Run `/livetest_1114155416 step:result` (type the value, ignore the suggestions).",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "INTERACTION_CREATE",
+      "s": 249,
+      "op": 0,
+      "d": {
+        "version": 1,
+        "type": 4,
+        "token": "aW50ZXJhY3Rpb246MTU3MTE5MjcxNzc4OTM2ODM1MDp3WWF3ZkpYRUQxa0JENUtsQmVMUzI1NW9rR3FVT2VaV2RURERyUWt4UXNCT0ZLYVhHM01wSW5Cb1ZFMW5FZGs3NkhOOHdWZGdkTWhBYmw2RloxVUkxcDFXMExBNlRacXJiVkgzaHVaSWZuQkxhUXB4NWwxb2FiNlRnNnljdTRYNQ",
+        "member": {
+          "user": {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          },
+          "unusual_dm_activity_until": null,
+          "roles": [
+            "966751330683215872",
+            "962811149110345798",
+            "1567112411075584141",
+            "921767144277041234",
+            "1400900073155596318"
+          ],
+          "premium_since": null,
+          "permissions": "18014398509481983",
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2021-11-28T13:35:55.972+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "locale": "en-GB",
+        "id": "1571192717789368350",
+        "guild_locale": "en-US",
+        "guild_id": "5351030177824257598",
+        "guild": {
+          "locale": "en-US",
+          "id": "5351030177824257598",
+          "features": [
+            "SOUNDBOARD"
+          ]
+        },
+        "entitlements": [],
+        "entitlement_sku_ids": [],
+        "data": {
+          "type": 1,
+          "options": [
+            {
+              "value": "",
+              "type": 3,
+              "name": "step",
+              "focused": true
+            }
+          ],
+          "name": "livetest_1114155416",
+          "id": "1571192487492452543",
+          "guild_id": "5351030177824257598"
+        },
+        "context": 0,
+        "channel_id": "1571191552057942217",
+        "channel": {
+          "type": 0,
+          "topic": null,
+          "rate_limit_per_user": 0,
+          "position": 6,
+          "permissions": "18014398509481983",
+          "parent_id": "1571191550632001576",
+          "nsfw": false,
+          "name": "livetest-scratch",
+          "last_message_id": "1571192691658719243",
+          "id": "1571191552057942217",
+          "guild_id": "5351030177824257598",
+          "flags": 0
+        },
+        "authorizing_integration_owners": {
+          "0": "5351030177824257598"
+        },
+        "attachment_size_limit": 20971520,
+        "application_id": "1018540702304626715",
+        "app_permissions": "18014398509481983"
+      }
+    },
+    {
+      "t": "INTERACTION_CREATE",
+      "s": 250,
+      "op": 0,
+      "d": {
+        "version": 1,
+        "type": 4,
+        "token": "aW50ZXJhY3Rpb246MTU3MTE5MjczOTcwNDYwMjc1OTpZWTNxS1Fib0Q4RHUyNm1qZVpVdFZkVEVnS1pzU2t1R2ZEUzBvZGlhVXRsTEtCc3ZJUWR5cnNRMUhVUXpCSmU4MDZ1U2VXZTU2MzdnZlhkOUdTYzBndlpwYUxjVHh6aDB5a3FRRnpjZmhpb2Y4ejdidTRLaG43VEo1QU5HQ2ZMcA",
+        "member": {
+          "user": {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          },
+          "unusual_dm_activity_until": null,
+          "roles": [
+            "966751330683215872",
+            "962811149110345798",
+            "1567112411075584141",
+            "921767144277041234",
+            "1400900073155596318"
+          ],
+          "premium_since": null,
+          "permissions": "18014398509481983",
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2021-11-28T13:35:55.972+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "locale": "en-GB",
+        "id": "1571192739704602759",
+        "guild_locale": "en-US",
+        "guild_id": "5351030177824257598",
+        "guild": {
+          "locale": "en-US",
+          "id": "5351030177824257598",
+          "features": [
+            "SOUNDBOARD"
+          ]
+        },
+        "entitlements": [],
+        "entitlement_sku_ids": [],
+        "data": {
+          "type": 1,
+          "options": [
+            {
+              "value": "r",
+              "type": 3,
+              "name": "step",
+              "focused": true
+            }
+          ],
+          "name": "livetest_1114155416",
+          "id": "1571192487492452543",
+          "guild_id": "5351030177824257598"
+        },
+        "context": 0,
+        "channel_id": "1571191552057942217",
+        "channel": {
+          "type": 0,
+          "topic": null,
+          "rate_limit_per_user": 0,
+          "position": 6,
+          "permissions": "18014398509481983",
+          "parent_id": "1571191550632001576",
+          "nsfw": false,
+          "name": "livetest-scratch",
+          "last_message_id": "1571192691658719243",
+          "id": "1571191552057942217",
+          "guild_id": "5351030177824257598",
+          "flags": 0
+        },
+        "authorizing_integration_owners": {
+          "0": "5351030177824257598"
+        },
+        "attachment_size_limit": 20971520,
+        "application_id": "1018540702304626715",
+        "app_permissions": "18014398509481983"
+      }
+    },
+    {
+      "t": "INTERACTION_CREATE",
+      "s": 251,
+      "op": 0,
+      "d": {
+        "version": 1,
+        "type": 4,
+        "token": "aW50ZXJhY3Rpb246MTU3MTE5Mjc0NzY1Njc0NTAxMDpJQ3hwS1AwdjlwdUFFeUl2aDJCZjdGekNncE9wQzRjdUw1eno3WEdYMFdKcE5jWk00SVNyY0VyMzQ2aW1URUgwb3BtZDFITVhtcHF6N1ZqRTlFSTFiOW5ncVFwNnpYbDFlYkNWQlFpZ0lOMk1FaGh5NjBOTGJsamFER3FZTHdleg",
+        "member": {
+          "user": {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          },
+          "unusual_dm_activity_until": null,
+          "roles": [
+            "966751330683215872",
+            "962811149110345798",
+            "1567112411075584141",
+            "921767144277041234",
+            "1400900073155596318"
+          ],
+          "premium_since": null,
+          "permissions": "18014398509481983",
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2021-11-28T13:35:55.972+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "locale": "en-GB",
+        "id": "1571192747656745010",
+        "guild_locale": "en-US",
+        "guild_id": "5351030177824257598",
+        "guild": {
+          "locale": "en-US",
+          "id": "5351030177824257598",
+          "features": [
+            "SOUNDBOARD"
+          ]
+        },
+        "entitlements": [],
+        "entitlement_sku_ids": [],
+        "data": {
+          "type": 1,
+          "options": [
+            {
+              "value": "result",
+              "type": 3,
+              "name": "step",
+              "focused": true
+            }
+          ],
+          "name": "livetest_1114155416",
+          "id": "1571192487492452543",
+          "guild_id": "5351030177824257598"
+        },
+        "context": 0,
+        "channel_id": "1571191552057942217",
+        "channel": {
+          "type": 0,
+          "topic": null,
+          "rate_limit_per_user": 0,
+          "position": 6,
+          "permissions": "18014398509481983",
+          "parent_id": "1571191550632001576",
+          "nsfw": false,
+          "name": "livetest-scratch",
+          "last_message_id": "1571192691658719243",
+          "id": "1571191552057942217",
+          "guild_id": "5351030177824257598",
+          "flags": 0
+        },
+        "authorizing_integration_owners": {
+          "0": "5351030177824257598"
+        },
+        "attachment_size_limit": 20971520,
+        "application_id": "1018540702304626715",
+        "app_permissions": "18014398509481983"
+      }
+    },
+    {
+      "t": "INTERACTION_CREATE",
+      "s": 252,
+      "op": 0,
+      "d": {
+        "version": 1,
+        "type": 2,
+        "token": "aW50ZXJhY3Rpb246MTU3MTE5Mjc0ODk4MjI3MjA4MjpnZUtmZFIzMHduNGFHenBvWHFUNk5HWThuYkhJNjFQRGdvSVlIWGltZnEzd3JlcjI1d2UyeE5PZ3BNSWlQRDNhemUxWXhmckZMMTMxalB4Nm9NcGF3ZGdzM3kwMGkyZnFYVUUwc1VlSk91TUVBTWF6V1pBS3hxb3ZOZDlPS3BhMA",
+        "member": {
+          "user": {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          },
+          "unusual_dm_activity_until": null,
+          "roles": [
+            "966751330683215872",
+            "962811149110345798",
+            "1567112411075584141",
+            "921767144277041234",
+            "1400900073155596318"
+          ],
+          "premium_since": null,
+          "permissions": "18014398509481983",
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2021-11-28T13:35:55.972+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "locale": "en-GB",
+        "id": "1571192748982272082",
+        "guild_locale": "en-US",
+        "guild_id": "5351030177824257598",
+        "guild": {
+          "locale": "en-US",
+          "id": "5351030177824257598",
+          "features": [
+            "SOUNDBOARD"
+          ]
+        },
+        "entitlements": [],
+        "entitlement_sku_ids": [],
+        "data": {
+          "type": 1,
+          "options": [
+            {
+              "value": "result",
+              "type": 3,
+              "name": "step"
+            }
+          ],
+          "name": "livetest_1114155416",
+          "id": "1571192487492452543",
+          "guild_id": "5351030177824257598"
+        },
+        "context": 0,
+        "channel_id": "1571191552057942217",
+        "channel": {
+          "type": 0,
+          "topic": null,
+          "rate_limit_per_user": 0,
+          "position": 6,
+          "permissions": "18014398509481983",
+          "parent_id": "1571191550632001576",
+          "nsfw": false,
+          "name": "livetest-scratch",
+          "last_message_id": "1571192691658719243",
+          "id": "1571191552057942217",
+          "guild_id": "5351030177824257598",
+          "flags": 0
+        },
+        "authorizing_integration_owners": {
+          "0": "5351030177824257598"
+        },
+        "attachment_size_limit": 20971520,
+        "application_id": "1018540702304626715",
+        "app_permissions": "18014398509481983"
+      }
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 253,
+      "op": 0,
+      "d": {
+        "webhook_id": "1018540702304626715",
+        "type": 20,
+        "tts": false,
+        "timestamp": "2026-11-14T16:59:02.991+01:00",
+        "pinned": false,
+        "nonce": "1571192747195367424",
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "interaction_metadata": {
+          "user": {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          },
+          "type": 2,
+          "name": "livetest_1114155416",
+          "id": "1571192748982272082",
+          "command_type": 1,
+          "authorizing_integration_owners": {
+            "0": "5351030177824257598"
+          }
+        },
+        "interaction": {
+          "user": {
+            "username": "user_2823909d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "5936465347377827257",
+            "global_name": "user_ac843e3c",
+            "display_name_styles": null,
+            "discriminator": "0",
+            "collectibles": null,
+            "clan": null,
+            "avatar_decoration_data": null,
+            "avatar": "6531bfed693df9952cee06885073ae57"
+          },
+          "type": 2,
+          "name": "livetest_1114155416",
+          "member": {
+            "roles": [
+              "966751330683215872",
+              "962811149110345798",
+              "1567112411075584141",
+              "921767144277041234",
+              "1400900073155596318"
+            ],
+            "premium_since": null,
+            "pending": false,
+            "nick": null,
+            "mute": false,
+            "joined_at": "2021-11-28T13:35:55.972+01:00",
+            "flags": 0,
+            "deaf": false,
+            "communication_disabled_until": null,
+            "banner": null,
+            "avatar": null
+          },
+          "id": "1571192748982272082"
+        },
+        "id": "1571192750173323306",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "Response with result",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "application_id": "1018540702304626715",
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

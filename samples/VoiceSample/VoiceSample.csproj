@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <!-- CordSharp voice in one file: join, play, receive per speaker. See README.md. -->
+    <PropertyGroup>
+        <IsPackable>false</IsPackable>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net11.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\src\CordSharp\CordSharp.csproj"/>
+        <ProjectReference Include="..\..\src\CordSharp.Voice\CordSharp.Voice.csproj"/>
+    </ItemGroup>
+
+</Project>

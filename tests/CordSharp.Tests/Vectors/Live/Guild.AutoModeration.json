@@ -1,0 +1,1017 @@
+{
+  "test": "Guild.AutoModeration",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/auto-moderation/rules",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "actions": [
+          {
+            "type": 1
+          }
+        ],
+        "enabled": true,
+        "event_type": 1,
+        "name": "livetest-automod",
+        "trigger_metadata": {
+          "keyword_filter": [
+            "livetestblockedword"
+          ]
+        },
+        "trigger_type": 1
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671778.480",
+        "X-RateLimit-Reset-After": "6.000",
+        "X-RateLimit-Bucket": "ab4f27b640eb81cb54332a0d8808dc9f"
+      },
+      "response": {
+        "id": "1571192035069665401",
+        "guild_id": "5351030177824257598",
+        "creator_id": "1018540702304626715",
+        "name": "livetest-automod",
+        "event_type": 1,
+        "actions": [
+          {
+            "type": 1,
+            "metadata": {}
+          }
+        ],
+        "trigger_type": 1,
+        "enabled": true,
+        "exempt_roles": [],
+        "exempt_channels": [],
+        "trigger_metadata": {
+          "keyword_filter": [
+            "livetestblockedword"
+          ],
+          "regex_patterns": [],
+          "allow_list": []
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/auto-moderation/rules",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671774.758",
+        "X-RateLimit-Reset-After": "2.000",
+        "X-RateLimit-Bucket": "f07bc9735407d89a452df1677fdcff62"
+      },
+      "response": [
+        {
+          "id": "1571192035069665401",
+          "guild_id": "5351030177824257598",
+          "creator_id": "1018540702304626715",
+          "name": "livetest-automod",
+          "event_type": 1,
+          "actions": [
+            {
+              "type": 1,
+              "metadata": {}
+            }
+          ],
+          "trigger_type": 1,
+          "enabled": true,
+          "exempt_roles": [],
+          "exempt_channels": [],
+          "trigger_metadata": {
+            "keyword_filter": [
+              "livetestblockedword"
+            ],
+            "regex_patterns": [],
+            "allow_list": []
+          }
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/auto-moderation/rules/1571192035069665401",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671775.009",
+        "X-RateLimit-Reset-After": "2.000",
+        "X-RateLimit-Bucket": "962c690c339f174c9e66b4abab86adf5"
+      },
+      "response": {
+        "id": "1571192035069665401",
+        "guild_id": "5351030177824257598",
+        "creator_id": "1018540702304626715",
+        "name": "livetest-automod",
+        "event_type": 1,
+        "actions": [
+          {
+            "type": 1,
+            "metadata": {}
+          }
+        ],
+        "trigger_type": 1,
+        "enabled": true,
+        "exempt_roles": [],
+        "exempt_channels": [],
+        "trigger_metadata": {
+          "keyword_filter": [
+            "livetestblockedword"
+          ],
+          "regex_patterns": [],
+          "allow_list": []
+        }
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/auto-moderation/rules/1571192035069665401",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "enabled": false
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671776.236",
+        "X-RateLimit-Reset-After": "3.000",
+        "X-RateLimit-Bucket": "2bf30109fc32d9d7693ee2b58ec653fc"
+      },
+      "response": {
+        "id": "1571192035069665401",
+        "guild_id": "5351030177824257598",
+        "creator_id": "1018540702304626715",
+        "name": "livetest-automod",
+        "event_type": 1,
+        "actions": [
+          {
+            "type": 1,
+            "metadata": {}
+          }
+        ],
+        "trigger_type": 1,
+        "enabled": false,
+        "exempt_roles": [],
+        "exempt_channels": [],
+        "trigger_metadata": {
+          "keyword_filter": [
+            "livetestblockedword"
+          ],
+          "regex_patterns": [],
+          "allow_list": []
+        }
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/guilds/5351030177824257598/auto-moderation/rules/1571192035069665401",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671779.508",
+        "X-RateLimit-Reset-After": "6.000",
+        "X-RateLimit-Bucket": "e7b52e275e9ce003d5c8c061635e0586"
+      },
+      "response": ""
+    }
+  ],
+  "gateway": [
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 153,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192024248361111",
+        "id": "1571192034096849016",
+        "changes": [
+          {
+            "old_value": "livetest-event",
+            "key": "name"
+          },
+          {
+            "old_value": "modified by the live tests",
+            "key": "description"
+          },
+          {
+            "old_value": 2,
+            "key": "privacy_level"
+          },
+          {
+            "old_value": 1,
+            "key": "status"
+          },
+          {
+            "old_value": 3,
+            "key": "entity_type"
+          },
+          {
+            "old_value": "2026-11-15T16:56:09.818+01:00",
+            "key": "scheduled_start_time"
+          },
+          {
+            "old_value": "2026-11-15T17:56:09.818+01:00",
+            "key": "scheduled_end_time"
+          },
+          {
+            "old_value": "live test",
+            "key": "location"
+          }
+        ],
+        "action_type": 102,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "AUTO_MODERATION_RULE_CREATE",
+      "s": 154,
+      "op": 0,
+      "d": {
+        "trigger_type": 1,
+        "trigger_metadata": {
+          "regex_patterns": [],
+          "keyword_filter": [
+            "livetestblockedword"
+          ],
+          "allow_list": []
+        },
+        "name": "livetest-automod",
+        "id": "1571192035069665401",
+        "guild_id": "5351030177824257598",
+        "exempt_roles": [],
+        "exempt_channels": [],
+        "event_type": 1,
+        "enabled": true,
+        "creator_id": "1018540702304626715",
+        "actions": [
+          {
+            "type": 1,
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 155,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192035069665401",
+        "reason": "live test",
+        "id": "1571192035069665402",
+        "changes": [
+          {
+            "new_value": "livetest-automod",
+            "key": "name"
+          },
+          {
+            "new_value": 1,
+            "key": "trigger_type"
+          },
+          {
+            "new_value": 1,
+            "key": "event_type"
+          },
+          {
+            "new_value": [
+              {
+                "type": 1,
+                "metadata": {}
+              }
+            ],
+            "key": "actions"
+          },
+          {
+            "new_value": {
+              "regex_patterns": [],
+              "keyword_filter": [
+                "livetestblockedword"
+              ],
+              "allow_list": []
+            },
+            "key": "trigger_metadata"
+          },
+          {
+            "new_value": true,
+            "key": "enabled"
+          },
+          {
+            "new_value": [],
+            "key": "exempt_roles"
+          },
+          {
+            "new_value": [],
+            "key": "exempt_channels"
+          }
+        ],
+        "action_type": 140,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_UPDATE",
+      "s": 156,
+      "op": 0,
+      "d": {
+        "owner_configured_content_level": 0,
+        "id": "5351030177824257598",
+        "verification_level": 0,
+        "linked_game_organization": null,
+        "preferred_locale": "en-US",
+        "afk_channel_id": null,
+        "guild_id": "5351030177824257598",
+        "inventory_settings": null,
+        "vanity_url_code": null,
+        "splash": null,
+        "icon": null,
+        "widget_enabled": false,
+        "rules_channel_id": null,
+        "premium_tier": 0,
+        "nsfw": false,
+        "system_channel_flags": 0,
+        "system_channel_id": "914494821618573315",
+        "premium_progress_bar_enabled_user_updated_at": null,
+        "version": 1794671772539,
+        "max_members": 25000000,
+        "afk_timeout": 300,
+        "application_id": null,
+        "hub_type": null,
+        "latest_onboarding_question_id": null,
+        "verification_role_id": null,
+        "banner": null,
+        "nsfw_level": 0,
+        "max_stage_video_channel_users": 50,
+        "max_video_channel_users": 25,
+        "premium_subscription_count": 0,
+        "region": "deprecated",
+        "features": [
+          "AUTO_MODERATION"
+        ],
+        "premium_progress_bar_enabled": false,
+        "guild_space_settings": {
+          "publish_status": 0,
+          "enabled": true
+        },
+        "safety_alerts_channel_id": null,
+        "description": null,
+        "roles": [
+          {
+            "version": 0,
+            "unicode_emoji": null,
+            "position": 0,
+            "permissions": "2248473465835073",
+            "name": "Test Guild AD2E",
+            "mentionable": false,
+            "managed": false,
+            "id": "5351030177824257598",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          },
+          {
+            "version": 1794671766076,
+            "unicode_emoji": null,
+            "position": 7,
+            "permissions": "1071698660929",
+            "name": "BotDev",
+            "mentionable": true,
+            "managed": false,
+            "id": "921767144277041234",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 15835769
+            },
+            "color": 15835769
+          },
+          {
+            "version": 0,
+            "unicode_emoji": null,
+            "tags": {
+              "bot_id": "5780657394448362246"
+            },
+            "position": 9,
+            "permissions": "8",
+            "name": "user_e425deb7",
+            "mentionable": false,
+            "managed": true,
+            "id": "925500627444981782",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          },
+          {
+            "version": 1794671766080,
+            "unicode_emoji": null,
+            "tags": {
+              "bot_id": "4002440785589310785"
+            },
+            "position": 8,
+            "permissions": "8",
+            "name": "user_45acb0df",
+            "mentionable": false,
+            "managed": true,
+            "id": "927999772047077447",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          },
+          {
+            "version": 1794671766072,
+            "unicode_emoji": null,
+            "position": 6,
+            "permissions": "1071698660929",
+            "name": "Alpha Tester",
+            "mentionable": true,
+            "managed": false,
+            "id": "962811149110345798",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 15049732
+            },
+            "color": 15049732
+          },
+          {
+            "version": 1794671766068,
+            "unicode_emoji": null,
+            "position": 5,
+            "permissions": "1071698660929",
+            "name": "Beta Tester",
+            "mentionable": true,
+            "managed": false,
+            "id": "966751330683215872",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 3089676
+            },
+            "color": 3089676
+          },
+          {
+            "version": 0,
+            "unicode_emoji": null,
+            "position": 10,
+            "permissions": "1071698660937",
+            "name": "Skynet Familiars",
+            "mentionable": false,
+            "managed": false,
+            "id": "967411721503391754",
+            "icon": null,
+            "hoist": true,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 7419530
+            },
+            "color": 7419530
+          },
+          {
+            "version": 1794671766064,
+            "unicode_emoji": null,
+            "position": 4,
+            "permissions": "0",
+            "name": "Miners",
+            "mentionable": true,
+            "managed": false,
+            "id": "1400900073155596318",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 8604878
+            },
+            "color": 8604878
+          },
+          {
+            "version": 1794671766059,
+            "unicode_emoji": null,
+            "position": 3,
+            "permissions": "0",
+            "name": "BotDevTestRole",
+            "mentionable": true,
+            "managed": false,
+            "id": "1567112411075584141",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 7766448
+            },
+            "color": 7766448
+          },
+          {
+            "version": 1794671766054,
+            "unicode_emoji": null,
+            "tags": {
+              "bot_id": "1018540702304626715"
+            },
+            "position": 2,
+            "permissions": "8",
+            "name": "user_76f0f21d",
+            "mentionable": false,
+            "managed": true,
+            "id": "1571185462650081283",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          }
+        ],
+        "owner_id": "5936465347377827257",
+        "incidents_data": null,
+        "emojis": [],
+        "official_message_color": null,
+        "public_updates_channel_id": null,
+        "widget_channel_id": null,
+        "home_header": null,
+        "stickers": [],
+        "discovery_splash": null,
+        "explicit_content_filter": 0,
+        "default_message_notifications": 0,
+        "mfa_level": 0,
+        "name": "Test Guild AE6A",
+        "max_presences": null,
+        "theme": null
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 157,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192035069665401",
+        "id": "1571192038265720832",
+        "changes": [
+          {
+            "old_value": true,
+            "new_value": false,
+            "key": "enabled"
+          }
+        ],
+        "action_type": 141,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "AUTO_MODERATION_RULE_UPDATE",
+      "s": 158,
+      "op": 0,
+      "d": {
+        "trigger_type": 1,
+        "trigger_metadata": {
+          "regex_patterns": [],
+          "keyword_filter": [
+            "livetestblockedword"
+          ],
+          "allow_list": []
+        },
+        "name": "livetest-automod",
+        "id": "1571192035069665401",
+        "guild_id": "5351030177824257598",
+        "exempt_roles": [],
+        "exempt_channels": [],
+        "event_type": 1,
+        "enabled": false,
+        "creator_id": "1018540702304626715",
+        "actions": [
+          {
+            "type": 1,
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "t": "AUTO_MODERATION_RULE_DELETE",
+      "s": 159,
+      "op": 0,
+      "d": {
+        "trigger_type": 1,
+        "trigger_metadata": {
+          "regex_patterns": [],
+          "keyword_filter": [
+            "livetestblockedword"
+          ],
+          "allow_list": []
+        },
+        "name": "livetest-automod",
+        "id": "1571192035069665401",
+        "guild_id": "5351030177824257598",
+        "exempt_roles": [],
+        "exempt_channels": [],
+        "event_type": 1,
+        "enabled": false,
+        "creator_id": "1018540702304626715",
+        "actions": [
+          {
+            "type": 1,
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 160,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192035069665401",
+        "id": "1571192039670947952",
+        "changes": [
+          {
+            "old_value": "livetest-automod",
+            "key": "name"
+          },
+          {
+            "old_value": 1,
+            "key": "trigger_type"
+          },
+          {
+            "old_value": 1,
+            "key": "event_type"
+          },
+          {
+            "old_value": [
+              {
+                "type": 1,
+                "metadata": {}
+              }
+            ],
+            "key": "actions"
+          },
+          {
+            "old_value": {
+              "regex_patterns": [],
+              "keyword_filter": [
+                "livetestblockedword"
+              ],
+              "allow_list": []
+            },
+            "key": "trigger_metadata"
+          },
+          {
+            "old_value": false,
+            "key": "enabled"
+          },
+          {
+            "old_value": [],
+            "key": "exempt_roles"
+          },
+          {
+            "old_value": [],
+            "key": "exempt_channels"
+          }
+        ],
+        "action_type": 142,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_UPDATE",
+      "s": 161,
+      "op": 0,
+      "d": {
+        "owner_configured_content_level": 0,
+        "id": "5351030177824257598",
+        "verification_level": 0,
+        "linked_game_organization": null,
+        "preferred_locale": "en-US",
+        "afk_channel_id": null,
+        "guild_id": "5351030177824257598",
+        "inventory_settings": null,
+        "vanity_url_code": null,
+        "splash": null,
+        "icon": null,
+        "widget_enabled": false,
+        "rules_channel_id": null,
+        "premium_tier": 0,
+        "nsfw": false,
+        "system_channel_flags": 0,
+        "system_channel_id": "914494821618573315",
+        "premium_progress_bar_enabled_user_updated_at": null,
+        "version": 1794671773644,
+        "max_members": 25000000,
+        "afk_timeout": 300,
+        "application_id": null,
+        "hub_type": null,
+        "latest_onboarding_question_id": null,
+        "verification_role_id": null,
+        "banner": null,
+        "nsfw_level": 0,
+        "max_stage_video_channel_users": 50,
+        "max_video_channel_users": 25,
+        "premium_subscription_count": 0,
+        "region": "deprecated",
+        "features": [],
+        "premium_progress_bar_enabled": false,
+        "guild_space_settings": {
+          "publish_status": 0,
+          "enabled": true
+        },
+        "safety_alerts_channel_id": null,
+        "description": null,
+        "roles": [
+          {
+            "version": 0,
+            "unicode_emoji": null,
+            "position": 0,
+            "permissions": "2248473465835073",
+            "name": "Test Guild AD2E",
+            "mentionable": false,
+            "managed": false,
+            "id": "5351030177824257598",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          },
+          {
+            "version": 1794671766076,
+            "unicode_emoji": null,
+            "position": 7,
+            "permissions": "1071698660929",
+            "name": "BotDev",
+            "mentionable": true,
+            "managed": false,
+            "id": "921767144277041234",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 15835769
+            },
+            "color": 15835769
+          },
+          {
+            "version": 0,
+            "unicode_emoji": null,
+            "tags": {
+              "bot_id": "5780657394448362246"
+            },
+            "position": 9,
+            "permissions": "8",
+            "name": "user_e425deb7",
+            "mentionable": false,
+            "managed": true,
+            "id": "925500627444981782",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          },
+          {
+            "version": 1794671766080,
+            "unicode_emoji": null,
+            "tags": {
+              "bot_id": "4002440785589310785"
+            },
+            "position": 8,
+            "permissions": "8",
+            "name": "user_45acb0df",
+            "mentionable": false,
+            "managed": true,
+            "id": "927999772047077447",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          },
+          {
+            "version": 1794671766072,
+            "unicode_emoji": null,
+            "position": 6,
+            "permissions": "1071698660929",
+            "name": "Alpha Tester",
+            "mentionable": true,
+            "managed": false,
+            "id": "962811149110345798",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 15049732
+            },
+            "color": 15049732
+          },
+          {
+            "version": 1794671766068,
+            "unicode_emoji": null,
+            "position": 5,
+            "permissions": "1071698660929",
+            "name": "Beta Tester",
+            "mentionable": true,
+            "managed": false,
+            "id": "966751330683215872",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 3089676
+            },
+            "color": 3089676
+          },
+          {
+            "version": 0,
+            "unicode_emoji": null,
+            "position": 10,
+            "permissions": "1071698660937",
+            "name": "Skynet Familiars",
+            "mentionable": false,
+            "managed": false,
+            "id": "967411721503391754",
+            "icon": null,
+            "hoist": true,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 7419530
+            },
+            "color": 7419530
+          },
+          {
+            "version": 1794671766064,
+            "unicode_emoji": null,
+            "position": 4,
+            "permissions": "0",
+            "name": "Miners",
+            "mentionable": true,
+            "managed": false,
+            "id": "1400900073155596318",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 8604878
+            },
+            "color": 8604878
+          },
+          {
+            "version": 1794671766059,
+            "unicode_emoji": null,
+            "position": 3,
+            "permissions": "0",
+            "name": "BotDevTestRole",
+            "mentionable": true,
+            "managed": false,
+            "id": "1567112411075584141",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 7766448
+            },
+            "color": 7766448
+          },
+          {
+            "version": 1794671766054,
+            "unicode_emoji": null,
+            "tags": {
+              "bot_id": "1018540702304626715"
+            },
+            "position": 2,
+            "permissions": "8",
+            "name": "user_76f0f21d",
+            "mentionable": false,
+            "managed": true,
+            "id": "1571185462650081283",
+            "icon": null,
+            "hoist": false,
+            "flags": 0,
+            "description": null,
+            "colors": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 0
+            },
+            "color": 0
+          }
+        ],
+        "owner_id": "5936465347377827257",
+        "incidents_data": null,
+        "emojis": [],
+        "official_message_color": null,
+        "public_updates_channel_id": null,
+        "widget_channel_id": null,
+        "home_header": null,
+        "stickers": [],
+        "discovery_splash": null,
+        "explicit_content_filter": 0,
+        "default_message_notifications": 0,
+        "mfa_level": 0,
+        "name": "Test Guild AE6A",
+        "max_presences": null,
+        "theme": null
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

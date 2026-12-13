@@ -1,0 +1,301 @@
+{
+  "test": "Channels.List",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671750.293",
+        "X-RateLimit-Reset-After": "60.000",
+        "X-RateLimit-Bucket": "a66d55b18e9649f0915c93ce4c0677af"
+      },
+      "response": [
+        {
+          "id": "914494821618573313",
+          "type": 4,
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "Text channels",
+          "parent_id": null,
+          "position": 0,
+          "permission_overwrites": []
+        },
+        {
+          "id": "914494821618573314",
+          "type": 4,
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "Voice channels",
+          "parent_id": null,
+          "position": 0,
+          "permission_overwrites": []
+        },
+        {
+          "id": "914494821618573315",
+          "type": 0,
+          "last_message_id": "1571185463241347176",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "testing",
+          "parent_id": "914494821618573313",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 0,
+          "permission_overwrites": [
+            {
+              "id": "5351030177824257598",
+              "type": 0,
+              "allow": "0",
+              "deny": "1024"
+            },
+            {
+              "id": "966751330683215872",
+              "type": 0,
+              "allow": "1024",
+              "deny": "0"
+            },
+            {
+              "id": "962811149110345798",
+              "type": 0,
+              "allow": "1024",
+              "deny": "0"
+            },
+            {
+              "id": "921767144277041234",
+              "type": 0,
+              "allow": "1024",
+              "deny": "0"
+            }
+          ],
+          "nsfw": false
+        },
+        {
+          "id": "914494821618573316",
+          "type": 2,
+          "last_message_id": null,
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "General",
+          "parent_id": "914494821618573314",
+          "rate_limit_per_user": 0,
+          "bitrate": 96000,
+          "user_limit": 0,
+          "rtc_region": null,
+          "position": 0,
+          "permission_overwrites": [],
+          "nsfw": false,
+          "application_id": null
+        },
+        {
+          "id": "920715780558057523",
+          "type": 0,
+          "last_message_id": "1400900076561502241",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "roles",
+          "parent_id": "914494821618573313",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 1,
+          "permission_overwrites": [
+            {
+              "id": "5351030177824257598",
+              "type": 0,
+              "allow": "0",
+              "deny": "2048"
+            }
+          ],
+          "nsfw": false
+        },
+        {
+          "id": "925790948670185494",
+          "type": 0,
+          "last_message_id": "1560633125258661959",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "reminders",
+          "parent_id": "914494821618573313",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 2,
+          "permission_overwrites": [
+            {
+              "id": "5351030177824257598",
+              "type": 0,
+              "allow": "1024",
+              "deny": "2048"
+            }
+          ],
+          "nsfw": false
+        },
+        {
+          "id": "930095598076567563",
+          "type": 2,
+          "last_message_id": null,
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "Dev Room",
+          "parent_id": "914494821618573314",
+          "rate_limit_per_user": 0,
+          "bitrate": 64000,
+          "user_limit": 0,
+          "rtc_region": null,
+          "position": 1,
+          "permission_overwrites": [],
+          "nsfw": false,
+          "application_id": null
+        },
+        {
+          "id": "944874655313952778",
+          "type": 0,
+          "last_message_id": "1433149687568928981",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "music",
+          "parent_id": "914494821618573313",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 3,
+          "permission_overwrites": [],
+          "nsfw": false
+        },
+        {
+          "id": "977311829267193866",
+          "type": 2,
+          "last_message_id": null,
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "Gaming Room",
+          "parent_id": "914494821618573314",
+          "rate_limit_per_user": 0,
+          "bitrate": 64000,
+          "user_limit": 0,
+          "rtc_region": null,
+          "position": 2,
+          "permission_overwrites": [
+            {
+              "id": "8387770566032682090",
+              "type": 1,
+              "allow": "1049600",
+              "deny": "0"
+            },
+            {
+              "id": "5351030177824257598",
+              "type": 0,
+              "allow": "0",
+              "deny": "1049600"
+            }
+          ],
+          "nsfw": false,
+          "application_id": null
+        },
+        {
+          "id": "1105509144733167656",
+          "type": 0,
+          "last_message_id": "1370077573240983615",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "youtubesubtest",
+          "parent_id": "914494821618573313",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 4,
+          "permission_overwrites": [],
+          "nsfw": false
+        },
+        {
+          "id": "1296880977636884480",
+          "type": 0,
+          "last_message_id": "1560965470839119913",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "development",
+          "parent_id": "914494821618573313",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 5,
+          "permission_overwrites": [
+            {
+              "id": "5351030177824257598",
+              "type": 0,
+              "allow": "0",
+              "deny": "1024"
+            },
+            {
+              "id": "921767144277041234",
+              "type": 0,
+              "allow": "1024",
+              "deny": "0"
+            }
+          ],
+          "nsfw": false
+        },
+        {
+          "id": "1571191550632001576",
+          "type": 4,
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "livetest-run-1114155416",
+          "parent_id": null,
+          "position": 1,
+          "permission_overwrites": []
+        },
+        {
+          "id": "1571191552057942217",
+          "type": 0,
+          "last_message_id": "1571191666453385351",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "livetest-scratch",
+          "parent_id": "1571191550632001576",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 6,
+          "permission_overwrites": [],
+          "nsfw": false
+        },
+        {
+          "id": "1571191611419922582",
+          "type": 0,
+          "last_message_id": "1571191615429550231",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "livetest-history",
+          "parent_id": "1571191550632001576",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 7,
+          "permission_overwrites": [],
+          "nsfw": false
+        },
+        {
+          "id": "1571191664926793780",
+          "type": 0,
+          "last_message_id": "1571191667803947189",
+          "flags": 0,
+          "guild_id": "5351030177824257598",
+          "name": "livetest-forward",
+          "parent_id": "1571191550632001576",
+          "rate_limit_per_user": 0,
+          "topic": null,
+          "position": 8,
+          "permission_overwrites": [],
+          "nsfw": false
+        }
+      ]
+    }
+  ],
+  "gateway": [],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

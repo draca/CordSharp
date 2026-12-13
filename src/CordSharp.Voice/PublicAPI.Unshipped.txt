@@ -1,0 +1,221 @@
+#nullable enable
+abstract CordSharp.Voice.Audio.MixerTrack.ReadFrame(System.Span<short> frame) -> CordSharp.Voice.Audio.TrackRead
+abstract CordSharp.Voice.VoiceClient.GetCurrentChannel() -> CordSharp.DiscordTypes.RestTypes.Channel!
+abstract CordSharp.Voice.VoiceClient.GetSequenceNumber() -> int?
+abstract CordSharp.Voice.VoiceClient.IsSending() -> bool
+abstract CordSharp.Voice.VoiceClient.SendVoice(System.IO.Stream! stream) -> void
+abstract CordSharp.Voice.VoiceClient.SetCallback(System.EventHandler<System.EventArgs!>! empty, System.EventHandler<System.Net.WebSockets.WebSocketCloseStatus>! playerDc, System.EventHandler<System.EventArgs!>! playerVoiceReady) -> void
+abstract CordSharp.Voice.VoiceClient.Start(CordSharp.DiscordTypes.RestTypes.Channel! channel, ulong userId) -> void
+abstract CordSharp.Voice.VoiceClient.Stop() -> void
+abstract CordSharp.Voice.VoiceClient.StopSending() -> void
+abstract CordSharp.Voice.VoiceClient.VoiceReady() -> bool
+abstract CordSharp.Voice.VoiceClient.VoiceServerUpdate(CordSharp.DiscordTypes.RestTypes.VoiceServerUpdate! vstate) -> void
+abstract CordSharp.Voice.VoiceClient.VoiceStateUpdate(CordSharp.DiscordTypes.RestTypes.VoiceState! vstate) -> void
+const CordSharp.Voice.Audio.PcmFormat.Channels = 2 -> int
+const CordSharp.Voice.Audio.PcmFormat.FrameBytes = 3840 -> int
+const CordSharp.Voice.Audio.PcmFormat.FrameMilliseconds = 20 -> int
+const CordSharp.Voice.Audio.PcmFormat.FrameSamplesPerChannel = 960 -> int
+const CordSharp.Voice.Audio.PcmFormat.FrameShorts = 1920 -> int
+const CordSharp.Voice.Audio.PcmFormat.SampleRate = 48000 -> int
+const CordSharp.Voice.Audio.StreamTrack.DefaultBufferFrames = 150 -> int
+const CordSharp.Voice.Audio.StreamTrack.DefaultPrerollFrames = 50 -> int
+CordSharp.Voice.Audio.AudioMixer
+CordSharp.Voice.Audio.AudioMixer.Add<T>(T! track) -> T!
+CordSharp.Voice.Audio.AudioMixer.Attach(object! newReader) -> void
+CordSharp.Voice.Audio.AudioMixer.AudioMixer() -> void
+CordSharp.Voice.Audio.AudioMixer.Clear() -> void
+CordSharp.Voice.Audio.AudioMixer.Detach(object! oldReader) -> void
+CordSharp.Voice.Audio.AudioMixer.DuckGain.get -> float
+CordSharp.Voice.Audio.AudioMixer.DuckGain.set -> void
+CordSharp.Voice.Audio.AudioMixer.IsActive.get -> bool
+CordSharp.Voice.Audio.AudioMixer.MasterGain.get -> float
+CordSharp.Voice.Audio.AudioMixer.MasterGain.set -> void
+CordSharp.Voice.Audio.AudioMixer.ReadFrame(System.Span<byte> output, object! caller) -> CordSharp.Voice.Audio.MixResult
+CordSharp.Voice.Audio.AudioMixer.Remove(CordSharp.Voice.Audio.MixerTrack! track) -> bool
+CordSharp.Voice.Audio.AudioMixer.SpeechDuckGain.get -> float
+CordSharp.Voice.Audio.AudioMixer.SpeechDuckGain.set -> void
+CordSharp.Voice.Audio.AudioMixer.SpeechDucking.get -> bool
+CordSharp.Voice.Audio.AudioMixer.SpeechDucking.set -> void
+CordSharp.Voice.Audio.AudioMixer.Tracks.get -> System.Collections.Generic.IReadOnlyList<CordSharp.Voice.Audio.MixerTrack!>!
+CordSharp.Voice.Audio.AudioMixer.WakeHandle.get -> System.Threading.WaitHandle!
+CordSharp.Voice.Audio.MixerTrack
+CordSharp.Voice.Audio.MixerTrack.Duckable.get -> bool
+CordSharp.Voice.Audio.MixerTrack.Duckable.init -> void
+CordSharp.Voice.Audio.MixerTrack.DucksOthers.get -> bool
+CordSharp.Voice.Audio.MixerTrack.DucksOthers.init -> void
+CordSharp.Voice.Audio.MixerTrack.Ended -> System.EventHandler<CordSharp.Voice.Audio.TrackEndedEventArgs!>!
+CordSharp.Voice.Audio.MixerTrack.FramesPlayed.get -> long
+CordSharp.Voice.Audio.MixerTrack.Gain.get -> float
+CordSharp.Voice.Audio.MixerTrack.Gain.set -> void
+CordSharp.Voice.Audio.MixerTrack.IsFinished.get -> bool
+CordSharp.Voice.Audio.MixerTrack.MixerTrack() -> void
+CordSharp.Voice.Audio.MixerTrack.Paused.get -> bool
+CordSharp.Voice.Audio.MixerTrack.Paused.set -> void
+CordSharp.Voice.Audio.MixerTrack.Position.get -> System.TimeSpan
+CordSharp.Voice.Audio.MixerTrack.Stop() -> void
+CordSharp.Voice.Audio.MixResult
+CordSharp.Voice.Audio.MixResult.Audio = 0 -> CordSharp.Voice.Audio.MixResult
+CordSharp.Voice.Audio.MixResult.Idle = 2 -> CordSharp.Voice.Audio.MixResult
+CordSharp.Voice.Audio.MixResult.Silence = 1 -> CordSharp.Voice.Audio.MixResult
+CordSharp.Voice.Audio.PcmClip
+CordSharp.Voice.Audio.PcmClip.Duration.get -> System.TimeSpan
+CordSharp.Voice.Audio.PcmClip.Name.get -> string!
+CordSharp.Voice.Audio.PcmClip.PcmClip(short[]! samples, string! name = null) -> void
+CordSharp.Voice.Audio.PcmClip.Samples.get -> short[]!
+CordSharp.Voice.Audio.PcmClip.SizeBytes.get -> long
+CordSharp.Voice.Audio.PcmClipTrack
+CordSharp.Voice.Audio.PcmClipTrack.Clip.get -> CordSharp.Voice.Audio.PcmClip!
+CordSharp.Voice.Audio.PcmClipTrack.PcmClipTrack(CordSharp.Voice.Audio.PcmClip! clip) -> void
+CordSharp.Voice.Audio.PcmFormat
+CordSharp.Voice.Audio.PcmPushTrack
+CordSharp.Voice.Audio.PcmPushTrack.BufferedFrames.get -> int
+CordSharp.Voice.Audio.PcmPushTrack.Complete() -> void
+CordSharp.Voice.Audio.PcmPushTrack.DroppedFrames.get -> long
+CordSharp.Voice.Audio.PcmPushTrack.MaxBufferedFrames.get -> int
+CordSharp.Voice.Audio.PcmPushTrack.MaxBufferedFrames.init -> void
+CordSharp.Voice.Audio.PcmPushTrack.PcmPushTrack() -> void
+CordSharp.Voice.Audio.PcmPushTrack.Write(System.ReadOnlySpan<short> samples) -> void
+CordSharp.Voice.Audio.StreamTrack
+CordSharp.Voice.Audio.StreamTrack.Buffered.get -> int
+CordSharp.Voice.Audio.StreamTrack.StreamTrack(System.IO.Stream! stream, System.Action! onFinished = null, int bufferFrames = 150, int prerollFrames = 50, System.TimeSpan? prerollTimeout = null) -> void
+CordSharp.Voice.Audio.StreamTrack.Underruns.get -> int
+CordSharp.Voice.Audio.TrackEndedEventArgs
+CordSharp.Voice.Audio.TrackEndedEventArgs.Reason.get -> CordSharp.Voice.Audio.TrackEndReason
+CordSharp.Voice.Audio.TrackEndedEventArgs.TrackEndedEventArgs(CordSharp.Voice.Audio.TrackEndReason reason) -> void
+CordSharp.Voice.Audio.TrackEndReason
+CordSharp.Voice.Audio.TrackEndReason.Finished = 0 -> CordSharp.Voice.Audio.TrackEndReason
+CordSharp.Voice.Audio.TrackEndReason.Stopped = 1 -> CordSharp.Voice.Audio.TrackEndReason
+CordSharp.Voice.Audio.TrackRead
+CordSharp.Voice.Audio.TrackRead.End = 2 -> CordSharp.Voice.Audio.TrackRead
+CordSharp.Voice.Audio.TrackRead.Frame = 0 -> CordSharp.Voice.Audio.TrackRead
+CordSharp.Voice.Audio.TrackRead.Waiting = 1 -> CordSharp.Voice.Audio.TrackRead
+CordSharp.Voice.Gateway.DaveMLSTransitionParams
+CordSharp.Voice.Gateway.DaveMLSTransitionParams.DaveMLSTransitionParams() -> void
+CordSharp.Voice.Gateway.DaveMLSTransitionParams.TransitionId.get -> ushort
+CordSharp.Voice.Gateway.DaveMLSTransitionParams.TransitionId.set -> void
+CordSharp.Voice.Gateway.ProtocolData
+CordSharp.Voice.Gateway.ProtocolData.adress -> string!
+CordSharp.Voice.Gateway.ProtocolData.mode -> string!
+CordSharp.Voice.Gateway.ProtocolData.port -> int
+CordSharp.Voice.Gateway.ProtocolData.ProtocolData(string! adress, int port, string! mode) -> void
+CordSharp.Voice.Gateway.SelectProtocol
+CordSharp.Voice.Gateway.SelectProtocol.data -> CordSharp.Voice.Gateway.ProtocolData!
+CordSharp.Voice.Gateway.SelectProtocol.protocol -> string!
+CordSharp.Voice.Gateway.SelectProtocol.SelectProtocol(string! protocol, CordSharp.Voice.Gateway.ProtocolData! data) -> void
+CordSharp.Voice.Gateway.VoiceClientConnects
+CordSharp.Voice.Gateway.VoiceClientConnects.user_ids -> ulong[]!
+CordSharp.Voice.Gateway.VoiceClientConnects.VoiceClientConnects() -> void
+CordSharp.Voice.Gateway.VoiceClientDisconnect
+CordSharp.Voice.Gateway.VoiceClientDisconnect.user_id -> ulong
+CordSharp.Voice.Gateway.VoiceClientDisconnect.VoiceClientDisconnect() -> void
+CordSharp.Voice.Gateway.VoiceIdentify
+CordSharp.Voice.Gateway.VoiceIdentify.channel_id -> string!
+CordSharp.Voice.Gateway.VoiceIdentify.max_dave_protocol_version -> int?
+CordSharp.Voice.Gateway.VoiceIdentify.server_id -> string!
+CordSharp.Voice.Gateway.VoiceIdentify.session_id -> string!
+CordSharp.Voice.Gateway.VoiceIdentify.token -> string!
+CordSharp.Voice.Gateway.VoiceIdentify.user_id -> string!
+CordSharp.Voice.Gateway.VoiceIdentify.VoiceIdentify(string! server_id, string! user_id, string! session_id, string! token, string! channel_id, int? max_dave_protocol_version) -> void
+CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Clients_Connect = 11 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Client_Disconnect = 13 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Client_flags = 18 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Client_Platform = 20 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_Execute_Transition = 22 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_MLS_Announce_Commit_Transition = 29 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_MLS_Commit_Welcome = 28 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_MLS_External_Sender = 25 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_MLS_Invalid_Commit_Welcome = 31 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_MLS_Key_Package = 26 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_MLS_Proposals = 27 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_MLS_Welcome = 30 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_Prepare_Epoch = 24 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_Prepare_Transition = 21 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.DAVE_Transition_Ready = 23 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Heartbeat = 3 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Heartbeat_ACK = 6 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Hello = 8 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Identify = 0 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Media_Sink_Wants = 15 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Ready = 2 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Resume = 7 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Resumed = 9 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Select_Protocol = 1 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Session_Description = 4 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Session_Update = 16 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Speaking = 5 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Speed_Test = 19 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoiceOpCode.Video = 12 -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoicePacket
+CordSharp.Voice.Gateway.VoicePacket.bytes -> byte[]!
+CordSharp.Voice.Gateway.VoicePacket.GetAs<Otype>() -> CordSharp.Voice.Gateway.VoicePacketD<Otype>!
+CordSharp.Voice.Gateway.VoicePacket.op -> CordSharp.Voice.Gateway.VoiceOpCode
+CordSharp.Voice.Gateway.VoicePacket.seq -> int?
+CordSharp.Voice.Gateway.VoicePacket.VoicePacket() -> void
+CordSharp.Voice.Gateway.VoicePacketD<dType>
+CordSharp.Voice.Gateway.VoicePacketD<dType>.d -> dType
+CordSharp.Voice.Gateway.VoicePacketD<dType>.VoicePacketD() -> void
+CordSharp.Voice.LibSodium.EncryptionMode
+CordSharp.Voice.LibSodium.EncryptionMode.aead_aes256_gcm_rtpsize = 2 -> CordSharp.Voice.LibSodium.EncryptionMode
+CordSharp.Voice.LibSodium.EncryptionMode.aead_xchacha20_poly1305_rtpsize = 1 -> CordSharp.Voice.LibSodium.EncryptionMode
+CordSharp.Voice.LibSodium.EncryptionMode.plain = 0 -> CordSharp.Voice.LibSodium.EncryptionMode
+CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm
+CordSharp.Voice.Opus.OpusFrameDecoder
+CordSharp.Voice.Opus.OpusFrameDecoder.Conceal(System.Span<short> pcm) -> int
+CordSharp.Voice.Opus.OpusFrameDecoder.Decode(System.ReadOnlySpan<byte> opus, System.Span<short> pcm) -> int
+CordSharp.Voice.Opus.OpusFrameDecoder.Dispose() -> void
+CordSharp.Voice.Opus.OpusFrameDecoder.OpusFrameDecoder() -> void
+CordSharp.Voice.VoiceAvailability
+CordSharp.Voice.VoiceClient
+CordSharp.Voice.VoiceClient.AudioReceived -> System.EventHandler<CordSharp.Voice.VoiceReceivedEventArgs!>!
+CordSharp.Voice.VoiceClient.DecodeReceivedAudio.get -> bool
+CordSharp.Voice.VoiceClient.DecodeReceivedAudio.set -> void
+CordSharp.Voice.VoiceClient.HasAudioReceivers.get -> bool
+CordSharp.Voice.VoiceClient.Mixer.get -> CordSharp.Voice.Audio.AudioMixer!
+CordSharp.Voice.VoiceClient.Mixer.set -> void
+CordSharp.Voice.VoiceClient.OnAudioReceived(CordSharp.Voice.VoiceReceivedEventArgs! args) -> void
+CordSharp.Voice.VoiceClient.OnUserSpeaking(CordSharp.Voice.VoiceSpeakingEventArgs! args) -> void
+CordSharp.Voice.VoiceClient.ReceiveAudio.get -> bool
+CordSharp.Voice.VoiceClient.ReceiveAudio.set -> void
+CordSharp.Voice.VoiceClient.UserSpeaking -> System.EventHandler<CordSharp.Voice.VoiceSpeakingEventArgs!>!
+CordSharp.Voice.VoiceClient.VoiceClient() -> void
+CordSharp.Voice.VoiceClientExtensions
+CordSharp.Voice.VoiceReceivedEventArgs
+CordSharp.Voice.VoiceReceivedEventArgs.Opus.get -> byte[]!
+CordSharp.Voice.VoiceReceivedEventArgs.Opus.init -> void
+CordSharp.Voice.VoiceReceivedEventArgs.Pcm.get -> byte[]!
+CordSharp.Voice.VoiceReceivedEventArgs.Pcm.init -> void
+CordSharp.Voice.VoiceReceivedEventArgs.Sequence.get -> ushort
+CordSharp.Voice.VoiceReceivedEventArgs.Sequence.init -> void
+CordSharp.Voice.VoiceReceivedEventArgs.Ssrc.get -> uint
+CordSharp.Voice.VoiceReceivedEventArgs.Ssrc.init -> void
+CordSharp.Voice.VoiceReceivedEventArgs.Timestamp.get -> uint
+CordSharp.Voice.VoiceReceivedEventArgs.Timestamp.init -> void
+CordSharp.Voice.VoiceReceivedEventArgs.UserId.get -> ulong
+CordSharp.Voice.VoiceReceivedEventArgs.UserId.init -> void
+CordSharp.Voice.VoiceReceivedEventArgs.VoiceReceivedEventArgs() -> void
+CordSharp.Voice.VoiceSpeakingEventArgs
+CordSharp.Voice.VoiceSpeakingEventArgs.Speaking.get -> int
+CordSharp.Voice.VoiceSpeakingEventArgs.Speaking.init -> void
+CordSharp.Voice.VoiceSpeakingEventArgs.Ssrc.get -> uint
+CordSharp.Voice.VoiceSpeakingEventArgs.Ssrc.init -> void
+CordSharp.Voice.VoiceSpeakingEventArgs.UserId.get -> ulong
+CordSharp.Voice.VoiceSpeakingEventArgs.UserId.init -> void
+CordSharp.Voice.VoiceSpeakingEventArgs.VoiceSpeakingEventArgs() -> void
+static CordSharp.Voice.Audio.PcmClip.FromBytes(System.ReadOnlySpan<byte> pcm, string! name = null) -> CordSharp.Voice.Audio.PcmClip!
+static CordSharp.Voice.Audio.PcmFormat.FramesToTime(long frames) -> System.TimeSpan
+static CordSharp.Voice.Audio.PcmFormat.TimeToFrames(System.TimeSpan time) -> long
+static CordSharp.Voice.Gateway.VoicePacket.Decode(byte[]! packet) -> CordSharp.Voice.Gateway.VoicePacket!
+static CordSharp.Voice.Gateway.VoicePacket.EncodeBinary(CordSharp.Voice.Gateway.VoicePacket! packet) -> byte[]!
+static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.Decrypt(System.ReadOnlySpan<byte> source, System.Span<byte> target, System.ReadOnlySpan<byte> key, System.ReadOnlySpan<byte> nonce, System.ReadOnlySpan<byte> ad) -> int
+static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.Encrypt(System.ReadOnlySpan<byte> source, System.Span<byte> target, System.ReadOnlySpan<byte> key, System.ReadOnlySpan<byte> nonce, System.ReadOnlySpan<byte> ad) -> void
+static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.InitializeLibsodium() -> void
+static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.IsAeadAes256GcmCompatible() -> bool
+static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.SodiumKeySize.get -> int
+static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.SodiumMacSize.get -> int
+static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.SodiumNonceSize.get -> int
+static CordSharp.Voice.VoiceAvailability.IsAvailable.get -> bool
+static CordSharp.Voice.VoiceAvailability.Problem.get -> string?
+static CordSharp.Voice.VoiceClientExtensions.CreateVoice(this CordSharp.DiscordClient! client, CordSharp.DiscordTypes.RestTypes.Channel! channel, System.EventHandler<System.EventArgs!>! empty, System.EventHandler<System.Net.WebSockets.WebSocketCloseStatus>! playerDc, System.EventHandler<System.EventArgs!>! playerVoiceReady, bool forceRejoin = false, bool receiveAudio = false, CordSharp.Voice.Audio.AudioMixer! mixer = null) -> CordSharp.Voice.VoiceClient!
+virtual CordSharp.Voice.Audio.MixerTrack.OnFinished(CordSharp.Voice.Audio.TrackEndReason reason) -> void
+virtual CordSharp.Voice.VoiceClient.OnReceiveAudioChanged(bool receive) -> void

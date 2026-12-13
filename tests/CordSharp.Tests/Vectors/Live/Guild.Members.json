@@ -1,0 +1,693 @@
+{
+  "test": "Guild.Members",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/members/1018540702304626715",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671768.043",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "e06f83c33559dfd4dc34f5666fdfa1d3"
+      },
+      "response": {
+        "avatar": null,
+        "banner": null,
+        "communication_disabled_until": null,
+        "flags": 0,
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "nick": null,
+        "pending": false,
+        "premium_since": null,
+        "roles": [
+          "1571185462650081283"
+        ],
+        "unusual_dm_activity_until": null,
+        "collectibles": null,
+        "display_name_styles": null,
+        "member_gaming_leaderboard_data": null,
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "mute": false,
+        "deaf": false
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/members/search",
+      "query": "?query=Liv&limit=100",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671777.249",
+        "X-RateLimit-Reset-After": "10.000",
+        "X-RateLimit-Bucket": "d721eda6a63e6522373d361f98e4b58b"
+      },
+      "response": [
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "1571185462650081283"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "mute": false,
+          "deaf": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/members",
+      "query": "?limit=1000&after=0",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671777.490",
+        "X-RateLimit-Reset-After": "10.000",
+        "X-RateLimit-Bucket": "14bcf0781dad097b39d603c7d772f784"
+      },
+      "response": [
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2022-05-20T22:52:36.896+02:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "8387770566032682090",
+            "username": "user_ad95ddc9",
+            "avatar": "bccd0f4f516174fa96e87eded59c21e2",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_950da5c4",
+            "avatar_decoration_data": {
+              "asset": "a_94febf08c37b21ee5ed92c49ef98bf00",
+              "sku_id": "1366494385583165630",
+              "expires_at": null
+            },
+            "collectibles": {
+              "nameplate": {
+                "sku_id": "1538991722535714867",
+                "asset": "nameplates/spirit_wolf/1538991722535714867/",
+                "label": "A close-up of a white wolf's glistening purple eye",
+                "palette": "white"
+              }
+            },
+            "display_name_styles": {
+              "font_id": 7,
+              "effect_id": 2,
+              "colors": [
+                852245,
+                15366368
+              ]
+            },
+            "banner_color": null,
+            "clan": {
+              "identity_guild_id": "2014932612424598946",
+              "identity_enabled": true,
+              "tag": "TAG0",
+              "badge": "acde389e7f8f675c2ef7deccc2dcedf6"
+            },
+            "primary_guild": {
+              "identity_guild_id": "2014932612424598946",
+              "identity_enabled": true,
+              "tag": "TAG0",
+              "badge": "acde389e7f8f675c2ef7deccc2dcedf6"
+            }
+          },
+          "mute": false,
+          "deaf": false
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2025-01-18T10:44:53.048+01:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "921767144277041234"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "1344037007110825436",
+            "username": "user_8b3a4691",
+            "avatar": "2df64e9227f6c831400e15bccffd48b8",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_3a235b5a",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "mute": false,
+          "deaf": false
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2021-11-28T13:35:55.972+01:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "966751330683215872",
+            "962811149110345798",
+            "1567112411075584141",
+            "921767144277041234",
+            "1400900073155596318"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "5936465347377827257",
+            "username": "user_2823909d",
+            "avatar": "6531bfed693df9952cee06885073ae57",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_ac843e3c",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "mute": false,
+          "deaf": false
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": "2025-11-24T18:59:52.357+01:00",
+          "flags": 0,
+          "joined_at": "2022-04-23T15:02:09.819+02:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "966751330683215872",
+            "921767144277041234"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "7013130632084151356",
+            "username": "user_074c1adb",
+            "avatar": "7f4e19cd43cbf5a69c503bece778f490",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_5cd22084",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": {
+              "identity_guild_id": "2014932612424598946",
+              "identity_enabled": true,
+              "tag": "TAG0",
+              "badge": "acde389e7f8f675c2ef7deccc2dcedf6"
+            },
+            "primary_guild": {
+              "identity_guild_id": "2014932612424598946",
+              "identity_enabled": true,
+              "tag": "TAG0",
+              "badge": "acde389e7f8f675c2ef7deccc2dcedf6"
+            }
+          },
+          "mute": false,
+          "deaf": false
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2022-02-17T23:19:57.25+01:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "921767144277041234"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "2082542502247582715",
+            "username": "user_c48e2d09",
+            "avatar": "ce80752f8ca51cc050d38614ee4b5461",
+            "discriminator": "0",
+            "public_flags": 0,
+            "flags": 0,
+            "banner": null,
+            "accent_color": null,
+            "global_name": "user_fb4ba0f3",
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": {
+              "identity_guild_id": "2305094381051582558",
+              "identity_enabled": true,
+              "tag": "TAG0",
+              "badge": "b539cac713132e88207bda939d45ad75"
+            },
+            "primary_guild": {
+              "identity_guild_id": "2305094381051582558",
+              "identity_enabled": true,
+              "tag": "TAG0",
+              "badge": "b539cac713132e88207bda939d45ad75"
+            }
+          },
+          "mute": false,
+          "deaf": false
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2021-12-28T22:29:04.598+01:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "967411721503391754",
+            "925500627444981782"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "5780657394448362246",
+            "username": "user_e425deb7",
+            "avatar": "dd59b1b043fb4b479c372232119aa1a5",
+            "discriminator": "1821",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "mute": false,
+          "deaf": false
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2022-01-04T19:59:47.118+01:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "967411721503391754",
+            "927999772047077447"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "4002440785589310785",
+            "username": "user_45acb0df",
+            "avatar": "dd59b1b043fb4b479c372232119aa1a5",
+            "discriminator": "2062",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "mute": false,
+          "deaf": false
+        },
+        {
+          "avatar": null,
+          "banner": null,
+          "communication_disabled_until": null,
+          "flags": 0,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "nick": null,
+          "pending": false,
+          "premium_since": null,
+          "roles": [
+            "1571185462650081283"
+          ],
+          "unusual_dm_activity_until": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "member_gaming_leaderboard_data": null,
+          "user": {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "mute": false,
+          "deaf": false
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/members/@me",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "nick": "lt 1114155416"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "20",
+        "X-RateLimit-Remaining": "19",
+        "X-RateLimit-Reset": "1794672067.724",
+        "X-RateLimit-Reset-After": "300.000",
+        "X-RateLimit-Bucket": "8499656c475adee8b6ee27177cacfaa5"
+      },
+      "response": {
+        "avatar": null,
+        "banner": null,
+        "communication_disabled_until": null,
+        "flags": 0,
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "nick": "lt 1114155416",
+        "pending": false,
+        "premium_since": null,
+        "roles": [
+          "1571185462650081283"
+        ],
+        "unusual_dm_activity_until": null,
+        "collectibles": null,
+        "display_name_styles": null,
+        "member_gaming_leaderboard_data": null,
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "mute": false,
+        "deaf": false,
+        "bio": "",
+        "permissions": "18014398509481983"
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/members/@me",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "nick": null
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "20",
+        "X-RateLimit-Remaining": "18",
+        "X-RateLimit-Reset": "1794672067.724",
+        "X-RateLimit-Reset-After": "299.700",
+        "X-RateLimit-Bucket": "8499656c475adee8b6ee27177cacfaa5"
+      },
+      "response": {
+        "avatar": null,
+        "banner": null,
+        "communication_disabled_until": null,
+        "flags": 0,
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "nick": null,
+        "pending": false,
+        "premium_since": null,
+        "roles": [
+          "1571185462650081283"
+        ],
+        "unusual_dm_activity_until": null,
+        "collectibles": null,
+        "display_name_styles": null,
+        "member_gaming_leaderboard_data": null,
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "mute": false,
+        "deaf": false,
+        "bio": "",
+        "permissions": "18014398509481983"
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "GUILD_MEMBER_UPDATE",
+      "s": 142,
+      "op": 0,
+      "d": {
+        "user": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "unusual_dm_activity_until": null,
+        "roles": [
+          "1571185462650081283"
+        ],
+        "premium_since": null,
+        "pending": false,
+        "nick": "lt 1114155416",
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "guild_id": "5351030177824257598",
+        "flags": 0,
+        "communication_disabled_until": null,
+        "banner": null,
+        "avatar": null
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 143,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1018540702304626715",
+        "id": "1571192015578726511",
+        "changes": [
+          {
+            "new_value": "lt 1114155416",
+            "key": "nick"
+          }
+        ],
+        "action_type": 24,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_MEMBER_UPDATE",
+      "s": 144,
+      "op": 0,
+      "d": {
+        "user": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "unusual_dm_activity_until": null,
+        "roles": [
+          "1571185462650081283"
+        ],
+        "premium_since": null,
+        "pending": false,
+        "nick": null,
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "guild_id": "5351030177824257598",
+        "flags": 0,
+        "communication_disabled_until": null,
+        "banner": null,
+        "avatar": null
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 145,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1018540702304626715",
+        "id": "1571192016854061120",
+        "changes": [
+          {
+            "old_value": "lt 1114155416",
+            "key": "nick"
+          }
+        ],
+        "action_type": 24,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

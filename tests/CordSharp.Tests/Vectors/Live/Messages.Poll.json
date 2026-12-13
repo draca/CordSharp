@@ -1,0 +1,356 @@
+{
+  "test": "Messages.Poll",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "recorded_at": "2026-11-14T16:10:09.7208131Z",
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/channels/1571195509207470221/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "poll": {
+          "allow_multiselect": false,
+          "answers": [
+            {
+              "poll_media": {
+                "text": "Yes"
+              }
+            },
+            {
+              "poll_media": {
+                "text": "No"
+              }
+            }
+          ],
+          "duration": 1,
+          "layout_type": 1,
+          "question": {
+            "text": "Live test?"
+          }
+        }
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794672602.008",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T17:10:01.036+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571195510214099025",
+        "channel_id": "1571195509207470221",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "poll": {
+          "question": {
+            "text": "Live test?"
+          },
+          "answers": [
+            {
+              "answer_id": 1,
+              "poll_media": {
+                "text": "Yes"
+              }
+            },
+            {
+              "answer_id": 2,
+              "poll_media": {
+                "text": "No"
+              }
+            }
+          ],
+          "expiry": "2026-11-14T18:10:01.028803+01:00",
+          "allow_multiselect": false,
+          "layout_type": 1,
+          "results": {
+            "answer_counts": [],
+            "is_finalized": false
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571195509207470221/polls/1571195510214099025/answers/1",
+      "query": "?limit=100",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {},
+      "response": {
+        "users": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/channels/1571195509207470221/polls/1571195510214099025/expire",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794672601.470",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "88c7aeca41edfa2a07de2e5e75467c93"
+      },
+      "response": {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T17:10:01.036+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571195510214099025",
+        "channel_id": "1571195509207470221",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "poll": {
+          "question": {
+            "text": "Live test?"
+          },
+          "answers": [
+            {
+              "answer_id": 1,
+              "poll_media": {
+                "text": "Yes"
+              }
+            },
+            {
+              "answer_id": 2,
+              "poll_media": {
+                "text": "No"
+              }
+            }
+          ],
+          "expiry": "2026-11-14T17:10:01.494765+01:00",
+          "allow_multiselect": false,
+          "layout_type": 1,
+          "results": {
+            "answer_counts": [],
+            "is_finalized": false
+          }
+        }
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 7,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T17:10:01.036+01:00",
+        "poll": {
+          "question": {
+            "text": "Live test?"
+          },
+          "layout_type": 1,
+          "expiry": "2026-11-14T18:10:01.028803+01:00",
+          "answers": [
+            {
+              "poll_media": {
+                "text": "Yes"
+              },
+              "answer_id": 1
+            },
+            {
+              "poll_media": {
+                "text": "No"
+              },
+              "answer_id": 2
+            }
+          ],
+          "allow_multiselect": false
+        },
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571195510214099025",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571195509207470221",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_UPDATE",
+      "s": 8,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T17:10:01.036+01:00",
+        "poll": {
+          "question": {
+            "text": "Live test?"
+          },
+          "layout_type": 1,
+          "expiry": "2026-11-14T17:10:01.494765+01:00",
+          "answers": [
+            {
+              "poll_media": {
+                "text": "Yes"
+              },
+              "answer_id": 1
+            },
+            {
+              "poll_media": {
+                "text": "No"
+              },
+              "answer_id": 2
+            }
+          ],
+          "allow_multiselect": false
+        },
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571195510214099025",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571195509207470221",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

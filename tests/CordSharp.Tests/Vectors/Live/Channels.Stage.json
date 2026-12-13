@@ -1,0 +1,35 @@
+{
+  "test": "Channels.Stage",
+  "outcome": "Skipped",
+  "message": "stage channels not available here: 400 50024: Cannot execute action on this channel type",
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "name": "livetest-stage",
+        "parent_id": "1571191550632001576",
+        "type": 13
+      },
+      "status": 400,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1989",
+        "X-RateLimit-Reset": "1794758056.976",
+        "X-RateLimit-Reset-After": "86362.306",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "message": "Cannot execute action on this channel type",
+        "code": 50024
+      }
+    }
+  ],
+  "gateway": [],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

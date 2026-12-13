@@ -1,0 +1,60 @@
+{
+  "test": "Application.ReadOnlyApplicationData",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "GET",
+      "path": "/applications/1018540702304626715/skus",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "6",
+        "X-RateLimit-Remaining": "5",
+        "X-RateLimit-Reset": "1794671781.125",
+        "X-RateLimit-Reset-After": "0.833",
+        "X-RateLimit-Bucket": "7f9846ca4dfc22f5c12b9109b91dbfd2"
+      },
+      "response": []
+    },
+    {
+      "method": "GET",
+      "path": "/applications/1018540702304626715/entitlements",
+      "query": "?exclude_ended=false&limit=100",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "250",
+        "X-RateLimit-Remaining": "249",
+        "X-RateLimit-Reset": "1794671780.727",
+        "X-RateLimit-Reset-After": "0.240",
+        "X-RateLimit-Bucket": "bc8da8f5871f7f4d612f2ae771f31eda"
+      },
+      "response": []
+    },
+    {
+      "method": "GET",
+      "path": "/applications/1018540702304626715/role-connections/metadata",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671781.701",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "f93b7885dea7ae0d0280d88aeacfc338"
+      },
+      "response": []
+    }
+  ],
+  "gateway": [],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

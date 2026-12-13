@@ -1,0 +1,204 @@
+{
+  "test": "Messages.Attachments",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/channels/1571191552057942217/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "multipart": [
+          {
+            "name": "payload_json",
+            "filename": null,
+            "length": 218,
+            "body": {
+              "allowed_mentions": {
+                "parse": [
+                  "users",
+                  "roles"
+                ],
+                "replied_user": true
+              },
+              "attachments": [
+                {
+                  "filename": "notes.txt",
+                  "id": "0",
+                  "size": 21,
+                  "url": null
+                },
+                {
+                  "filename": "image.png",
+                  "id": "1",
+                  "size": 292,
+                  "url": null
+                }
+              ],
+              "content": "with files"
+            }
+          },
+          {
+            "name": "files[0]",
+            "filename": "notes.txt",
+            "length": 21
+          },
+          {
+            "name": "files[1]",
+            "filename": "image.png",
+            "length": 292
+          }
+        ]
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "1",
+        "X-RateLimit-Reset": "1794671673.534",
+        "X-RateLimit-Reset-After": "3.095",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "with files",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [
+          {
+            "id": "1571191607166894090",
+            "filename": "notes.txt",
+            "size": 21,
+            "url": "https://cdn.discordapp.com/attachments/1571191552057942217/1571191607166894090/notes.txt?ex=6af9d5b6&is=6af88436&hm=df109f8873d434dfd16967b903a8204474cf8f8a3080656788ce04b3b4697b88&",
+            "proxy_url": "https://media.discordapp.net/attachments/1571191552057942217/1571191607166894090/notes.txt?ex=6af9d5b6&is=6af88436&hm=df109f8873d434dfd16967b903a8204474cf8f8a3080656788ce04b3b4697b88&",
+            "content_type": "text/plain; charset=utf-8",
+            "content_scan_version": 4
+          },
+          {
+            "id": "1571191607385001995",
+            "filename": "image.png",
+            "size": 292,
+            "url": "https://cdn.discordapp.com/attachments/1571191552057942217/1571191607385001995/image.png?ex=6af9d5b6&is=6af88436&hm=b5df9d11636b72165cf01a2f423decb2472affcf2d944d3c5730f2df4f788005&",
+            "proxy_url": "https://media.discordapp.net/attachments/1571191552057942217/1571191607385001995/image.png?ex=6af9d5b6&is=6af88436&hm=b5df9d11636b72165cf01a2f423decb2472affcf2d944d3c5730f2df4f788005&",
+            "width": 64,
+            "height": 64,
+            "content_type": "image/png",
+            "content_scan_version": 4,
+            "placeholder": "IAgCBwCHh4c4KAeHeHhycXcHeIePiAgI",
+            "placeholder_version": 1
+          }
+        ],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:54:30.581+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191607603110000",
+        "channel_id": "1571191552057942217",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 16,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:54:30.581+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573873+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571191607603110000",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "with files",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191552057942217",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [
+          {
+            "url": "https://cdn.discordapp.com/attachments/1571191552057942217/1571191607166894090/notes.txt?ex=6af9d5b6&is=6af88436&hm=df109f8873d434dfd16967b903a8204474cf8f8a3080656788ce04b3b4697b88&",
+            "size": 21,
+            "proxy_url": "https://media.discordapp.net/attachments/1571191552057942217/1571191607166894090/notes.txt?ex=6af9d5b6&is=6af88436&hm=df109f8873d434dfd16967b903a8204474cf8f8a3080656788ce04b3b4697b88&",
+            "id": "1571191607166894090",
+            "filename": "notes.txt",
+            "content_type": "text/plain; charset=utf-8",
+            "content_scan_version": 4
+          },
+          {
+            "width": 64,
+            "url": "https://cdn.discordapp.com/attachments/1571191552057942217/1571191607385001995/image.png?ex=6af9d5b6&is=6af88436&hm=b5df9d11636b72165cf01a2f423decb2472affcf2d944d3c5730f2df4f788005&",
+            "size": 292,
+            "proxy_url": "https://media.discordapp.net/attachments/1571191552057942217/1571191607385001995/image.png?ex=6af9d5b6&is=6af88436&hm=b5df9d11636b72165cf01a2f423decb2472affcf2d944d3c5730f2df4f788005&",
+            "placeholder_version": 1,
+            "placeholder": "IAgCBwCHh4c4KAeHeHhycXcHeIePiAgI",
+            "id": "1571191607385001995",
+            "height": 64,
+            "filename": "image.png",
+            "content_type": "image/png",
+            "content_scan_version": 4
+          }
+        ],
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

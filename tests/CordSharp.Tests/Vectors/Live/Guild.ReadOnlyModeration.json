@@ -1,0 +1,110 @@
+{
+  "test": "Guild.ReadOnlyModeration",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/bans",
+      "query": "?limit=10",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671778.919",
+        "X-RateLimit-Reset-After": "10.000",
+        "X-RateLimit-Bucket": "83e94e3c4c6450a5b436362b24f81d03"
+      },
+      "response": []
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/bans/1018540702304626715",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 404,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671769.119",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "f1cd901205c1e102aadbc5937832a4da"
+      },
+      "response": {
+        "message": "Unknown Ban",
+        "code": 10026
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/prune",
+      "query": "?days=30",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671769.314",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "9095ea8f1508e2143eb56dacd1a130bc"
+      },
+      "response": {
+        "pruned": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/widget",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671769.555",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "330e1265ffd552831ab1a29e96f81013"
+      },
+      "response": {
+        "enabled": false,
+        "channel_id": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/onboarding",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671781.735",
+        "X-RateLimit-Reset-After": "12.000",
+        "X-RateLimit-Bucket": "176a5db3b5128fbe7cf21d669f16ddf1"
+      },
+      "response": {
+        "guild_id": "5351030177824257598",
+        "prompts": [],
+        "default_channel_ids": [],
+        "enabled": false,
+        "mode": 0,
+        "below_requirements": false,
+        "responses": [],
+        "onboarding_prompts_seen": {},
+        "onboarding_responses_seen": {}
+      }
+    }
+  ],
+  "gateway": [],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

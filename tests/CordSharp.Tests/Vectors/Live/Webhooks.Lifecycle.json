@@ -1,0 +1,926 @@
+{
+  "test": "Webhooks.Lifecycle",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-webhooks",
+        "parent_id": "1571191550632001576",
+        "type": 0
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1987",
+        "X-RateLimit-Reset": "1794758056.964",
+        "X-RateLimit-Reset-After": "86327.084",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "id": "1571191856618938448",
+        "type": 0,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-webhooks",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "topic": null,
+        "position": 12,
+        "permission_overwrites": [],
+        "nsfw": false
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/channels/1571191856618938448/webhooks",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-hook",
+        "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAABMXPacAAACQElEQVR4nO3cwWkDMRCGUXXli3tJa+4lF5cVAoHgsL6F/XZ3Hvg4B/GPpRF+yOt5f2x+bp8fmx/1/5vPkn77bdtogO/+nnv9bwOkv/NJ+9IA6e8/534bIP3klvHTAOlXd7zvBkg/vGEv6Yfpv21AtZqB9evUq79A/Tr16i9Qvw61moH161CrGVi/DrWagfXrUKsZWL9OvfoL1POAuFs8IN4rPCA+qXhAPCd4QDyleUB8R+IBZfo8IE6fB8Tp84A4fR7Q/zLBA8r0eUCcPg+I0+cBcfo8IE6fB8Tp84A4fR7QyyUPKNPnAXH6PCBOnwfE6fOAOH0eEKfPA+L0eQAPuE+v9z4g7pb3AfFe8T4gPqm8D4jnhPcB8ZT2PoAHzK7nAXG3vA+I94r3AfFJ5X1APCf8X1A8pf1fUHxH8n9BPGB2vfcBcbd4QLxXeEB8UvGAeE7wgHhK84D4jsQDeMDseh4Qd4sHxHuFB8QnFQ+I5wQPiKc0D4jvSDyAB8yu5wFxt3hAvFd4QHxS8YB4TvCAeErzgPiOxAN4wOx6HhB3iwfEe4UHxCcVD4jnBA+IpzQPiO9IPIAHzK7nAXG3eEC8V3hAfFLxgHhO8IB4SvOA+I7EA3jA7HoeEHeLB8R7hQfEJxUPiOcED4inNA+I70g8gAfMrucBcbd4QLxXeEB8UvGAeE7wgHhK84D4jsQDeMDseh4Qd4sHxHuFB8QnFQ+I5wQPiKc0D4jvSDyAB8yu5wFxt3hAvFd4QHxS8YBHOye+ACq8pZKSoz0IAAAAAElFTkSuQmCC"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671730.202",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "ddd4ec7fb8da5ab8c25794246be10bbd"
+      },
+      "response": {
+        "application_id": "1018540702304626715",
+        "avatar": "e3ac06e216720d6cf1a6798a5d8c63ee",
+        "channel_id": "1571191856618938448",
+        "guild_id": "5351030177824257598",
+        "id": "1254353695320948815",
+        "name": "livetest-hook",
+        "type": 1,
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "token": "E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO",
+        "url": "https://discord.com/api/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571191856618938448/webhooks",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671730.851",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "a5823fec22cce7359b3a2bc470f87f64"
+      },
+      "response": [
+        {
+          "application_id": "1018540702304626715",
+          "avatar": "e3ac06e216720d6cf1a6798a5d8c63ee",
+          "channel_id": "1571191856618938448",
+          "guild_id": "5351030177824257598",
+          "id": "1254353695320948815",
+          "name": "livetest-hook",
+          "type": 1,
+          "user": {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "token": "E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO",
+          "url": "https://discord.com/api/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/webhooks",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671731.119",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "f7d13d81d652a4319beaf3427b569921"
+      },
+      "response": [
+        {
+          "application_id": "1018540702304626715",
+          "avatar": "e3ac06e216720d6cf1a6798a5d8c63ee",
+          "channel_id": "1571191856618938448",
+          "guild_id": "5351030177824257598",
+          "id": "1254353695320948815",
+          "name": "livetest-hook",
+          "type": 1,
+          "user": {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "token": "E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO",
+          "url": "https://discord.com/api/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/webhooks/1254353695320948815",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671731.374",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "aae5eecba77c5ad3537cb088a72426c8"
+      },
+      "response": {
+        "application_id": "1018540702304626715",
+        "avatar": "e3ac06e216720d6cf1a6798a5d8c63ee",
+        "channel_id": "1571191856618938448",
+        "guild_id": "5351030177824257598",
+        "id": "1254353695320948815",
+        "name": "livetest-hook",
+        "type": 1,
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "token": "E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO",
+        "url": "https://discord.com/api/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO"
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/webhooks/1254353695320948815",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "name": "user_50a9b2ae"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671731.578",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "5f7b5f070ff366e8583543d7bff584c3"
+      },
+      "response": {
+        "application_id": "1018540702304626715",
+        "avatar": "e3ac06e216720d6cf1a6798a5d8c63ee",
+        "channel_id": "1571191856618938448",
+        "guild_id": "5351030177824257598",
+        "id": "1254353695320948815",
+        "name": "user_50a9b2ae",
+        "type": 1,
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "token": "E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO",
+        "url": "https://discord.com/api/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO",
+      "query": "?wait=true",
+      "audit_log_reason": null,
+      "request": {
+        "username": "user_03dc43bd",
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "from a webhook"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671732.330",
+        "X-RateLimit-Reset-After": "0.400",
+        "X-RateLimit-Bucket": "3d2712a9e4fe17cc9d3fed4a8e672e5f"
+      },
+      "response": {
+        "type": 0,
+        "content": "from a webhook",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:55:32.007+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191865242427544",
+        "channel_id": "1571191856618938448",
+        "author": {
+          "id": "1254353695320948815",
+          "username": "user_03dc43bd",
+          "avatar": "55043a8ee91f0d9d77d0a684e6b2b3ce",
+          "discriminator": "0000",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "global_name": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "application_id": "1018540702304626715",
+        "webhook_id": "1254353695320948815"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO",
+      "query": "?wait=true",
+      "audit_log_reason": null,
+      "request": {
+        "multipart": [
+          {
+            "name": "payload_json",
+            "filename": null,
+            "length": 162,
+            "body": {
+              "allowed_mentions": {
+                "parse": [
+                  "users",
+                  "roles"
+                ],
+                "replied_user": true
+              },
+              "attachments": [
+                {
+                  "filename": "hook.txt",
+                  "id": "0",
+                  "size": 12,
+                  "url": null
+                }
+              ],
+              "content": "with a file"
+            }
+          },
+          {
+            "name": "files[0]",
+            "filename": "hook.txt",
+            "length": 12
+          }
+        ]
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "3",
+        "X-RateLimit-Reset": "1794671732.730",
+        "X-RateLimit-Reset-After": "0.423",
+        "X-RateLimit-Bucket": "3d2712a9e4fe17cc9d3fed4a8e672e5f"
+      },
+      "response": {
+        "type": 0,
+        "content": "with a file",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [
+          {
+            "id": "1571191867435909120",
+            "filename": "hook.txt",
+            "size": 12,
+            "url": "https://cdn.discordapp.com/attachments/1571191856618938448/1571191867435909120/hook.txt?ex=6af9d5f4&is=6af88474&hm=e4bd228ef427a1a1a2b7ac3ba5caec4700c3475a8eb1ec73d9acbcbea5c66e3b&",
+            "proxy_url": "https://media.discordapp.net/attachments/1571191856618938448/1571191867435909120/hook.txt?ex=6af9d5f4&is=6af88474&hm=e4bd228ef427a1a1a2b7ac3ba5caec4700c3475a8eb1ec73d9acbcbea5c66e3b&",
+            "content_type": "text/plain; charset=utf-8",
+            "content_scan_version": 0
+          }
+        ],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:55:32.617+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191867800821871",
+        "channel_id": "1571191856618938448",
+        "author": {
+          "id": "1254353695320948815",
+          "username": "user_50a9b2ae",
+          "avatar": "55043a8ee91f0d9d77d0a684e6b2b3ce",
+          "discriminator": "0000",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "global_name": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "application_id": "1018540702304626715",
+        "webhook_id": "1254353695320948815"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO/messages/1571191865242427544",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671733.388",
+        "X-RateLimit-Reset-After": "0.400",
+        "X-RateLimit-Bucket": "3d2712a9e4fe17cc9d3fed4a8e672e5f"
+      },
+      "response": {
+        "type": 0,
+        "content": "from a webhook",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:55:32.007+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "id": "1571191865242427544",
+        "channel_id": "1571191856618938448",
+        "author": {
+          "id": "1254353695320948815",
+          "username": "user_03dc43bd",
+          "avatar": "55043a8ee91f0d9d77d0a684e6b2b3ce",
+          "discriminator": "0000",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "global_name": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "application_id": "1018540702304626715",
+        "webhook_id": "1254353695320948815"
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO/messages/1571191865242427544",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "content": "edited by webhook"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "3",
+        "X-RateLimit-Reset": "1794671733.789",
+        "X-RateLimit-Reset-After": "0.588",
+        "X-RateLimit-Bucket": "3d2712a9e4fe17cc9d3fed4a8e672e5f"
+      },
+      "response": {
+        "type": 0,
+        "content": "edited by webhook",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T16:55:32.007+01:00",
+        "edited_timestamp": "2026-11-14T16:55:33.243416+01:00",
+        "flags": 0,
+        "components": [],
+        "id": "1571191865242427544",
+        "channel_id": "1571191856618938448",
+        "author": {
+          "id": "1254353695320948815",
+          "username": "user_03dc43bd",
+          "avatar": "55043a8ee91f0d9d77d0a684e6b2b3ce",
+          "discriminator": "0000",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "global_name": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false,
+        "application_id": "1018540702304626715",
+        "webhook_id": "1254353695320948815"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/webhooks/1254353695320948815/E9E91l9KIeIu1L8UNLXwn__qM2OgjtmQ0ywVP9IL8oPO-4Ap8pTQxhUCc5wo4tBeHGrO/messages/1571191865242427544",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "3",
+        "X-RateLimit-Reset": "1794671734.187",
+        "X-RateLimit-Reset-After": "0.721",
+        "X-RateLimit-Bucket": "3d2712a9e4fe17cc9d3fed4a8e672e5f"
+      },
+      "response": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/webhooks/1254353695320948815",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671733.761",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "a6b34ee3f64d384cc94fc279fcf98f32"
+      },
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/webhooks/1254353695320948815",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 404,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671734.254",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "aae5eecba77c5ad3537cb088a72426c8"
+      },
+      "response": {
+        "message": "Unknown Webhook",
+        "code": 10015
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "CHANNEL_CREATE",
+      "s": 110,
+      "op": 0,
+      "d": {
+        "version": 1794671729952,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 12,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-webhooks",
+        "last_message_id": null,
+        "id": "1571191856618938448",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 111,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191856618938448",
+        "reason": "live test",
+        "id": "1571191856618938449",
+        "changes": [
+          {
+            "new_value": "livetest-webhooks",
+            "key": "name"
+          },
+          {
+            "new_value": 0,
+            "key": "type"
+          },
+          {
+            "new_value": [],
+            "key": "permission_overwrites"
+          },
+          {
+            "new_value": false,
+            "key": "nsfw"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 10,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_INTEGRATIONS_UPDATE",
+      "s": 112,
+      "op": 0,
+      "d": {
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "INTEGRATION_UPDATE",
+      "s": 113,
+      "op": 0,
+      "d": {
+        "type": "discord",
+        "scopes": [
+          "applications.commands",
+          "bot",
+          "webhook.incoming"
+        ],
+        "name": "user_76f0f21d",
+        "id": "1571185462650081280",
+        "enabled": true,
+        "application": {
+          "type": null,
+          "summary": "",
+          "name": "user_76f0f21d",
+          "is_verified": false,
+          "is_monetized": false,
+          "is_discoverable": false,
+          "id": "1018540702304626715",
+          "icon": null,
+          "flags_new": "565248",
+          "flags": 565248,
+          "description": "",
+          "bot": {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "clan": null,
+            "bot": true,
+            "banner_color": null,
+            "banner": null,
+            "avatar_decoration_data": null,
+            "avatar": null,
+            "accent_color": null
+          }
+        },
+        "account": {
+          "name": "user_76f0f21d",
+          "id": "1018540702304626715"
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "WEBHOOKS_UPDATE",
+      "s": 114,
+      "op": 0,
+      "d": {
+        "guild_id": "5351030177824257598",
+        "channel_id": "1571191856618938448"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 115,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1254353695320948815",
+        "reason": "live test",
+        "id": "1571191859081121813",
+        "changes": [
+          {
+            "new_value": "1571191856618938448",
+            "key": "channel_id"
+          },
+          {
+            "new_value": "1018540702304626715",
+            "key": "application_id"
+          },
+          {
+            "new_value": "livetest-hook",
+            "key": "name"
+          },
+          {
+            "new_value": "e3ac06e216720d6cf1a6798a5d8c63ee",
+            "key": "avatar_hash"
+          },
+          {
+            "new_value": 1,
+            "key": "type"
+          }
+        ],
+        "action_type": 50,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "WEBHOOKS_UPDATE",
+      "s": 116,
+      "op": 0,
+      "d": {
+        "guild_id": "5351030177824257598",
+        "channel_id": "1571191856618938448"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 117,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1254353695320948815",
+        "id": "1571191863812300961",
+        "changes": [
+          {
+            "old_value": "livetest-hook",
+            "new_value": "user_50a9b2ae",
+            "key": "name"
+          }
+        ],
+        "action_type": 51,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 118,
+      "op": 0,
+      "d": {
+        "webhook_id": "1254353695320948815",
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:55:32.007+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "id": "1571191865242427544",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "from a webhook",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191856618938448",
+        "author": {
+          "username": "user_03dc43bd",
+          "id": "1254353695320948815",
+          "global_name": null,
+          "discriminator": "0000",
+          "bot": true,
+          "avatar": "55043a8ee91f0d9d77d0a684e6b2b3ce"
+        },
+        "attachments": [],
+        "application_id": "1018540702304626715",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 119,
+      "op": 0,
+      "d": {
+        "webhook_id": "1254353695320948815",
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:55:32.617+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "id": "1571191867800821871",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "with a file",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191856618938448",
+        "author": {
+          "username": "user_50a9b2ae",
+          "id": "1254353695320948815",
+          "global_name": null,
+          "discriminator": "0000",
+          "bot": true,
+          "avatar": "55043a8ee91f0d9d77d0a684e6b2b3ce"
+        },
+        "attachments": [
+          {
+            "url": "https://cdn.discordapp.com/attachments/1571191856618938448/1571191867435909120/hook.txt?ex=6af9d5f4&is=6af88474&hm=e4bd228ef427a1a1a2b7ac3ba5caec4700c3475a8eb1ec73d9acbcbea5c66e3b&",
+            "size": 12,
+            "proxy_url": "https://media.discordapp.net/attachments/1571191856618938448/1571191867435909120/hook.txt?ex=6af9d5f4&is=6af88474&hm=e4bd228ef427a1a1a2b7ac3ba5caec4700c3475a8eb1ec73d9acbcbea5c66e3b&",
+            "id": "1571191867435909120",
+            "filename": "hook.txt",
+            "content_type": "text/plain; charset=utf-8",
+            "content_scan_version": 0
+          }
+        ],
+        "application_id": "1018540702304626715",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_UPDATE",
+      "s": 120,
+      "op": 0,
+      "d": {
+        "webhook_id": "1254353695320948815",
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T16:55:32.007+01:00",
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "id": "1571191865242427544",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": "2026-11-14T16:55:33.243416+01:00",
+        "content": "edited by webhook",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571191856618938448",
+        "author": {
+          "username": "user_03dc43bd",
+          "id": "1254353695320948815",
+          "global_name": null,
+          "discriminator": "0000",
+          "bot": true,
+          "avatar": "55043a8ee91f0d9d77d0a684e6b2b3ce"
+        },
+        "attachments": [],
+        "application_id": "1018540702304626715",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_DELETE",
+      "s": 121,
+      "op": 0,
+      "d": {
+        "id": "1571191865242427544",
+        "channel_id": "1571191856618938448",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "WEBHOOKS_UPDATE",
+      "s": 122,
+      "op": 0,
+      "d": {
+        "guild_id": "5351030177824257598",
+        "channel_id": "1571191856618938448"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 123,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1254353695320948815",
+        "reason": "live test",
+        "id": "1571191873706528869",
+        "changes": [
+          {
+            "old_value": "1571191856618938448",
+            "key": "channel_id"
+          },
+          {
+            "old_value": "1018540702304626715",
+            "key": "application_id"
+          },
+          {
+            "old_value": "user_50a9b2ae",
+            "key": "name"
+          },
+          {
+            "old_value": "e3ac06e216720d6cf1a6798a5d8c63ee",
+            "key": "avatar_hash"
+          },
+          {
+            "old_value": 1,
+            "key": "type"
+          }
+        ],
+        "action_type": 52,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

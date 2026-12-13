@@ -1,0 +1,417 @@
+{
+  "test": "Guild.ScheduledEvents",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/scheduled-events",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "channel_id": null,
+        "creator": null,
+        "creator_id": null,
+        "description": "created by the live tests",
+        "entity_id": null,
+        "entity_metadata": {
+          "location": "live test"
+        },
+        "entity_type": 3,
+        "guild_id": "5351030177824257598",
+        "id": "0",
+        "name": "livetest-event",
+        "privacy_level": 2,
+        "scheduled_end_time": "2026-11-15T17:56:09.8187871+01:00",
+        "scheduled_start_time": "2026-11-15T16:56:09.8187871+01:00"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671781.911",
+        "X-RateLimit-Reset-After": "12.000",
+        "X-RateLimit-Bucket": "b334726cc9a93bf663fe8dd68e1237ce"
+      },
+      "response": {
+        "id": "1571192024248361111",
+        "guild_id": "5351030177824257598",
+        "name": "livetest-event",
+        "description": "created by the live tests",
+        "channel_id": null,
+        "creator_id": "1018540702304626715",
+        "image": null,
+        "scheduled_start_time": "2026-11-15T16:56:09.818787+01:00",
+        "scheduled_end_time": "2026-11-15T17:56:09.818787+01:00",
+        "status": 1,
+        "entity_type": 3,
+        "entity_id": null,
+        "recurrence_rule": null,
+        "privacy_level": 2,
+        "sku_ids": [],
+        "guild_scheduled_event_exceptions": [],
+        "entity_metadata": {
+          "location": "live test"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/scheduled-events",
+      "query": "?with_user_count=true",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671780.256",
+        "X-RateLimit-Reset-After": "10.000",
+        "X-RateLimit-Bucket": "fdde30d07a60e17de436651e81395c9c"
+      },
+      "response": [
+        {
+          "id": "1571192024248361111",
+          "guild_id": "5351030177824257598",
+          "name": "livetest-event",
+          "description": "created by the live tests",
+          "channel_id": null,
+          "creator_id": "1018540702304626715",
+          "creator": {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          },
+          "image": null,
+          "scheduled_start_time": "2026-11-15T16:56:09.818+01:00",
+          "scheduled_end_time": "2026-11-15T17:56:09.818+01:00",
+          "status": 1,
+          "entity_type": 3,
+          "entity_id": null,
+          "recurrence_rule": null,
+          "user_count": 0,
+          "privacy_level": 2,
+          "sku_ids": [],
+          "guild_scheduled_event_exceptions": [],
+          "entity_metadata": {
+            "location": "live test"
+          }
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/scheduled-events/1571192024248361111",
+      "query": "?with_user_count=true",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1794671776.137",
+        "X-RateLimit-Reset-After": "5.000",
+        "X-RateLimit-Bucket": "715ae5aa1c578afb76ea6547661c3005"
+      },
+      "response": {
+        "id": "1571192024248361111",
+        "guild_id": "5351030177824257598",
+        "name": "livetest-event",
+        "description": "created by the live tests",
+        "channel_id": null,
+        "creator_id": "1018540702304626715",
+        "creator": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "image": null,
+        "scheduled_start_time": "2026-11-15T16:56:09.818+01:00",
+        "scheduled_end_time": "2026-11-15T17:56:09.818+01:00",
+        "status": 1,
+        "entity_type": 3,
+        "entity_id": null,
+        "recurrence_rule": null,
+        "user_count": 0,
+        "privacy_level": 2,
+        "sku_ids": [],
+        "guild_scheduled_event_exceptions": [],
+        "entity_metadata": {
+          "location": "live test"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/scheduled-events/1571192024248361111/users",
+      "query": "?limit=100&with_member=false",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671777.391",
+        "X-RateLimit-Reset-After": "6.000",
+        "X-RateLimit-Bucket": "13081f20490d1af2b3549626f3dcbb2f"
+      },
+      "response": []
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/scheduled-events/1571192024248361111",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "channel_id": null,
+        "creator": null,
+        "creator_id": "1018540702304626715",
+        "description": "modified by the live tests",
+        "entity_id": "0",
+        "entity_metadata": {
+          "location": "live test"
+        },
+        "entity_type": 3,
+        "guild_id": "5351030177824257598",
+        "id": "1571192024248361111",
+        "name": "livetest-event",
+        "privacy_level": 2,
+        "scheduled_end_time": "2026-11-15T17:56:09.818787+01:00",
+        "scheduled_start_time": "2026-11-15T16:56:09.818787+01:00"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671775.625",
+        "X-RateLimit-Reset-After": "4.000",
+        "X-RateLimit-Bucket": "686cfe2bca9caf3e4a34f5cb4523e2f2"
+      },
+      "response": {
+        "id": "1571192024248361111",
+        "guild_id": "5351030177824257598",
+        "name": "livetest-event",
+        "description": "modified by the live tests",
+        "channel_id": null,
+        "creator_id": "1018540702304626715",
+        "image": null,
+        "scheduled_start_time": "2026-11-15T16:56:09.818787+01:00",
+        "scheduled_end_time": "2026-11-15T17:56:09.818787+01:00",
+        "status": 1,
+        "entity_type": 3,
+        "entity_id": null,
+        "recurrence_rule": null,
+        "privacy_level": 2,
+        "sku_ids": [],
+        "guild_scheduled_event_exceptions": [],
+        "entity_metadata": {
+          "location": "live test"
+        }
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/guilds/5351030177824257598/scheduled-events/1571192024248361111",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671776.209",
+        "X-RateLimit-Reset-After": "4.000",
+        "X-RateLimit-Bucket": "d7862bf87fed18d53b586cd57f086425"
+      },
+      "response": ""
+    }
+  ],
+  "gateway": [
+    {
+      "t": "GUILD_SCHEDULED_EVENT_CREATE",
+      "s": 148,
+      "op": 0,
+      "d": {
+        "status": 1,
+        "sku_ids": [],
+        "scheduled_start_time": "2026-11-15T16:56:09.818787+01:00",
+        "scheduled_end_time": "2026-11-15T17:56:09.818787+01:00",
+        "recurrence_rule": null,
+        "privacy_level": 2,
+        "name": "livetest-event",
+        "image": null,
+        "id": "1571192024248361111",
+        "guild_scheduled_event_exceptions": [],
+        "guild_id": "5351030177824257598",
+        "entity_type": 3,
+        "entity_metadata": {
+          "location": "live test"
+        },
+        "entity_id": null,
+        "description": "created by the live tests",
+        "creator_id": "1018540702304626715",
+        "channel_id": null,
+        "auto_start": true
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 149,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192024248361111",
+        "id": "1571192024894541916",
+        "changes": [
+          {
+            "new_value": "livetest-event",
+            "key": "name"
+          },
+          {
+            "new_value": "created by the live tests",
+            "key": "description"
+          },
+          {
+            "new_value": 2,
+            "key": "privacy_level"
+          },
+          {
+            "new_value": 1,
+            "key": "status"
+          },
+          {
+            "new_value": 3,
+            "key": "entity_type"
+          },
+          {
+            "new_value": "2026-11-15T16:56:09.818787+01:00",
+            "key": "scheduled_start_time"
+          },
+          {
+            "new_value": "2026-11-15T17:56:09.818787+01:00",
+            "key": "scheduled_end_time"
+          },
+          {
+            "new_value": "live test",
+            "key": "location"
+          }
+        ],
+        "action_type": 100,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_SCHEDULED_EVENT_UPDATE",
+      "s": 150,
+      "op": 0,
+      "d": {
+        "status": 1,
+        "sku_ids": [],
+        "scheduled_start_time": "2026-11-15T16:56:09.818787+01:00",
+        "scheduled_end_time": "2026-11-15T17:56:09.818787+01:00",
+        "recurrence_rule": null,
+        "privacy_level": 2,
+        "name": "livetest-event",
+        "image": null,
+        "id": "1571192024248361111",
+        "guild_scheduled_event_exceptions": [],
+        "guild_id": "5351030177824257598",
+        "entity_type": 3,
+        "entity_metadata": {
+          "location": "live test"
+        },
+        "entity_id": null,
+        "description": "modified by the live tests",
+        "creator_id": "1018540702304626715",
+        "channel_id": null,
+        "auto_start": true
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 151,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192024248361111",
+        "id": "1571192033002004520",
+        "changes": [
+          {
+            "old_value": "2026-11-15T17:56:09.818+01:00",
+            "new_value": "2026-11-15T17:56:09.818787+01:00",
+            "key": "scheduled_end_time"
+          },
+          {
+            "old_value": "created by the live tests",
+            "new_value": "modified by the live tests",
+            "key": "description"
+          },
+          {
+            "old_value": "2026-11-15T16:56:09.818+01:00",
+            "new_value": "2026-11-15T16:56:09.818787+01:00",
+            "key": "scheduled_start_time"
+          }
+        ],
+        "action_type": 101,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_SCHEDULED_EVENT_DELETE",
+      "s": 152,
+      "op": 0,
+      "d": {
+        "status": 1,
+        "sku_ids": [],
+        "scheduled_start_time": "2026-11-15T16:56:09.818+01:00",
+        "scheduled_end_time": "2026-11-15T17:56:09.818+01:00",
+        "recurrence_rule": null,
+        "privacy_level": 2,
+        "name": "livetest-event",
+        "image": null,
+        "id": "1571192024248361111",
+        "guild_scheduled_event_exceptions": [],
+        "guild_id": "5351030177824257598",
+        "entity_type": 3,
+        "entity_metadata": {
+          "location": "live test"
+        },
+        "entity_id": null,
+        "description": "modified by the live tests",
+        "creator_id": "1018540702304626715",
+        "channel_id": null,
+        "auto_start": true
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

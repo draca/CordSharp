@@ -1,0 +1,21 @@
+{
+  "test": "Gateway.RequestSoundboardSounds",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [],
+  "gateway": [
+    {
+      "t": "SOUNDBOARD_SOUNDS",
+      "s": 8,
+      "op": 0,
+      "d": {
+        "soundboard_sounds": [],
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

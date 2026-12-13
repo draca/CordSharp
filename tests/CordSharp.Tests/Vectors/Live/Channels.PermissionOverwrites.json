@@ -1,0 +1,341 @@
+{
+  "test": "Channels.PermissionOverwrites",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-perms",
+        "parent_id": "1571191550632001576",
+        "type": 0
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1993",
+        "X-RateLimit-Reset": "1794758056.964",
+        "X-RateLimit-Reset-After": "86366.449",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "id": "1571191691367415838",
+        "type": 0,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-perms",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "topic": null,
+        "position": 9,
+        "permission_overwrites": [],
+        "nsfw": false
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/channels/1571191691367415838/permissions/5351030177824257598",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "allow": "64",
+        "deny": "274877906944",
+        "type": 0
+      },
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671700.766",
+        "X-RateLimit-Reset-After": "10.000",
+        "X-RateLimit-Bucket": "6e836da6cef38ba2f3dfd8568a4e9631"
+      },
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/members/1018540702304626715",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671692.034",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "e06f83c33559dfd4dc34f5666fdfa1d3"
+      },
+      "response": {
+        "avatar": null,
+        "banner": null,
+        "communication_disabled_until": null,
+        "flags": 0,
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "nick": null,
+        "pending": false,
+        "premium_since": null,
+        "roles": [
+          "1571185462650081283"
+        ],
+        "unusual_dm_activity_until": null,
+        "collectibles": null,
+        "display_name_styles": null,
+        "member_gaming_leaderboard_data": null,
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "mute": false,
+        "deaf": false
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/channels/1571191691367415838/permissions/5351030177824257598",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "8",
+        "X-RateLimit-Reset": "1794671700.767",
+        "X-RateLimit-Reset-After": "9.466",
+        "X-RateLimit-Bucket": "6e836da6cef38ba2f3dfd8568a4e9631"
+      },
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/channels/1571191691367415838",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671691.513",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "1fffbf023286f3010f01e4db70df9a2c"
+      },
+      "response": {
+        "id": "1571191691367415838",
+        "type": 0,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-perms",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "topic": null,
+        "position": 9,
+        "permission_overwrites": [],
+        "nsfw": false
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "CHANNEL_CREATE",
+      "s": 60,
+      "op": 0,
+      "d": {
+        "version": 1794671690553,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 9,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-perms",
+        "last_message_id": null,
+        "id": "1571191691367415838",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 61,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191691367415838",
+        "reason": "live test",
+        "id": "1571191691367415839",
+        "changes": [
+          {
+            "new_value": "livetest-perms",
+            "key": "name"
+          },
+          {
+            "new_value": 0,
+            "key": "type"
+          },
+          {
+            "new_value": [],
+            "key": "permission_overwrites"
+          },
+          {
+            "new_value": false,
+            "key": "nsfw"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 10,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "CHANNEL_UPDATE",
+      "s": 62,
+      "op": 0,
+      "d": {
+        "version": 1794671690765,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 9,
+        "permission_overwrites": [
+          {
+            "type": 0,
+            "id": "5351030177824257598",
+            "deny": "274877906944",
+            "allow": "64"
+          }
+        ],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-perms",
+        "last_message_id": null,
+        "id": "1571191691367415838",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 63,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191691367415838",
+        "reason": "live test",
+        "options": {
+          "type": "0",
+          "role_name": "@everyone",
+          "id": "5351030177824257598"
+        },
+        "id": "1571191692285972480",
+        "changes": [
+          {
+            "new_value": "5351030177824257598",
+            "key": "id"
+          },
+          {
+            "new_value": 0,
+            "key": "type"
+          },
+          {
+            "new_value": "64",
+            "key": "allow"
+          },
+          {
+            "new_value": "274877906944",
+            "key": "deny"
+          }
+        ],
+        "action_type": 13,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "CHANNEL_UPDATE",
+      "s": 64,
+      "op": 0,
+      "d": {
+        "version": 1794671691300,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 9,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-perms",
+        "last_message_id": null,
+        "id": "1571191691367415838",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 65,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571191691367415838",
+        "reason": "live test",
+        "options": {
+          "type": "0",
+          "role_name": "@everyone",
+          "id": "5351030177824257598"
+        },
+        "id": "1571191694538440948",
+        "changes": [
+          {
+            "old_value": "5351030177824257598",
+            "key": "id"
+          },
+          {
+            "old_value": 0,
+            "key": "type"
+          },
+          {
+            "old_value": 64,
+            "key": "allow"
+          },
+          {
+            "old_value": 274877906944,
+            "key": "deny"
+          }
+        ],
+        "action_type": 15,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

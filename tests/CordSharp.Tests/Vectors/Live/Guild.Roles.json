@@ -1,0 +1,1165 @@
+{
+  "test": "Guild.Roles",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/roles",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "color": 15105570,
+        "flags": 0,
+        "hoist": false,
+        "icon": null,
+        "id": "0",
+        "managed": false,
+        "mentionable": false,
+        "name": "livetest-role",
+        "permissions": "0",
+        "position": 1,
+        "unicode_emoji": null
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "250",
+        "X-RateLimit-Remaining": "249",
+        "X-RateLimit-Reset": "1794672456.195",
+        "X-RateLimit-Reset-After": "691.200",
+        "X-RateLimit-Bucket": "53c5f1712277ad94bccc55e143a128f5"
+      },
+      "response": {
+        "id": "1571192003675557958",
+        "name": "livetest-role",
+        "description": null,
+        "permissions": "0",
+        "position": 1,
+        "color": 15105570,
+        "colors": {
+          "primary_color": 15105570,
+          "secondary_color": null,
+          "tertiary_color": null
+        },
+        "hoist": false,
+        "managed": false,
+        "mentionable": false,
+        "icon": null,
+        "unicode_emoji": null,
+        "flags": 0
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/roles/1571192003675557958",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-role-renamed",
+        "hoist": true
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671851.669",
+        "X-RateLimit-Reset-After": "86.400",
+        "X-RateLimit-Bucket": "de67bbd8bac751aee15bd3333fd889be"
+      },
+      "response": {
+        "id": "1571192003675557958",
+        "name": "livetest-role-renamed",
+        "description": null,
+        "permissions": "0",
+        "position": 1,
+        "color": 15105570,
+        "colors": {
+          "primary_color": 15105570,
+          "secondary_color": null,
+          "tertiary_color": null
+        },
+        "hoist": true,
+        "managed": false,
+        "mentionable": false,
+        "icon": null,
+        "unicode_emoji": null,
+        "flags": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/roles/1571192003675557958",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671765.652",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "7b1bd8f3d0ce95654f65e37aae84eabd"
+      },
+      "response": {
+        "id": "1571192003675557958",
+        "name": "livetest-role-renamed",
+        "description": null,
+        "permissions": "0",
+        "position": 1,
+        "color": 15105570,
+        "colors": {
+          "primary_color": 15105570,
+          "secondary_color": null,
+          "tertiary_color": null
+        },
+        "hoist": true,
+        "managed": false,
+        "mentionable": false,
+        "icon": null,
+        "unicode_emoji": null,
+        "flags": 0
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/roles",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671765.848",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "2951e786d0cd1190d546dc81cfaff41b"
+      },
+      "response": [
+        {
+          "id": "5351030177824257598",
+          "name": "Test Guild AD2E",
+          "description": null,
+          "permissions": "2248473465835073",
+          "position": 0,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "921767144277041234",
+          "name": "BotDev",
+          "description": null,
+          "permissions": "1071698660929",
+          "position": 5,
+          "color": 15835769,
+          "colors": {
+            "primary_color": 15835769,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "925500627444981782",
+          "name": "user_e425deb7",
+          "description": null,
+          "permissions": "8",
+          "position": 9,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": true,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "5780657394448362246"
+          },
+          "flags": 0
+        },
+        {
+          "id": "927999772047077447",
+          "name": "user_45acb0df",
+          "description": null,
+          "permissions": "8",
+          "position": 7,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": true,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "4002440785589310785"
+          },
+          "flags": 0
+        },
+        {
+          "id": "962811149110345798",
+          "name": "Alpha Tester",
+          "description": null,
+          "permissions": "1071698660929",
+          "position": 3,
+          "color": 15049732,
+          "colors": {
+            "primary_color": 15049732,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "966751330683215872",
+          "name": "Beta Tester",
+          "description": null,
+          "permissions": "1071698660929",
+          "position": 2,
+          "color": 3089676,
+          "colors": {
+            "primary_color": 3089676,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "967411721503391754",
+          "name": "Skynet Familiars",
+          "description": null,
+          "permissions": "1071698660937",
+          "position": 10,
+          "color": 7419530,
+          "colors": {
+            "primary_color": 7419530,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": true,
+          "managed": false,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "1400900073155596318",
+          "name": "Miners",
+          "description": null,
+          "permissions": "0",
+          "position": 1,
+          "color": 8604878,
+          "colors": {
+            "primary_color": 8604878,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "1567112411075584141",
+          "name": "BotDevTestRole",
+          "description": null,
+          "permissions": "0",
+          "position": 1,
+          "color": 7766448,
+          "colors": {
+            "primary_color": 7766448,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "1571185462650081283",
+          "name": "user_76f0f21d",
+          "description": null,
+          "permissions": "8",
+          "position": 1,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": true,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "1018540702304626715"
+          },
+          "flags": 0
+        },
+        {
+          "id": "1571192003675557958",
+          "name": "livetest-role-renamed",
+          "description": null,
+          "permissions": "0",
+          "position": 1,
+          "color": 15105570,
+          "colors": {
+            "primary_color": 15105570,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": true,
+          "managed": false,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/roles",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": [
+        {
+          "id": "1571192003675557958",
+          "position": 1
+        }
+      ],
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "150",
+        "X-RateLimit-Remaining": "149",
+        "X-RateLimit-Reset": "1794671778.035",
+        "X-RateLimit-Reset-After": "12.000",
+        "X-RateLimit-Bucket": "45e087396f6776fc99ec16845db562eb"
+      },
+      "response": [
+        {
+          "id": "5351030177824257598",
+          "name": "Test Guild AD2E",
+          "description": null,
+          "permissions": "2248473465835073",
+          "position": 0,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "921767144277041234",
+          "name": "BotDev",
+          "description": null,
+          "permissions": "1071698660929",
+          "position": 7,
+          "color": 15835769,
+          "colors": {
+            "primary_color": 15835769,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "925500627444981782",
+          "name": "user_e425deb7",
+          "description": null,
+          "permissions": "8",
+          "position": 9,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": true,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "5780657394448362246"
+          },
+          "flags": 0
+        },
+        {
+          "id": "927999772047077447",
+          "name": "user_45acb0df",
+          "description": null,
+          "permissions": "8",
+          "position": 8,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": true,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "4002440785589310785"
+          },
+          "flags": 0
+        },
+        {
+          "id": "962811149110345798",
+          "name": "Alpha Tester",
+          "description": null,
+          "permissions": "1071698660929",
+          "position": 6,
+          "color": 15049732,
+          "colors": {
+            "primary_color": 15049732,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "966751330683215872",
+          "name": "Beta Tester",
+          "description": null,
+          "permissions": "1071698660929",
+          "position": 5,
+          "color": 3089676,
+          "colors": {
+            "primary_color": 3089676,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "967411721503391754",
+          "name": "Skynet Familiars",
+          "description": null,
+          "permissions": "1071698660937",
+          "position": 10,
+          "color": 7419530,
+          "colors": {
+            "primary_color": 7419530,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": true,
+          "managed": false,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "1400900073155596318",
+          "name": "Miners",
+          "description": null,
+          "permissions": "0",
+          "position": 4,
+          "color": 8604878,
+          "colors": {
+            "primary_color": 8604878,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "1567112411075584141",
+          "name": "BotDevTestRole",
+          "description": null,
+          "permissions": "0",
+          "position": 3,
+          "color": 7766448,
+          "colors": {
+            "primary_color": 7766448,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": false,
+          "mentionable": true,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        },
+        {
+          "id": "1571185462650081283",
+          "name": "user_76f0f21d",
+          "description": null,
+          "permissions": "8",
+          "position": 2,
+          "color": 0,
+          "colors": {
+            "primary_color": 0,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": false,
+          "managed": true,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "1018540702304626715"
+          },
+          "flags": 0
+        },
+        {
+          "id": "1571192003675557958",
+          "name": "livetest-role-renamed",
+          "description": null,
+          "permissions": "0",
+          "position": 1,
+          "color": 15105570,
+          "colors": {
+            "primary_color": 15105570,
+            "secondary_color": null,
+            "tertiary_color": null
+          },
+          "hoist": true,
+          "managed": false,
+          "mentionable": false,
+          "icon": null,
+          "unicode_emoji": null,
+          "flags": 0
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/guilds/5351030177824257598/members/1018540702304626715/roles/1571192003675557958",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794671776.269",
+        "X-RateLimit-Reset-After": "10.000",
+        "X-RateLimit-Bucket": "b0bb9027ff6ae0c9619c2719f4a24de5"
+      },
+      "response": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/guilds/5351030177824257598/members/1018540702304626715/roles/1571192003675557958",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "8",
+        "X-RateLimit-Reset": "1794671776.273",
+        "X-RateLimit-Reset-After": "9.759",
+        "X-RateLimit-Bucket": "b0bb9027ff6ae0c9619c2719f4a24de5"
+      },
+      "response": ""
+    },
+    {
+      "method": "DELETE",
+      "path": "/guilds/5351030177824257598/roles/1571192003675557958",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794671767.790",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "8dbd4a13902854bac01c2d725f4172db"
+      },
+      "response": ""
+    }
+  ],
+  "gateway": [
+    {
+      "t": "GUILD_ROLE_CREATE",
+      "s": 124,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671765017,
+          "unicode_emoji": null,
+          "position": 1,
+          "permissions": "0",
+          "name": "livetest-role",
+          "mentionable": false,
+          "managed": false,
+          "id": "1571192003675557958",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 15105570
+          },
+          "color": 15105570
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 125,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192003675557958",
+        "reason": "live test",
+        "id": "1571192003675557959",
+        "changes": [
+          {
+            "new_value": "livetest-role",
+            "key": "name"
+          },
+          {
+            "new_value": 0,
+            "key": "permissions"
+          },
+          {
+            "new_value": 15105570,
+            "key": "color"
+          },
+          {
+            "new_value": false,
+            "key": "hoist"
+          },
+          {
+            "new_value": false,
+            "key": "mentionable"
+          },
+          {
+            "new_value": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 15105570
+            },
+            "key": "colors"
+          }
+        ],
+        "action_type": 30,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 126,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671765303,
+          "unicode_emoji": null,
+          "position": 1,
+          "permissions": "0",
+          "name": "livetest-role-renamed",
+          "mentionable": false,
+          "managed": false,
+          "id": "1571192003675557958",
+          "icon": null,
+          "hoist": true,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 15105570
+          },
+          "color": 15105570
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 127,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192003675557958",
+        "reason": "live test",
+        "id": "1571192005264937004",
+        "changes": [
+          {
+            "old_value": false,
+            "new_value": true,
+            "key": "hoist"
+          },
+          {
+            "old_value": "livetest-role",
+            "new_value": "livetest-role-renamed",
+            "key": "name"
+          }
+        ],
+        "action_type": 31,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 128,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671766054,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "1018540702304626715"
+          },
+          "position": 2,
+          "permissions": "8",
+          "name": "user_76f0f21d",
+          "mentionable": false,
+          "managed": true,
+          "id": "1571185462650081283",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 0
+          },
+          "color": 0
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 129,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671766059,
+          "unicode_emoji": null,
+          "position": 3,
+          "permissions": "0",
+          "name": "BotDevTestRole",
+          "mentionable": true,
+          "managed": false,
+          "id": "1567112411075584141",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 7766448
+          },
+          "color": 7766448
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 130,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671766064,
+          "unicode_emoji": null,
+          "position": 4,
+          "permissions": "0",
+          "name": "Miners",
+          "mentionable": true,
+          "managed": false,
+          "id": "1400900073155596318",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 8604878
+          },
+          "color": 8604878
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 131,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671766068,
+          "unicode_emoji": null,
+          "position": 5,
+          "permissions": "1071698660929",
+          "name": "Beta Tester",
+          "mentionable": true,
+          "managed": false,
+          "id": "966751330683215872",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 3089676
+          },
+          "color": 3089676
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 132,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671766072,
+          "unicode_emoji": null,
+          "position": 6,
+          "permissions": "1071698660929",
+          "name": "Alpha Tester",
+          "mentionable": true,
+          "managed": false,
+          "id": "962811149110345798",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 15049732
+          },
+          "color": 15049732
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 133,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671766076,
+          "unicode_emoji": null,
+          "position": 7,
+          "permissions": "1071698660929",
+          "name": "BotDev",
+          "mentionable": true,
+          "managed": false,
+          "id": "921767144277041234",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 15835769
+          },
+          "color": 15835769
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_UPDATE",
+      "s": 134,
+      "op": 0,
+      "d": {
+        "role": {
+          "version": 1794671766080,
+          "unicode_emoji": null,
+          "tags": {
+            "bot_id": "4002440785589310785"
+          },
+          "position": 8,
+          "permissions": "8",
+          "name": "user_45acb0df",
+          "mentionable": false,
+          "managed": true,
+          "id": "927999772047077447",
+          "icon": null,
+          "hoist": false,
+          "flags": 0,
+          "description": null,
+          "colors": {
+            "tertiary_color": null,
+            "secondary_color": null,
+            "primary_color": 0
+          },
+          "color": 0
+        },
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 135,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": null,
+        "reason": "live test",
+        "options": {
+          "count": "1"
+        },
+        "id": "1571192008184430682",
+        "action_type": 33,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_MEMBER_UPDATE",
+      "s": 136,
+      "op": 0,
+      "d": {
+        "user": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "unusual_dm_activity_until": null,
+        "roles": [
+          "1571185462650081283",
+          "1571192003675557958"
+        ],
+        "premium_since": null,
+        "pending": false,
+        "nick": null,
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "guild_id": "5351030177824257598",
+        "flags": 0,
+        "communication_disabled_until": null,
+        "banner": null,
+        "avatar": null
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 137,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1018540702304626715",
+        "reason": "live test",
+        "id": "1571192009216106557",
+        "changes": [
+          {
+            "new_value": [
+              {
+                "name": "livetest-role-renamed",
+                "id": "1571192003675557958"
+              }
+            ],
+            "key": "$add"
+          }
+        ],
+        "action_type": 25,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_MEMBER_UPDATE",
+      "s": 138,
+      "op": 0,
+      "d": {
+        "user": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "unusual_dm_activity_until": null,
+        "roles": [
+          "1571185462650081283"
+        ],
+        "premium_since": null,
+        "pending": false,
+        "nick": null,
+        "joined_at": "2026-11-14T16:30:05.573+01:00",
+        "guild_id": "5351030177824257598",
+        "flags": 0,
+        "communication_disabled_until": null,
+        "banner": null,
+        "avatar": null
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 139,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1018540702304626715",
+        "reason": "live test",
+        "id": "1571192010222739697",
+        "changes": [
+          {
+            "new_value": [
+              {
+                "name": "livetest-role-renamed",
+                "id": "1571192003675557958"
+              }
+            ],
+            "key": "$remove"
+          }
+        ],
+        "action_type": 25,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_ROLE_DELETE",
+      "s": 140,
+      "op": 0,
+      "d": {
+        "version": 1794671766825,
+        "role_id": "1571192003675557958",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 141,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192003675557958",
+        "reason": "live test",
+        "id": "1571192011250475009",
+        "changes": [
+          {
+            "old_value": "livetest-role-renamed",
+            "key": "name"
+          },
+          {
+            "old_value": 0,
+            "key": "permissions"
+          },
+          {
+            "old_value": 15105570,
+            "key": "color"
+          },
+          {
+            "old_value": true,
+            "key": "hoist"
+          },
+          {
+            "old_value": false,
+            "key": "mentionable"
+          },
+          {
+            "old_value": {
+              "tertiary_color": null,
+              "secondary_color": null,
+              "primary_color": 15105570
+            },
+            "key": "colors"
+          }
+        ],
+        "action_type": 32,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

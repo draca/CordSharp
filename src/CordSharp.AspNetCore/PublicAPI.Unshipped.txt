@@ -1,0 +1,6 @@
+#nullable enable
+const CordSharp.AspNetCore.DiscordEndpoints.DefaultMaxBodyBytes = 1048576 -> long
+CordSharp.AspNetCore.DiscordEndpoints
+static CordSharp.AspNetCore.DiscordEndpoints.HandleAsync(Microsoft.AspNetCore.Http.HttpContext! context, System.Func<string!, string!, System.ReadOnlyMemory<byte>, System.Threading.Tasks.Task<CordSharp.HttpReceiveResult!>!>! handle, long maxBodyBytes = 1048576) -> System.Threading.Tasks.Task!
+static CordSharp.AspNetCore.DiscordEndpoints.MapDiscordEvents(this Microsoft.AspNetCore.Routing.IEndpointRouteBuilder! endpoints, string! pattern, CordSharp.DiscordHttpReceiver! receiver, long maxBodyBytes = 1048576) -> Microsoft.AspNetCore.Builder.IEndpointConventionBuilder!
+static CordSharp.AspNetCore.DiscordEndpoints.MapDiscordInteractions(this Microsoft.AspNetCore.Routing.IEndpointRouteBuilder! endpoints, string! pattern, CordSharp.DiscordHttpReceiver! receiver, long maxBodyBytes = 1048576) -> Microsoft.AspNetCore.Builder.IEndpointConventionBuilder!

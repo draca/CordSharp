@@ -1,0 +1,54 @@
+# Tests on .NET 10 and 11 incl. the DAVE interop tests against Davey, the voice sample, and the NuGet packages as an
+# artifact. The live tests need a bot token and are not run here.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      DOTNET_NOLOGO: true
+      # Fail instead of skipping when Davey is missing
+      CORDSHARP_REQUIRE_INTEROP: "1"
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            10.0.x
+            11.0.x
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: libopus for the voice tests (libopus-dev has the libopus.so the library loads)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libopus0 libopus-dev
+
+      - name: Davey for the interop tests
+        working-directory: tests/CordSharp.Tests/Interop
+        run: npm ci
+
+      - name: Test
+        run: dotnet test tests/CordSharp.Tests/CordSharp.Tests.csproj -c Release
+
+      - name: Build the voice sample
+        run: dotnet build samples/VoiceSample/VoiceSample.csproj -c Release
+
+      - name: Pack
+        run: |
+          for p in CordSharp CordSharp.Voice CordSharp.AspNetCore CordSharp.Testing; do
+            dotnet pack "src/$p/$p.csproj" -c Release -o artifacts
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packages
+          path: artifacts/

@@ -1,0 +1,375 @@
+{
+  "test": "Guild.AuditLog",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-audit",
+        "parent_id": "1571191550632001576",
+        "type": 0
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1986",
+        "X-RateLimit-Reset": "1794758056.964",
+        "X-RateLimit-Reset-After": "86288.555",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "id": "1571192018087055460",
+        "type": 0,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-audit",
+        "parent_id": "1571191550632001576",
+        "rate_limit_per_user": 0,
+        "topic": null,
+        "position": 13,
+        "permission_overwrites": [],
+        "nsfw": false
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/audit-logs",
+      "query": "?limit=10",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794671768.664",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "c29ea4073224915b07ce6cb35e05d076"
+      },
+      "response": {
+        "audit_log_entries": [
+          {
+            "id": "1571192018087055461",
+            "action_type": 10,
+            "user_id": "1018540702304626715",
+            "target_id": "1571192018087055460",
+            "changes": [
+              {
+                "key": "name",
+                "new_value": "livetest-audit"
+              },
+              {
+                "key": "type",
+                "new_value": 0
+              },
+              {
+                "key": "permission_overwrites",
+                "new_value": []
+              },
+              {
+                "key": "nsfw",
+                "new_value": false
+              },
+              {
+                "key": "rate_limit_per_user",
+                "new_value": 0
+              },
+              {
+                "key": "flags",
+                "new_value": 0
+              }
+            ],
+            "reason": "live test"
+          },
+          {
+            "id": "1571192016854061120",
+            "action_type": 24,
+            "user_id": "1018540702304626715",
+            "target_id": "1018540702304626715",
+            "changes": [
+              {
+                "key": "nick",
+                "old_value": "lt 1114155416"
+              }
+            ]
+          },
+          {
+            "id": "1571192015578726511",
+            "action_type": 24,
+            "user_id": "1018540702304626715",
+            "target_id": "1018540702304626715",
+            "changes": [
+              {
+                "key": "nick",
+                "new_value": "lt 1114155416"
+              }
+            ]
+          },
+          {
+            "id": "1571192011250475009",
+            "action_type": 32,
+            "user_id": "1018540702304626715",
+            "target_id": "1571192003675557958",
+            "changes": [
+              {
+                "key": "name",
+                "old_value": "livetest-role-renamed"
+              },
+              {
+                "key": "permissions",
+                "old_value": "0"
+              },
+              {
+                "key": "color",
+                "old_value": 15105570
+              },
+              {
+                "key": "hoist",
+                "old_value": true
+              },
+              {
+                "key": "mentionable",
+                "old_value": false
+              },
+              {
+                "key": "colors",
+                "old_value": {
+                  "primary_color": 15105570,
+                  "secondary_color": null,
+                  "tertiary_color": null
+                }
+              }
+            ],
+            "reason": "live test"
+          },
+          {
+            "id": "1571192010222739697",
+            "action_type": 25,
+            "user_id": "1018540702304626715",
+            "target_id": "1018540702304626715",
+            "changes": [
+              {
+                "key": "$remove",
+                "new_value": [
+                  {
+                    "name": "livetest-role-renamed",
+                    "id": "1571192003675557958"
+                  }
+                ]
+              }
+            ],
+            "reason": "live test"
+          },
+          {
+            "id": "1571192009216106557",
+            "action_type": 25,
+            "user_id": "1018540702304626715",
+            "target_id": "1018540702304626715",
+            "changes": [
+              {
+                "key": "$add",
+                "new_value": [
+                  {
+                    "name": "livetest-role-renamed",
+                    "id": "1571192003675557958"
+                  }
+                ]
+              }
+            ],
+            "reason": "live test"
+          },
+          {
+            "id": "1571192008184430682",
+            "action_type": 33,
+            "user_id": "1018540702304626715",
+            "target_id": null,
+            "options": {
+              "count": "1"
+            },
+            "reason": "live test"
+          },
+          {
+            "id": "1571192005264937004",
+            "action_type": 31,
+            "user_id": "1018540702304626715",
+            "target_id": "1571192003675557958",
+            "changes": [
+              {
+                "key": "hoist",
+                "new_value": true,
+                "old_value": false
+              },
+              {
+                "key": "name",
+                "new_value": "livetest-role-renamed",
+                "old_value": "livetest-role"
+              }
+            ],
+            "reason": "live test"
+          },
+          {
+            "id": "1571192003675557959",
+            "action_type": 30,
+            "user_id": "1018540702304626715",
+            "target_id": "1571192003675557958",
+            "changes": [
+              {
+                "key": "name",
+                "new_value": "livetest-role"
+              },
+              {
+                "key": "permissions",
+                "new_value": "0"
+              },
+              {
+                "key": "color",
+                "new_value": 15105570
+              },
+              {
+                "key": "hoist",
+                "new_value": false
+              },
+              {
+                "key": "mentionable",
+                "new_value": false
+              },
+              {
+                "key": "colors",
+                "new_value": {
+                  "primary_color": 15105570,
+                  "secondary_color": null,
+                  "tertiary_color": null
+                }
+              }
+            ],
+            "reason": "live test"
+          },
+          {
+            "id": "1571191873706528869",
+            "action_type": 52,
+            "user_id": "1018540702304626715",
+            "target_id": "1254353695320948815",
+            "changes": [
+              {
+                "key": "channel_id",
+                "old_value": "1571191856618938448"
+              },
+              {
+                "key": "application_id",
+                "old_value": "1018540702304626715"
+              },
+              {
+                "key": "name",
+                "old_value": "user_50a9b2ae"
+              },
+              {
+                "key": "avatar_hash",
+                "old_value": "e3ac06e216720d6cf1a6798a5d8c63ee"
+              },
+              {
+                "key": "type",
+                "old_value": 1
+              }
+            ],
+            "reason": "live test"
+          }
+        ],
+        "users": [
+          {
+            "id": "1018540702304626715",
+            "username": "user_76f0f21d",
+            "avatar": null,
+            "discriminator": "5758",
+            "public_flags": 0,
+            "flags": 0,
+            "bot": true,
+            "banner": null,
+            "accent_color": null,
+            "global_name": null,
+            "avatar_decoration_data": null,
+            "collectibles": null,
+            "display_name_styles": null,
+            "banner_color": null,
+            "clan": null,
+            "primary_guild": null
+          }
+        ],
+        "integrations": [],
+        "webhooks": [],
+        "guild_scheduled_events": [],
+        "threads": [],
+        "application_commands": [],
+        "auto_moderation_rules": []
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "CHANNEL_CREATE",
+      "s": 146,
+      "op": 0,
+      "d": {
+        "version": 1794671768449,
+        "type": 0,
+        "topic": null,
+        "rate_limit_per_user": 0,
+        "position": 13,
+        "permission_overwrites": [],
+        "parent_id": "1571191550632001576",
+        "nsfw": false,
+        "name": "livetest-audit",
+        "last_message_id": null,
+        "id": "1571192018087055460",
+        "guild_id": "5351030177824257598",
+        "flags": 0
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 147,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571192018087055460",
+        "reason": "live test",
+        "id": "1571192018087055461",
+        "changes": [
+          {
+            "new_value": "livetest-audit",
+            "key": "name"
+          },
+          {
+            "new_value": 0,
+            "key": "type"
+          },
+          {
+            "new_value": [],
+            "key": "permission_overwrites"
+          },
+          {
+            "new_value": false,
+            "key": "nsfw"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 10,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

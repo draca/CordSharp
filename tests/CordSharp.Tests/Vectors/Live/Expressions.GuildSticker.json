@@ -1,0 +1,469 @@
+{
+  "test": "Expressions.GuildSticker",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "recorded_at": "2026-11-14T16:10:09.7241245Z",
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/stickers",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "multipart": [
+          {
+            "name": "name",
+            "filename": null,
+            "length": 16,
+            "body": "livetest-sticker"
+          },
+          {
+            "name": "description",
+            "filename": null,
+            "length": 17,
+            "body": "live test sticker"
+          },
+          {
+            "name": "tags",
+            "filename": null,
+            "length": 5,
+            "body": "robot"
+          },
+          {
+            "name": "file",
+            "filename": "livetest-7d0d15bd61614b948a446aa9a75b1a3d.png",
+            "length": 2634
+          }
+        ]
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794672604.999",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "d57f5a5b4543c171e42f6135d827376b"
+      },
+      "response": {
+        "id": "1571195526953697441",
+        "name": "livetest-sticker",
+        "tags": "robot",
+        "type": 2,
+        "format_type": 1,
+        "description": "live test sticker",
+        "asset": "",
+        "available": true,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/guilds/5351030177824257598/stickers/1571195526953697441",
+      "query": "",
+      "audit_log_reason": null,
+      "request": null,
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Remaining": "999",
+        "X-RateLimit-Reset": "1794672605.285",
+        "X-RateLimit-Reset-After": "0.001",
+        "X-RateLimit-Bucket": "11f892afc13953b1c2483c423e9edb8b"
+      },
+      "response": {
+        "id": "1571195526953697441",
+        "name": "livetest-sticker",
+        "tags": "robot",
+        "type": 2,
+        "format_type": 1,
+        "description": "live test sticker",
+        "asset": "",
+        "available": true,
+        "guild_id": "5351030177824257598",
+        "user": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/channels/1571195509207470221/messages",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "allowed_mentions": {
+          "parse": [
+            "users",
+            "roles"
+          ],
+          "replied_user": true
+        },
+        "sticker_ids": [
+          "1571195526953697441"
+        ]
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "5",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Reset": "1794672606.503",
+        "X-RateLimit-Reset-After": "1.000",
+        "X-RateLimit-Bucket": "62df3a8bf3cb0dd93018dd80d06039f6"
+      },
+      "response": {
+        "type": 0,
+        "content": "",
+        "mentions": [],
+        "mention_roles": [],
+        "attachments": [],
+        "embeds": [],
+        "timestamp": "2026-11-14T17:10:05.613+01:00",
+        "edited_timestamp": null,
+        "flags": 0,
+        "components": [],
+        "stickers": [
+          {
+            "id": "1571195526953697441",
+            "name": "livetest-sticker",
+            "tags": "robot",
+            "type": 2,
+            "format_type": 1,
+            "description": "live test sticker",
+            "asset": "",
+            "available": true,
+            "guild_id": "5351030177824257598"
+          }
+        ],
+        "sticker_items": [
+          {
+            "id": "1571195526953697441",
+            "name": "livetest-sticker",
+            "format_type": 1
+          }
+        ],
+        "id": "1571195529411567769",
+        "channel_id": "1571195509207470221",
+        "author": {
+          "id": "1018540702304626715",
+          "username": "user_76f0f21d",
+          "avatar": null,
+          "discriminator": "5758",
+          "public_flags": 0,
+          "flags": 0,
+          "bot": true,
+          "banner": null,
+          "accent_color": null,
+          "global_name": null,
+          "avatar_decoration_data": null,
+          "collectibles": null,
+          "display_name_styles": null,
+          "banner_color": null,
+          "clan": null,
+          "primary_guild": null
+        },
+        "pinned": false,
+        "mention_everyone": false,
+        "tts": false
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/guilds/5351030177824257598/stickers/1571195526953697441",
+      "query": "",
+      "audit_log_reason": null,
+      "request": {
+        "description": "modified"
+      },
+      "status": 200,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794672607.861",
+        "X-RateLimit-Reset-After": "2.000",
+        "X-RateLimit-Bucket": "053b5e7e5da285f598b0fde467ca05fc"
+      },
+      "response": {
+        "id": "1571195526953697441",
+        "name": "livetest-sticker",
+        "tags": "robot",
+        "type": 2,
+        "format_type": 1,
+        "description": "modified",
+        "asset": "",
+        "available": true,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/guilds/5351030177824257598/stickers/1571195526953697441",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": null,
+      "status": 204,
+      "response_headers": {
+        "X-RateLimit-Limit": "10",
+        "X-RateLimit-Remaining": "9",
+        "X-RateLimit-Reset": "1794672608.077",
+        "X-RateLimit-Reset-After": "2.000",
+        "X-RateLimit-Bucket": "03aadfc3c65f571f552819dd6b05721a"
+      },
+      "response": ""
+    }
+  ],
+  "gateway": [
+    {
+      "t": "GUILD_STICKERS_UPDATE",
+      "s": 27,
+      "op": 0,
+      "d": {
+        "stickers": [
+          {
+            "version": 1794672605084,
+            "type": 2,
+            "tags": "robot",
+            "name": "livetest-sticker",
+            "id": "1571195526953697441",
+            "guild_id": "5351030177824257598",
+            "format_type": 1,
+            "description": "live test sticker",
+            "available": true,
+            "asset": ""
+          }
+        ],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 28,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571195526953697441",
+        "reason": "live test",
+        "id": "1571195526953697444",
+        "changes": [
+          {
+            "new_value": "1571195526953697441",
+            "key": "id"
+          },
+          {
+            "new_value": "livetest-sticker",
+            "key": "name"
+          },
+          {
+            "new_value": "robot",
+            "key": "tags"
+          },
+          {
+            "new_value": 2,
+            "key": "type"
+          },
+          {
+            "new_value": 1,
+            "key": "format_type"
+          },
+          {
+            "new_value": "live test sticker",
+            "key": "description"
+          },
+          {
+            "new_value": "",
+            "key": "asset"
+          },
+          {
+            "new_value": true,
+            "key": "available"
+          },
+          {
+            "new_value": "5351030177824257598",
+            "key": "guild_id"
+          }
+        ],
+        "action_type": 90,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "MESSAGE_CREATE",
+      "s": 29,
+      "op": 0,
+      "d": {
+        "type": 0,
+        "tts": false,
+        "timestamp": "2026-11-14T17:10:05.613+01:00",
+        "sticker_items": [
+          {
+            "name": "livetest-sticker",
+            "id": "1571195526953697441",
+            "format_type": 1
+          }
+        ],
+        "pinned": false,
+        "mentions": [],
+        "mention_roles": [],
+        "mention_everyone": false,
+        "member": {
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "id": "1571195529411567769",
+        "flags": 0,
+        "embeds": [],
+        "edited_timestamp": null,
+        "content": "",
+        "components": [],
+        "channel_type": 0,
+        "channel_id": "1571195509207470221",
+        "author": {
+          "username": "user_76f0f21d",
+          "public_flags": 0,
+          "primary_guild": null,
+          "id": "1018540702304626715",
+          "global_name": null,
+          "display_name_styles": null,
+          "discriminator": "5758",
+          "collectibles": null,
+          "clan": null,
+          "bot": true,
+          "avatar_decoration_data": null,
+          "avatar": null
+        },
+        "attachments": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_STICKERS_UPDATE",
+      "s": 30,
+      "op": 0,
+      "d": {
+        "stickers": [
+          {
+            "version": 1794672605885,
+            "type": 2,
+            "tags": "robot",
+            "name": "livetest-sticker",
+            "id": "1571195526953697441",
+            "guild_id": "5351030177824257598",
+            "format_type": 1,
+            "description": "modified",
+            "available": true,
+            "asset": ""
+          }
+        ],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 31,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571195526953697441",
+        "id": "1571195530581774367",
+        "changes": [
+          {
+            "old_value": "live test sticker",
+            "new_value": "modified",
+            "key": "description"
+          }
+        ],
+        "action_type": 91,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_STICKERS_UPDATE",
+      "s": 32,
+      "op": 0,
+      "d": {
+        "stickers": [],
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 33,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571195526953697441",
+        "reason": "live test",
+        "id": "1571195531206856786",
+        "changes": [
+          {
+            "old_value": "1571195526953697441",
+            "key": "id"
+          },
+          {
+            "old_value": "livetest-sticker",
+            "key": "name"
+          },
+          {
+            "old_value": "robot",
+            "key": "tags"
+          },
+          {
+            "old_value": 2,
+            "key": "type"
+          },
+          {
+            "old_value": 1,
+            "key": "format_type"
+          },
+          {
+            "old_value": "modified",
+            "key": "description"
+          },
+          {
+            "old_value": "",
+            "key": "asset"
+          },
+          {
+            "old_value": true,
+            "key": "available"
+          },
+          {
+            "old_value": "5351030177824257598",
+            "key": "guild_id"
+          }
+        ],
+        "action_type": 92,
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [],
+  "voice_udp": [],
+  "dave_keys": []
+}

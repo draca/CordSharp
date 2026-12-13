@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CordSharp/CordSharp.csproj" />
+    <Project Path="src/CordSharp.Voice/CordSharp.Voice.csproj" />
+    <Project Path="src/CordSharp.AspNetCore/CordSharp.AspNetCore.csproj" />
+    <Project Path="src/CordSharp.Testing/CordSharp.Testing.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CordSharp.Tests/CordSharp.Tests.csproj" />
+    <Project Path="tests/CordSharp.LiveTests/CordSharp.LiveTests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/VoiceSample/VoiceSample.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".github/workflows/ci.yml" />
+    <File Path="README.md" />
+  </Folder>
+</Solution>

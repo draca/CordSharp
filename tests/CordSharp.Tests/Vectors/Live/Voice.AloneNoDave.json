@@ -1,0 +1,392 @@
+{
+  "test": "Voice.AloneNoDave",
+  "outcome": "Passed",
+  "message": null,
+  "api_version": 10,
+  "recorded_at": "2026-11-14T16:33:15.1065898Z",
+  "rest": [
+    {
+      "method": "POST",
+      "path": "/guilds/5351030177824257598/channels",
+      "query": "",
+      "audit_log_reason": "live test",
+      "request": {
+        "name": "livetest-voice-alone",
+        "parent_id": "1571201343891177637",
+        "type": 2
+      },
+      "status": 201,
+      "response_headers": {
+        "X-RateLimit-Limit": "2000",
+        "X-RateLimit-Remaining": "1967",
+        "X-RateLimit-Reset": "1794758056.964",
+        "X-RateLimit-Reset-After": "84064.516",
+        "X-RateLimit-Bucket": "be56019ae011689ff5baf218062aacf5"
+      },
+      "response": {
+        "id": "1571201346428731543",
+        "type": 2,
+        "last_message_id": null,
+        "flags": 0,
+        "guild_id": "5351030177824257598",
+        "name": "livetest-voice-alone",
+        "parent_id": "1571201343891177637",
+        "rate_limit_per_user": 0,
+        "bitrate": 64000,
+        "user_limit": 0,
+        "rtc_region": null,
+        "position": 3,
+        "permission_overwrites": [],
+        "nsfw": false,
+        "application_id": null
+      }
+    }
+  ],
+  "gateway": [
+    {
+      "t": "CHANNEL_CREATE",
+      "s": 7,
+      "op": 0,
+      "d": {
+        "version": 1794673992501,
+        "user_limit": 0,
+        "type": 2,
+        "rtc_region": null,
+        "rate_limit_per_user": 0,
+        "position": 3,
+        "permission_overwrites": [],
+        "parent_id": "1571201343891177637",
+        "nsfw": false,
+        "name": "livetest-voice-alone",
+        "last_message_id": null,
+        "id": "1571201346428731543",
+        "guild_id": "5351030177824257598",
+        "flags": 0,
+        "bitrate": 64000,
+        "application_id": null
+      }
+    },
+    {
+      "t": "GUILD_AUDIT_LOG_ENTRY_CREATE",
+      "s": 8,
+      "op": 0,
+      "d": {
+        "user_id": "1018540702304626715",
+        "target_id": "1571201346428731543",
+        "reason": "live test",
+        "id": "1571201346428731544",
+        "changes": [
+          {
+            "new_value": "livetest-voice-alone",
+            "key": "name"
+          },
+          {
+            "new_value": 2,
+            "key": "type"
+          },
+          {
+            "new_value": 64000,
+            "key": "bitrate"
+          },
+          {
+            "new_value": 0,
+            "key": "user_limit"
+          },
+          {
+            "new_value": [],
+            "key": "permission_overwrites"
+          },
+          {
+            "new_value": false,
+            "key": "nsfw"
+          },
+          {
+            "new_value": 0,
+            "key": "rate_limit_per_user"
+          },
+          {
+            "new_value": 0,
+            "key": "flags"
+          }
+        ],
+        "action_type": 10,
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "VOICE_STATE_UPDATE",
+      "s": 9,
+      "op": 0,
+      "d": {
+        "member": {
+          "user": {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "display_name": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "bot": true,
+            "avatar_decoration_data": null,
+            "avatar": null
+          },
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "user_id": "1018540702304626715",
+        "suppress": false,
+        "session_id": "f4aa8c8a898cff87cb880b642821f751",
+        "self_video": false,
+        "self_mute": false,
+        "self_deaf": true,
+        "request_to_speak_timestamp": null,
+        "mute": false,
+        "guild_id": "5351030177824257598",
+        "deaf": false,
+        "connected_at": 1794673992,
+        "channel_id": "1571201346428731543"
+      }
+    },
+    {
+      "t": "VOICE_CHANNEL_START_TIME_UPDATE",
+      "s": 10,
+      "op": 0,
+      "d": {
+        "voice_start_time": 1794673992,
+        "id": "1571201346428731543",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "VOICE_SERVER_UPDATE",
+      "s": 11,
+      "op": 0,
+      "d": {
+        "token": "c00e1f9011a2305f",
+        "guild_id": "5351030177824257598",
+        "endpoint": "c-arn09-3fcb1318.discord.media:2053"
+      }
+    },
+    {
+      "t": "VOICE_STATE_UPDATE",
+      "s": 12,
+      "op": 0,
+      "d": {
+        "member": {
+          "user": {
+            "username": "user_76f0f21d",
+            "public_flags": 0,
+            "primary_guild": null,
+            "id": "1018540702304626715",
+            "global_name": null,
+            "display_name_styles": null,
+            "display_name": null,
+            "discriminator": "5758",
+            "collectibles": null,
+            "bot": true,
+            "avatar_decoration_data": null,
+            "avatar": null
+          },
+          "roles": [
+            "1571185462650081283"
+          ],
+          "premium_since": null,
+          "pending": false,
+          "nick": null,
+          "mute": false,
+          "joined_at": "2026-11-14T16:30:05.573+01:00",
+          "flags": 0,
+          "deaf": false,
+          "communication_disabled_until": null,
+          "banner": null,
+          "avatar": null
+        },
+        "user_id": "1018540702304626715",
+        "suppress": false,
+        "session_id": "f4aa8c8a898cff87cb880b642821f751",
+        "self_video": false,
+        "self_mute": false,
+        "self_deaf": true,
+        "request_to_speak_timestamp": null,
+        "mute": false,
+        "guild_id": "5351030177824257598",
+        "deaf": false,
+        "connected_at": 1794673992,
+        "channel_id": null
+      }
+    },
+    {
+      "t": "VOICE_CHANNEL_START_TIME_UPDATE",
+      "s": 13,
+      "op": 0,
+      "d": {
+        "voice_start_time": null,
+        "id": "1571201346428731543",
+        "guild_id": "5351030177824257598"
+      }
+    },
+    {
+      "t": "VOICE_CHANNEL_STATUS_UPDATE",
+      "s": 14,
+      "op": 0,
+      "d": {
+        "status": null,
+        "id": "1571201346428731543",
+        "guild_id": "5351030177824257598"
+      }
+    }
+  ],
+  "voice": [
+    {
+      "guild_id": "5351030177824257598",
+      "json": {
+        "op": 8,
+        "d": {
+          "v": 8,
+          "heartbeat_interval": 13750
+        }
+      }
+    },
+    {
+      "guild_id": "5351030177824257598",
+      "json": {
+        "op": 2,
+        "d": {
+          "streams": [
+            {
+              "type": "video",
+              "ssrc": 18121,
+              "rtx_ssrc": 18122,
+              "rid": "",
+              "quality": 0,
+              "active": false
+            }
+          ],
+          "ssrc": 18120,
+          "port": 19308,
+          "modes": [
+            "aead_aes256_gcm_rtpsize",
+            "aead_xchacha20_poly1305_rtpsize"
+          ],
+          "ip": "104.29.155.215",
+          "experiments": [
+            "fixed_keyframe_interval"
+          ]
+        }
+      }
+    },
+    {
+      "guild_id": "5351030177824257598",
+      "json": {
+        "op": 6,
+        "d": {
+          "t": 1489195729
+        }
+      }
+    },
+    {
+      "guild_id": "5351030177824257598",
+      "json": {
+        "op": 4,
+        "d": {
+          "video_codec": "H264",
+          "secure_frames_version": 1,
+          "secret_key": [
+            242,
+            80,
+            45,
+            35,
+            112,
+            135,
+            48,
+            203,
+            130,
+            19,
+            90,
+            139,
+            123,
+            223,
+            127,
+            217,
+            114,
+            14,
+            237,
+            76,
+            0,
+            76,
+            28,
+            87,
+            173,
+            138,
+            107,
+            235,
+            129,
+            147,
+            120,
+            198
+          ],
+          "mode": "aead_xchacha20_poly1305_rtpsize",
+          "media_session_id": "24e3c28cb869533e67953ae5fb771133",
+          "dave_protocol_version": 1,
+          "audio_codec": "opus"
+        }
+      }
+    },
+    {
+      "guild_id": "5351030177824257598",
+      "json": {
+        "seq": 0,
+        "op": 15,
+        "d": {
+          "any": 100
+        }
+      }
+    },
+    {
+      "guild_id": "5351030177824257598",
+      "op": 25,
+      "base64": "AAEZQEEE5lwcE5KcE6dkhs6uXsvEoQA2/MqhByQyVefujTpeKsWkhoBuK55vH0V9Q+dpikEmcTxyCmcuzxo7GdjUGGtWXAABAQA="
+    }
+  ],
+  "voice_udp": [],
+  "dave_keys": [
+    {
+      "label": "self_signature_private",
+      "hex": "EF7B99FB58957EB961DDDEB7EA007A624CCB26F1B6F4E6EBB310AE1320720C72"
+    },
+    {
+      "label": "self_signature_public",
+      "hex": "04AABAB4315282D446C3EC492BD1783E6CBB84E6F689176E395BA06326961B18F09BDC9593114B1E6351F9F7BC39327A6EC7856A41A2AF48FD979A6F283C9BDCA3"
+    },
+    {
+      "label": "self_hpke_private",
+      "hex": "38A302DD43BF9AA52E5939282A7DBC7931510E2B7E9EA885D8EE77A40AA143A0"
+    },
+    {
+      "label": "self_hpke_public",
+      "hex": "04667B1E8ED97C995F396816C8689ABEC12665F2A524EDDC4985A6D75F8504CFD28A4D8D397F6BE152A6FC8CE96E6DED81C3A58948BD8900DC42BBF45845EBE53A"
+    },
+    {
+      "label": "join_init_private",
+      "hex": "3AD84AF7B4B519064C6B330FDC40DCED3AA85A9332E79E544192F5E2994469D3"
+    },
+    {
+      "label": "join_init_public",
+      "hex": "042FF048F2ED14739E8B6B36390039402505EEEC27B0A63489A8999F09F690D7E904DF91AD79A7C4B140FEA2A0F904E6EEC2823430E5229413106615D8C57A63C9"
+    }
+  ]
+}

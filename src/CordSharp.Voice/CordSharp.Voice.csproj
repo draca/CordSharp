@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <Import Project="..\CordSharp\CordSharp.Package.props"/>
+
+    <!-- Voice for CordSharp: voice connections, audio mixer, Opus, transport encryption (libsodium) and DAVE/MLS.
+         Needs the native libopus and libsodium. -->
+    <PropertyGroup>
+        <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
+        <AssemblyName>CordSharp.Voice</AssemblyName>
+        <RootNamespace>CordSharp.Voice</RootNamespace>
+        <Description>Voice for CordSharp: join, play and receive audio per speaker, with Discord's end-to-end encryption (DAVE) in managed code. Needs libopus (Windows packages included, Linux: the system libopus); libsodium comes with the package.</Description>
+        <Platforms>AnyCPU;x64</Platforms>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <Nullable>annotations</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <InternalsVisibleTo Include="CordSharp.Tests"/>
+        <InternalsVisibleTo Include="CordSharp.LiveTests"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\CordSharp\CordSharp.csproj"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="libsodium" Version="1.0.22"/>
+        <!-- Tracks the public API in PublicAPI.*.txt: a change to it shows as RS0016/RS0017 until the files are updated -->
+        <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="OpusDotNet.opus.win-x64" Version="1.3.1"/>
+        <PackageReference Include="OpusDotNet.opus.win-x86" Version="1.3.1"/>
+    </ItemGroup>
+
+</Project>

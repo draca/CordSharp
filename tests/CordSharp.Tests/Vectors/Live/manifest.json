@@ -1,0 +1,644 @@
+{
+  "recorded_at": "2026-11-14T16:33:15.1193865Z",
+  "api_version": 10,
+  "anonymized": true,
+  "files": [
+    {
+      "file": "_setup.json",
+      "test": "_setup",
+      "outcome": null,
+      "rest": 4,
+      "gateway": 7,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Gateway.CurrentUser.json",
+      "test": "Gateway.CurrentUser",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Gateway.RequestGuildMembers.json",
+      "test": "Gateway.RequestGuildMembers",
+      "outcome": "Passed",
+      "rest": 0,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Gateway.MemberLookup.json",
+      "test": "Gateway.MemberLookup",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Gateway.RequestSoundboardSounds.json",
+      "test": "Gateway.RequestSoundboardSounds",
+      "outcome": "Passed",
+      "rest": 0,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Gateway.Compression.json",
+      "test": "Gateway.Compression",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0,
+      "clients": {
+        "compressed": 4
+      }
+    },
+    {
+      "file": "Messages.SendAndReceive.json",
+      "test": "Messages.SendAndReceive",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Edit.json",
+      "test": "Messages.Edit",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 2,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Reply.json",
+      "test": "Messages.Reply",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 2,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Embed.json",
+      "test": "Messages.Embed",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Attachments.json",
+      "test": "Messages.Attachments",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.AllowedMentionsDefault.json",
+      "test": "Messages.AllowedMentionsDefault",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.History.json",
+      "test": "Messages.History",
+      "outcome": "Passed",
+      "rest": 8,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Pins.json",
+      "test": "Messages.Pins",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 8,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Reactions.json",
+      "test": "Messages.Reactions",
+      "outcome": "Passed",
+      "rest": 9,
+      "gateway": 7,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Typing.json",
+      "test": "Messages.Typing",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Delete.json",
+      "test": "Messages.Delete",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 2,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.BulkDelete.json",
+      "test": "Messages.BulkDelete",
+      "outcome": "Passed",
+      "rest": 4,
+      "gateway": 4,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Poll.json",
+      "test": "Messages.Poll",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 2,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.LegacyComponents.json",
+      "test": "Messages.LegacyComponents",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.ComponentsV2.json",
+      "test": "Messages.ComponentsV2",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Forward.json",
+      "test": "Messages.Forward",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 4,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.Announcement.json",
+      "test": "Messages.Announcement",
+      "outcome": "Skipped",
+      "rest": 1,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Messages.DirectMessage.json",
+      "test": "Messages.DirectMessage",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Channels.Lifecycle.json",
+      "test": "Channels.Lifecycle",
+      "outcome": "Passed",
+      "rest": 4,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Channels.List.json",
+      "test": "Channels.List",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Channels.PermissionOverwrites.json",
+      "test": "Channels.PermissionOverwrites",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Channels.Positions.json",
+      "test": "Channels.Positions",
+      "outcome": "Passed",
+      "rest": 4,
+      "gateway": 7,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Channels.Invites.json",
+      "test": "Channels.Invites",
+      "outcome": "Passed",
+      "rest": 6,
+      "gateway": 2,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Channels.VoiceChannel.json",
+      "test": "Channels.VoiceChannel",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 2,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Channels.Stage.json",
+      "test": "Channels.Stage",
+      "outcome": "Skipped",
+      "rest": 1,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Threads.PublicThread.json",
+      "test": "Threads.PublicThread",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 8,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Threads.FromMessage.json",
+      "test": "Threads.FromMessage",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Threads.Members.json",
+      "test": "Threads.Members",
+      "outcome": "Passed",
+      "rest": 7,
+      "gateway": 15,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Threads.PrivateThread.json",
+      "test": "Threads.PrivateThread",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 5,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Threads.Forum.json",
+      "test": "Threads.Forum",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Webhooks.Lifecycle.json",
+      "test": "Webhooks.Lifecycle",
+      "outcome": "Passed",
+      "rest": 13,
+      "gateway": 14,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Guild.Guild.json",
+      "test": "Guild.Guild",
+      "outcome": "Passed",
+      "rest": 4,
+      "gateway": 4,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Guild.Roles.json",
+      "test": "Guild.Roles",
+      "outcome": "Passed",
+      "rest": 8,
+      "gateway": 18,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Guild.Members.json",
+      "test": "Guild.Members",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 4,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Guild.AuditLog.json",
+      "test": "Guild.AuditLog",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 2,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Guild.ReadOnlyModeration.json",
+      "test": "Guild.ReadOnlyModeration",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Guild.ScheduledEvents.json",
+      "test": "Guild.ScheduledEvents",
+      "outcome": "Passed",
+      "rest": 6,
+      "gateway": 5,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Guild.AutoModeration.json",
+      "test": "Guild.AutoModeration",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 9,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Expressions.GuildEmoji.json",
+      "test": "Expressions.GuildEmoji",
+      "outcome": "Passed",
+      "rest": 7,
+      "gateway": 7,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Expressions.GuildSticker.json",
+      "test": "Expressions.GuildSticker",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 7,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Expressions.StickerPacks.json",
+      "test": "Expressions.StickerPacks",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Expressions.Soundboard.json",
+      "test": "Expressions.Soundboard",
+      "outcome": "Passed",
+      "rest": 6,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Application.Application.json",
+      "test": "Application.Application",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Application.GuildCommand.json",
+      "test": "Application.GuildCommand",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Application.GlobalCommands.json",
+      "test": "Application.GlobalCommands",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Application.ApplicationEmoji.json",
+      "test": "Application.ApplicationEmoji",
+      "outcome": "Passed",
+      "rest": 6,
+      "gateway": 1,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Application.ReadOnlyApplicationData.json",
+      "test": "Application.ReadOnlyApplicationData",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Voice.JoinAndSend.json",
+      "test": "Voice.JoinAndSend",
+      "outcome": "Passed",
+      "rest": 4,
+      "gateway": 11,
+      "voice": 12,
+      "voice_udp": 34
+    },
+    {
+      "file": "Voice.Rejoin.json",
+      "test": "Voice.Rejoin",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 13,
+      "voice": 22,
+      "voice_udp": 0
+    },
+    {
+      "file": "Voice.AloneNoDave.json",
+      "test": "Voice.AloneNoDave",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 8,
+      "voice": 6,
+      "voice_udp": 0
+    },
+    {
+      "file": "Voice.Dave.json",
+      "test": "Voice.Dave",
+      "outcome": "Passed",
+      "rest": 9,
+      "gateway": 24,
+      "voice": 26,
+      "voice_udp": 256
+    },
+    {
+      "file": "Interactive.SlashCommand.json",
+      "test": "Interactive.SlashCommand",
+      "outcome": "Passed",
+      "rest": 12,
+      "gateway": 17,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.Defer.json",
+      "test": "Interactive.Defer",
+      "outcome": "Passed",
+      "rest": 4,
+      "gateway": 8,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.ResponseWithResult.json",
+      "test": "Interactive.ResponseWithResult",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.Autocomplete.json",
+      "test": "Interactive.Autocomplete",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 4,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.Modal.json",
+      "test": "Interactive.Modal",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 8,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.Buttons.json",
+      "test": "Interactive.Buttons",
+      "outcome": "Passed",
+      "rest": 5,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.SelectMenu.json",
+      "test": "Interactive.SelectMenu",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 5,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.UserReaction.json",
+      "test": "Interactive.UserReaction",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 6,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.PollVote.json",
+      "test": "Interactive.PollVote",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 3,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.UserMessage.json",
+      "test": "Interactive.UserMessage",
+      "outcome": "Passed",
+      "rest": 1,
+      "gateway": 8,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Interactive.DirectMessageReply.json",
+      "test": "Interactive.DirectMessageReply",
+      "outcome": "Passed",
+      "rest": 2,
+      "gateway": 9,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "_cleanup.json",
+      "test": "_cleanup",
+      "outcome": null,
+      "rest": 22,
+      "gateway": 42,
+      "voice": 0,
+      "voice_udp": 0
+    },
+    {
+      "file": "Gateway.Sharding.json",
+      "test": "Gateway.Sharding",
+      "outcome": "Passed",
+      "rest": 3,
+      "gateway": 0,
+      "voice": 0,
+      "voice_udp": 0,
+      "clients": {
+        "shard0": 3,
+        "shard1": 2
+      }
+    }
+  ]
+}
