@@ -230,6 +230,21 @@ public class DiscordRestTests
     }
 
     [Fact]
+    public async Task CreateApplicationEmojiFromBytesSendsImageDataUri()
+    {
+        http.RespondJson("""{"id":"6","name":"manaW"}""");
+
+        Emoji emoji = (await rest.CreateApplicationEmojiAsync("manaW", [1, 2, 3], "image/png")).Value;
+
+        RecordedRequest request = Assert.Single(http.Requests);
+        Assert.Equal($"/applications/{FakeDiscord.BotId}/emojis", request.Path);
+        JObject body = JObject.Parse(request.Body);
+        Assert.Equal("manaW", body["name"]!.ToString());
+        Assert.Equal("data:image/png;base64,AQID", body["image"]!.ToString());
+        Assert.Equal(6UL, emoji.id);
+    }
+
+    [Fact]
     public async Task ListApplicationEmojisReturnsEmptyOnFailure()
     {
         http.Respond(HttpStatusCode.InternalServerError, "oops");

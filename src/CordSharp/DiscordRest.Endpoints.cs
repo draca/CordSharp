@@ -462,7 +462,12 @@ namespace CordSharp
                 ".webp" => "image/webp",
                 _ => "image/png"
             };
-            return $"data:{mimeType};base64,{Convert.ToBase64String(File.ReadAllBytes(filepath))}";
+            return ImageDataUri(File.ReadAllBytes(filepath), mimeType);
+        }
+
+        private static string ImageDataUri(byte[] image, string mimeType)
+        {
+            return $"data:{mimeType};base64,{Convert.ToBase64String(image)}";
         }
 
         /// <summary>Uploads a guild emoji (max 256 KiB)</summary>

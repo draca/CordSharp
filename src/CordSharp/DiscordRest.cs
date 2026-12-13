@@ -548,6 +548,13 @@ namespace CordSharp
                 new Dictionary<string, object> { ["name"] = name, ["image"] = ImageDataUri(filepath) }, ct: ct);
         }
 
+        /// <summary>Uploads an application emoji from memory (max 256 KiB), mimeType e.g. image/png.</summary>
+        public Task<DiscordResponse<Emoji>> CreateApplicationEmojiAsync(string name, byte[] image, string mimeType, CancellationToken ct = default)
+        {
+            return RequestAsync<Emoji>(HttpMethod.Post, $"/applications/{AppId}/emojis",
+                new Dictionary<string, object> { ["name"] = name, ["image"] = ImageDataUri(image, mimeType) }, ct: ct);
+        }
+
         public Task<HttpResponseMessage> DeleteApplicationEmojiAsync(ulong emoji_id, CancellationToken ct = default)
         {
             return RequestAsync(HttpMethod.Delete, $"/applications/{AppId}/emojis/{emoji_id}", ct: ct);
