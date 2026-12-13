@@ -35,6 +35,12 @@ public class DiscordHttpReceiverTests
         receiver.InlineResponseWait = TimeSpan.FromMilliseconds(300);
     }
 
+    /// <summary>
+    ///     For tests whose handler answers in time: the handler runs on its own Task.Run, which on a busy CI runner can
+    ///     take longer than 300 ms. The request returns as soon as the answer is there, so a long wait costs nothing.
+    /// </summary>
+    private static readonly TimeSpan AnswerWait = TimeSpan.FromSeconds(10);
+
     /// <summary>A module that answers interactions</summary>
     private sealed class Responder(Func<Interaction, Task> respond) : ClientHandler
     {
@@ -79,6 +85,7 @@ public class DiscordHttpReceiverTests
     [Fact]
     public async Task TheFirstResponseIsTheAnswer()
     {
+        receiver.InlineResponseWait = AnswerWait;
         bool? sent = null;
         respond = async i => sent = await i.RespondAsync("pong", true);
 
@@ -98,6 +105,7 @@ public class DiscordHttpReceiverTests
     [Fact]
     public async Task ASecondResponseUsesTheCallback()
     {
+        receiver.InlineResponseWait = AnswerWait;
         TaskCompletionSource second = new();
         respond = async i =>
         {

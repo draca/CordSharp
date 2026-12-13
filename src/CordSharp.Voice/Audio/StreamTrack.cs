@@ -30,7 +30,7 @@ namespace CordSharp.Voice.Audio
 
         /// <param name="stream">s16le 48 kHz stereo. Disposed when the track ends.</param>
         /// <param name="onFinished">Runs when the track ends or is stopped, e.g. to kill the decoder process</param>
-        public StreamTrack(Stream stream, Action onFinished = null, int bufferFrames = DefaultBufferFrames,
+        public StreamTrack(Stream stream, Action? onFinished = null, int bufferFrames = DefaultBufferFrames,
             int prerollFrames = DefaultPrerollFrames, TimeSpan? prerollTimeout = null)
         {
             ArgumentNullException.ThrowIfNull(stream);

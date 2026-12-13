@@ -114,11 +114,11 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public string timestamp;
 
-        public Message(ulong? id = null, ulong? channel_id = null, User author = null, string timestamp = null,
-            string content = null, List<Embed> embeds = null,
-            List<MessageComponent> components = null, MessageReference messageReference = null,
-            List<Attachment> attachments = null,
-            List<StickerItem> sticker_items = null, List<ulong> sticker_ids = null)
+        public Message(ulong? id = null, ulong? channel_id = null, User? author = null, string? timestamp = null,
+            string? content = null, List<Embed>? embeds = null,
+            List<MessageComponent>? components = null, MessageReference? messageReference = null,
+            List<Attachment>? attachments = null,
+            List<StickerItem>? sticker_items = null, List<ulong>? sticker_ids = null)
         {
             this.id = id;
             this.channel_id = channel_id;

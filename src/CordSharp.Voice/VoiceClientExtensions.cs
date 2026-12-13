@@ -22,7 +22,7 @@ namespace CordSharp.Voice
         /// <param name="mixer">A mixer to keep across reconnects, null for a new one</param>
         public static VoiceClient CreateVoice(this DiscordClient client, Channel channel, EventHandler<EventArgs> empty,
             EventHandler<WebSocketCloseStatus> playerDc, EventHandler<EventArgs> playerVoiceReady,
-            bool forceRejoin = false, bool receiveAudio = false, AudioMixer mixer = null)
+            bool forceRejoin = false, bool receiveAudio = false, AudioMixer? mixer = null)
         {
             VoiceClient voiceClient = new VoiceNative(client, client.Logger) { ReceiveAudio = receiveAudio };
             if (mixer != null)

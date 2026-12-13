@@ -23,7 +23,7 @@ namespace CordSharp.Voice.Dave
                 LoggingSeverity.Error => LogLevel.Error,
                 LoggingSeverity.Warning => LogLevel.Warning,
                 LoggingSeverity.Info => LogLevel.Debug,
-                LoggingSeverity.Verbose => LogLevel.DebugSpam
+                _ => LogLevel.DebugSpam
             };
 
             _ = logger.WriteLog($"Dave {Path.GetFileName(file)}:{line} {message}", level);

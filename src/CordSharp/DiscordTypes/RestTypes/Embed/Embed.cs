@@ -18,10 +18,10 @@ namespace CordSharp.DiscordTypes.RestTypes
         public string url;
         public EmbedImage video;
 
-        public Embed(string title = null, string type = null, string description = null, string url = null,
-            string timestamp = null, int? color = null, EmbedFooter footer = null,
-            EmbedImage image = null, EmbedThumbnail thumbnail = null, EmbedImage video = null,
-            EmbedProvider provider = null, EmbedAuthor author = null, List<EmbedField> fields = null)
+        public Embed(string? title = null, string? type = null, string? description = null, string? url = null,
+            string? timestamp = null, int? color = null, EmbedFooter? footer = null,
+            EmbedImage? image = null, EmbedThumbnail? thumbnail = null, EmbedImage? video = null,
+            EmbedProvider? provider = null, EmbedAuthor? author = null, List<EmbedField>? fields = null)
         {
             this.title = title;
             this.type = type;

@@ -69,7 +69,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public bool? spoiler;
 
-        public Thumbnail(UnfurledMediaItem media, string description = null, bool? spoiler = null) : base(null,
+        public Thumbnail(UnfurledMediaItem media, string? description = null, bool? spoiler = null) : base(null,
             ComponentTypes.Thumbnail)
         {
             this.media = media;
@@ -88,7 +88,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public bool? spoiler;
 
-        public MediaGalleryItem(UnfurledMediaItem media, string description = null, bool? spoiler = null)
+        public MediaGalleryItem(UnfurledMediaItem media, string? description = null, bool? spoiler = null)
         {
             this.media = media;
             this.description = description;
@@ -186,7 +186,7 @@ namespace CordSharp.DiscordTypes.RestTypes
 
         public string label;
 
-        public Label(string label, MessageComponent component, string description = null) : base(null,
+        public Label(string label, MessageComponent component, string? description = null) : base(null,
             ComponentTypes.Label)
         {
             this.label = label;
@@ -215,7 +215,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         public List<string> file_types;
 
         public FileUpload(string custom_id, int? min_values = null, int? max_values = null, bool? required = null,
-            List<string> file_types = null) : base(custom_id, ComponentTypes.FileUpload)
+            List<string>? file_types = null) : base(custom_id, ComponentTypes.FileUpload)
         {
             this.min_values = min_values;
             this.max_values = max_values;
@@ -236,7 +236,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         public string label;
         public string value;
 
-        public ChoiceOption(string label, string value, string description = null, bool? @default = null)
+        public ChoiceOption(string label, string value, string? description = null, bool? @default = null)
         {
             this.label = label;
             this.value = value;

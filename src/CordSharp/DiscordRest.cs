@@ -31,14 +31,14 @@ namespace CordSharp
         /// </summary>
         /// <param name="accessToken">The bot token</param>
         /// <param name="httpHandler">Optional handler for the HttpClient, tests use it to fake Discord.</param>
-        public DiscordRest(string accessToken, IDiscordLogger logger = null, HttpMessageHandler httpHandler = null)
+        public DiscordRest(string accessToken, IDiscordLogger? logger = null, HttpMessageHandler? httpHandler = null)
             : this(accessToken, null, logger, httpHandler)
         {
         }
 
         /// <param name="httpHandler">Optional handler for the HttpClient, tests use it to fake Discord.</param>
-        public DiscordRest(string accessToken, DiscordClient client, IDiscordLogger logger,
-            HttpMessageHandler httpHandler = null)
+        public DiscordRest(string accessToken, DiscordClient? client, IDiscordLogger? logger,
+            HttpMessageHandler? httpHandler = null)
         {
             this.accessToken = accessToken;
             discordClient = client;
@@ -315,7 +315,7 @@ namespace CordSharp
             return (await RequestAsync<Channel>(HttpMethod.Get, $"/channels/{id}", ct: ct)).Value;
         }
 
-        public Task<HttpResponseMessage> DeleteChannelAsync(ulong id, string reason = null, CancellationToken ct = default)
+        public Task<HttpResponseMessage> DeleteChannelAsync(ulong id, string? reason = null, CancellationToken ct = default)
         {
             return RequestAsync(HttpMethod.Delete, $"/channels/{id}", null, null, reason, ct: ct);
         }
@@ -386,20 +386,20 @@ namespace CordSharp
             return new DiscordResponse<Channel>(dm.Response, dmchannels.GetOrAdd(userId, dm.Value));
         }
 
-        public Task<HttpResponseMessage> DeleteMessageAsync(ulong channelId, ulong messageId, string reason = null,
+        public Task<HttpResponseMessage> DeleteMessageAsync(ulong channelId, ulong messageId, string? reason = null,
             CancellationToken ct = default)
         {
             return RequestAsync(HttpMethod.Delete, $"/channels/{channelId}/messages/{messageId}", null, null, reason,
                 ct);
         }
 
-        public Task<HttpResponseMessage> DeleteMessageAsync(Message message, string reason = null, CancellationToken ct = default)
+        public Task<HttpResponseMessage> DeleteMessageAsync(Message message, string? reason = null, CancellationToken ct = default)
         {
             return DeleteMessageAsync(message.channel_id ?? 0, message.id ?? 0, reason, ct: ct);
         }
 
         public Task<HttpResponseMessage> DeleteBulkMessageAsync(ulong channel_id, MessageBulkDelete payload,
-            string reason = null, CancellationToken ct = default)
+            string? reason = null, CancellationToken ct = default)
         {
             return RequestAsync(HttpMethod.Post, $"/channels/{channel_id}/messages/bulk-delete", payload, null, reason, ct: ct);
         }
@@ -412,7 +412,7 @@ namespace CordSharp
                 ToEdit(message), GetFiles(message), null, ct);
         }
 
-        public Task<HttpResponseMessage> PinMessageAsync(ulong channel_id, ulong message_id, string reason = null, CancellationToken ct = default)
+        public Task<HttpResponseMessage> PinMessageAsync(ulong channel_id, ulong message_id, string? reason = null, CancellationToken ct = default)
         {
             return RequestAsync(HttpMethod.Put, $"/channels/{channel_id}/messages/pins/{message_id}", null, null,
                 reason, ct: ct);
@@ -484,7 +484,7 @@ namespace CordSharp
         }
 
         public Task<DiscordResponse<GuildMember>> ModifyGuildMemberAsync(ulong guildId, ulong userId,
-            ModifyGuildMember modify, string reason = null, CancellationToken ct = default)
+            ModifyGuildMember modify, string? reason = null, CancellationToken ct = default)
         {
             return RequestAsync<GuildMember>(HttpMethod.Patch, $"/guilds/{guildId}/members/{userId}", modify, null,
                 reason, ct: ct);
@@ -492,18 +492,18 @@ namespace CordSharp
 
         /// <summary>Replaces all of the member's roles</summary>
         public Task<HttpResponseMessage> SetRolesAsync(ulong guild_id, ulong user_id, ulong[] roles,
-            string reason = null, CancellationToken ct = default)
+            string? reason = null, CancellationToken ct = default)
         {
             return RequestAsync(HttpMethod.Patch, $"/guilds/{guild_id}/members/{user_id}",
                 new Dictionary<string, object> { ["roles"] = roles }, null, reason, ct: ct);
         }
 
-        public Task<DiscordResponse<Role>> CreateRoleAsync(ulong guild_id, Role role, string reason = null, CancellationToken ct = default)
+        public Task<DiscordResponse<Role>> CreateRoleAsync(ulong guild_id, Role role, string? reason = null, CancellationToken ct = default)
         {
             return RequestAsync<Role>(HttpMethod.Post, $"/guilds/{guild_id}/roles", role, null, reason, ct: ct);
         }
 
-        public Task<HttpResponseMessage> DeleteRoleAsync(ulong guild_id, ulong role_id, string reason = null, CancellationToken ct = default)
+        public Task<HttpResponseMessage> DeleteRoleAsync(ulong guild_id, ulong role_id, string? reason = null, CancellationToken ct = default)
         {
             return RequestAsync(HttpMethod.Delete, $"/guilds/{guild_id}/roles/{role_id}", null, null, reason, ct: ct);
         }
@@ -567,7 +567,7 @@ namespace CordSharp
 
         // ---------------------------------------------------------------- Threads and voice channels
 
-        public async Task<Channel> CreateThreadAsync(ulong channel_id, DiscordThread thread, string reason = null, CancellationToken ct = default)
+        public async Task<Channel> CreateThreadAsync(ulong channel_id, DiscordThread thread, string? reason = null, CancellationToken ct = default)
         {
             return (await RequestAsync<Channel>(HttpMethod.Post, $"/channels/{channel_id}/threads", thread, null,
                 reason, ct: ct)).Value;

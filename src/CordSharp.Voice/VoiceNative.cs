@@ -229,7 +229,6 @@ namespace CordSharp.Voice
 
             currentChannel = channel;
 
-            const int sampleDuration = 20;
             const int sampleRate = 48000;
 
             audioFormat = new AudioFormat(sampleRate, 2, VoiceApplication.Music, channel.bitrate ?? 131072);
@@ -1371,7 +1370,7 @@ namespace CordSharp.Voice
             long frameDurationTicks,
             CancellationToken cancellationToken,
             bool encode = true,
-            SendTimingStats timing = null)
+            SendTimingStats? timing = null)
         {
             if (!WaitUntil(nextFrameTimestamp, cancellationToken))
             {

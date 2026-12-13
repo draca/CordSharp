@@ -90,10 +90,10 @@ public class MlsRfcVectorTests
             Assert.Equal((uint)v["root"]!, Tree.Root(leaves));
             for (uint x = 0; x < (uint)v["n_nodes"]!; x++)
             {
-                Check(v["left"]![(int)x], () => Tree.Left(x));
-                Check(v["right"]![(int)x], () => Tree.Right(x));
-                Check(v["parent"]![(int)x], () => Tree.Parent(x));
-                Check(v["sibling"]![(int)x], () => Tree.Sibling(x));
+                Check(v["left"]![(int)x]!, () => Tree.Left(x));
+                Check(v["right"]![(int)x]!, () => Tree.Right(x));
+                Check(v["parent"]![(int)x]!, () => Tree.Parent(x));
+                Check(v["sibling"]![(int)x]!, () => Tree.Sibling(x));
             }
         }
 

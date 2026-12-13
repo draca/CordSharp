@@ -34,7 +34,7 @@ namespace CordSharp.DiscordTypes.RestTypes
 
         public ApplicationCommand(ulong? id, string name, string description, ApplicationCommandTypes type,
             List<ApplicationCommandOption> options, ulong? guild_id = null,
-            List<InteractionContextTypes> contexts = null)
+            List<InteractionContextTypes>? contexts = null)
         {
             this.id = id;
             this.name = name;

@@ -62,7 +62,7 @@ public class InteractionTests
     [Fact]
     public async Task RespondWithoutTokenSendsNothing()
     {
-        interaction.token = null;
+        interaction.token = null!;
 
         Assert.False(await interaction.RespondAsync("hello"));
         Assert.Empty(http.Requests);

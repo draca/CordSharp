@@ -13,7 +13,7 @@ namespace CordSharp.SlashCommands
         public CommandOptionType type;
 
         public SlashCommandOption(string name, CommandOptionType type, string description,
-            Dictionary<string, string> choices = null, bool isRequired = true)
+            Dictionary<string, string>? choices = null, bool isRequired = true)
         {
             this.name = name;
             this.description = description;

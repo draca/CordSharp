@@ -34,8 +34,8 @@ namespace CordSharp.Gateway
         /// <param name="refresh">Fetches the current quota from /gateway/bot, null when that fails</param>
         /// <param name="now">UTC clock, tests replace it</param>
         /// <param name="sleep">Waits (wakes up on cancel), tests replace it</param>
-        internal IdentifyGate(Func<SessionStartLimit> refresh, IDiscordLogger logger, Func<DateTime> now = null,
-            Action<TimeSpan, CancellationToken> sleep = null)
+        internal IdentifyGate(Func<SessionStartLimit> refresh, IDiscordLogger? logger, Func<DateTime>? now = null,
+            Action<TimeSpan, CancellationToken>? sleep = null)
         {
             this.refresh = refresh;
             this.logger = logger ?? NullDiscordLogger.Instance;

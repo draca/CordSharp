@@ -36,7 +36,7 @@ namespace CordSharp.Rest
         private readonly Func<TimeSpan, CancellationToken, Task> delay;
         private DateTime globalBlockedUntil = DateTime.MinValue;
 
-        public RestRateLimiter(Func<DateTime> clock = null, Func<TimeSpan, CancellationToken, Task> delay = null)
+        public RestRateLimiter(Func<DateTime>? clock = null, Func<TimeSpan, CancellationToken, Task>? delay = null)
         {
             this.clock = clock ?? (() => DateTime.UtcNow);
             this.delay = delay ?? Task.Delay;

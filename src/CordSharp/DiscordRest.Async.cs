@@ -35,8 +35,8 @@ namespace CordSharp
     public partial class DiscordRest
     {
         /// <summary>Sends any request: <paramref name="body" /> is serialized to JSON, files are sent as multipart.</summary>
-        public async Task<DiscordResponse<T>> RequestAsync<T>(HttpMethod method, string route, object body = null,
-            List<FormPart> files = null, string reason = null, CancellationToken ct = default)
+        public async Task<DiscordResponse<T>> RequestAsync<T>(HttpMethod method, string route, object? body = null,
+            List<FormPart>? files = null, string? reason = null, CancellationToken ct = default)
         {
             HttpResponseMessage response =
                 await SendRequestAsync(method, route, Serialize(body), files, reason, ct);
@@ -49,8 +49,8 @@ namespace CordSharp
             return new DiscordResponse<T>(response, value);
         }
 
-        public Task<HttpResponseMessage> RequestAsync(HttpMethod method, string route, object body = null,
-            List<FormPart> files = null, string reason = null, CancellationToken ct = default)
+        public Task<HttpResponseMessage> RequestAsync(HttpMethod method, string route, object? body = null,
+            List<FormPart>? files = null, string? reason = null, CancellationToken ct = default)
         {
             return SendRequestAsync(method, route, Serialize(body), files, reason, ct);
         }

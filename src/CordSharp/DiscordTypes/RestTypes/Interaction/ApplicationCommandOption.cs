@@ -30,7 +30,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         public object? value;
 
         public ApplicationCommandOption(string name, string description, CommandOptionType type, object value,
-            List<ApplicationCommandOption> options, bool? required, List<CommandOptionChoice> choices = null)
+            List<ApplicationCommandOption> options, bool? required, List<CommandOptionChoice>? choices = null)
         {
             this.name = name;
             this.type = type;

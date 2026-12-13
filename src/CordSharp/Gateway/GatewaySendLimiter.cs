@@ -21,7 +21,7 @@ namespace CordSharp.Gateway
         private readonly Func<TimeSpan, CancellationToken, bool> wait;
 
         /// <param name="wait">Waits for the time span, returns false when cancelled</param>
-        public GatewaySendLimiter(Func<DateTime> clock = null, Func<TimeSpan, CancellationToken, bool> wait = null)
+        public GatewaySendLimiter(Func<DateTime>? clock = null, Func<TimeSpan, CancellationToken, bool>? wait = null)
         {
             this.clock = clock ?? (() => DateTime.UtcNow);
             this.wait = wait ?? ((t, ct) => !ct.WaitHandle.WaitOne(t));

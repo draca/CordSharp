@@ -71,12 +71,12 @@ CordSharp.Builders.EmbedBuilder.Url.get -> string!
 CordSharp.Builders.EmbedBuilder.Url.set -> void
 CordSharp.Builders.EmbedColors
 CordSharp.Builders.ModalBuilder
-CordSharp.Builders.ModalBuilder.AddCheckbox(string! label, string! customId, bool? defaultValue = null, string! description = null) -> CordSharp.Builders.ModalBuilder!
-CordSharp.Builders.ModalBuilder.AddCheckboxGroup(string! label, string! customId, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ChoiceOption!>! options, int? minValues = null, int? maxValues = null, bool required = true, string! description = null) -> CordSharp.Builders.ModalBuilder!
-CordSharp.Builders.ModalBuilder.AddFileUpload(string! label, string! customId, int? minValues = null, int? maxValues = null, bool required = true, System.Collections.Generic.List<string!>! fileTypes = null, string! description = null) -> CordSharp.Builders.ModalBuilder!
-CordSharp.Builders.ModalBuilder.AddLabel(string! label, CordSharp.DiscordTypes.RestTypes.MessageComponent! component, string! description = null) -> CordSharp.Builders.ModalBuilder!
-CordSharp.Builders.ModalBuilder.AddRadioGroup(string! label, string! customId, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ChoiceOption!>! options, bool required = true, string! description = null) -> CordSharp.Builders.ModalBuilder!
-CordSharp.Builders.ModalBuilder.AddTextInput(string! label, string! customId, CordSharp.DiscordTypes.RestTypes.TextInputStyles inputStyle = CordSharp.DiscordTypes.RestTypes.TextInputStyles.Short, string! placeholder = null, bool required = true) -> CordSharp.Builders.ModalBuilder!
+CordSharp.Builders.ModalBuilder.AddCheckbox(string! label, string! customId, bool? defaultValue = null, string? description = null) -> CordSharp.Builders.ModalBuilder!
+CordSharp.Builders.ModalBuilder.AddCheckboxGroup(string! label, string! customId, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ChoiceOption!>! options, int? minValues = null, int? maxValues = null, bool required = true, string? description = null) -> CordSharp.Builders.ModalBuilder!
+CordSharp.Builders.ModalBuilder.AddFileUpload(string! label, string! customId, int? minValues = null, int? maxValues = null, bool required = true, System.Collections.Generic.List<string!>? fileTypes = null, string? description = null) -> CordSharp.Builders.ModalBuilder!
+CordSharp.Builders.ModalBuilder.AddLabel(string! label, CordSharp.DiscordTypes.RestTypes.MessageComponent! component, string? description = null) -> CordSharp.Builders.ModalBuilder!
+CordSharp.Builders.ModalBuilder.AddRadioGroup(string! label, string! customId, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ChoiceOption!>! options, bool required = true, string? description = null) -> CordSharp.Builders.ModalBuilder!
+CordSharp.Builders.ModalBuilder.AddTextInput(string! label, string! customId, CordSharp.DiscordTypes.RestTypes.TextInputStyles inputStyle = CordSharp.DiscordTypes.RestTypes.TextInputStyles.Short, string? placeholder = null, bool required = true) -> CordSharp.Builders.ModalBuilder!
 CordSharp.Builders.ModalBuilder.Build() -> CordSharp.DiscordTypes.RestTypes.ModalSubmit!
 CordSharp.Builders.ModalBuilder.CustomId.get -> string!
 CordSharp.Builders.ModalBuilder.ModalBuilder() -> void
@@ -160,12 +160,12 @@ CordSharp.DiscordClient.members.get -> System.Collections.Generic.IReadOnlyList<
 CordSharp.DiscordClient.messages.get -> CordSharp.Collections.ConcurrentList<CordSharp.DiscordTypes.RestTypes.Message!>!
 CordSharp.DiscordClient.RawGatewayReceived -> System.Action<string!>!
 CordSharp.DiscordClient.RecommendedShardCount.get -> int
-CordSharp.DiscordClient.RequestGuildMembers(ulong guildId, string! query = "", int limit = 0, System.Collections.Generic.IEnumerable<ulong>! userIds = null, bool presences = false, string! nonce = null) -> bool
+CordSharp.DiscordClient.RequestGuildMembers(ulong guildId, string! query = "", int limit = 0, System.Collections.Generic.IEnumerable<ulong>? userIds = null, bool presences = false, string? nonce = null) -> bool
 CordSharp.DiscordClient.RequestSoundboardSounds(System.Collections.Generic.IEnumerable<ulong>! guildIds) -> bool
 CordSharp.DiscordClient.SendVoiceStateUpdate(CordSharp.DiscordTypes.Gateway.VoiceConnect! voiceConnect) -> void
 CordSharp.DiscordClient.session.get -> CordSharp.DiscordTypes.SessionData!
 CordSharp.DiscordClient.SessionStartLimit.get -> CordSharp.DiscordTypes.Gateway.SessionStartLimit!
-CordSharp.DiscordClient.SetPresence(CordSharp.DiscordTypes.Gateway.StatusTypes status, CordSharp.DiscordTypes.Gateway.Activity! activity = null) -> bool
+CordSharp.DiscordClient.SetPresence(CordSharp.DiscordTypes.Gateway.StatusTypes status, CordSharp.DiscordTypes.Gateway.Activity? activity = null) -> bool
 CordSharp.DiscordClient.ShardCount.get -> int?
 CordSharp.DiscordClient.ShardCount.set -> void
 CordSharp.DiscordClient.ShardId.get -> int?
@@ -194,8 +194,8 @@ CordSharp.DiscordConstants
 CordSharp.DiscordHttpReceiver
 CordSharp.DiscordHttpReceiver.Application.get -> CordSharp.DiscordTypes.RestTypes.Application!
 CordSharp.DiscordHttpReceiver.Commands.get -> CordSharp.SlashCommands.SlashCommandManager!
-CordSharp.DiscordHttpReceiver.DiscordHttpReceiver(CordSharp.DiscordRest! rest, System.Func<CordSharp.DiscordTypes.RestTypes.Interaction!, System.Threading.Tasks.Task!>! interactionReceived, System.Func<CordSharp.DiscordTypes.RestTypes.WebhookEventBody!, System.Threading.Tasks.Task!>! eventReceived = null, CordSharp.Logging.IDiscordLogger! logger = null, string! publicKeyHex = null) -> void
-CordSharp.DiscordHttpReceiver.DiscordHttpReceiver(System.Func<ulong?, CordSharp.DiscordClient!>! clientFor, CordSharp.Logging.IDiscordLogger! logger = null, string! publicKeyHex = null) -> void
+CordSharp.DiscordHttpReceiver.DiscordHttpReceiver(CordSharp.DiscordRest! rest, System.Func<CordSharp.DiscordTypes.RestTypes.Interaction!, System.Threading.Tasks.Task!>! interactionReceived, System.Func<CordSharp.DiscordTypes.RestTypes.WebhookEventBody!, System.Threading.Tasks.Task!>? eventReceived = null, CordSharp.Logging.IDiscordLogger? logger = null, string? publicKeyHex = null) -> void
+CordSharp.DiscordHttpReceiver.DiscordHttpReceiver(System.Func<ulong?, CordSharp.DiscordClient?>! clientFor, CordSharp.Logging.IDiscordLogger? logger = null, string? publicKeyHex = null) -> void
 CordSharp.DiscordHttpReceiver.HandleEventAsync(string! signature, string! timestamp, System.ReadOnlyMemory<byte> body) -> System.Threading.Tasks.Task<CordSharp.HttpReceiveResult!>!
 CordSharp.DiscordHttpReceiver.HandleInteractionAsync(string! signature, string! timestamp, System.ReadOnlyMemory<byte> body) -> System.Threading.Tasks.Task<CordSharp.HttpReceiveResult!>!
 CordSharp.DiscordHttpReceiver.HasKey.get -> bool
@@ -209,68 +209,68 @@ CordSharp.DiscordResponse<T>.IsSuccess.get -> bool
 CordSharp.DiscordResponse<T>.Response.get -> System.Net.Http.HttpResponseMessage!
 CordSharp.DiscordResponse<T>.Value.get -> T
 CordSharp.DiscordRest
-CordSharp.DiscordRest.AddGuildMemberRoleAsync(ulong guild_id, ulong user_id, ulong role_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.AddGuildMemberRoleAsync(ulong guild_id, ulong user_id, ulong role_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.AddThreadMemberAsync(ulong channel_id, ulong user_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.ApplicationId.get -> ulong
 CordSharp.DiscordRest.ApplicationId.set -> void
-CordSharp.DiscordRest.BeginGuildPruneAsync(ulong guild_id, int days = 7, bool compute_prune_count = true, System.Collections.Generic.List<ulong>! include_roles = null, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.PruneResult!>!>!
-CordSharp.DiscordRest.BulkGuildBanAsync(ulong guild_id, System.Collections.Generic.List<ulong>! user_ids, int delete_message_seconds = 0, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.BulkBanResult!>!>!
+CordSharp.DiscordRest.BeginGuildPruneAsync(ulong guild_id, int days = 7, bool compute_prune_count = true, System.Collections.Generic.List<ulong>? include_roles = null, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.PruneResult!>!>!
+CordSharp.DiscordRest.BulkGuildBanAsync(ulong guild_id, System.Collections.Generic.List<ulong>! user_ids, int delete_message_seconds = 0, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.BulkBanResult!>!>!
 CordSharp.DiscordRest.BulkOverwriteGlobalCommandsAsync(System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>! commands, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>!>!
 CordSharp.DiscordRest.BulkOverwriteGuildCommandsAsync(System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>! commands, ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>!>!
 CordSharp.DiscordRest.ConsumeEntitlementAsync(ulong entitlement_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.CreateApplicationEmojiAsync(string! name, string! filepath, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Emoji!>!>!
-CordSharp.DiscordRest.CreateAutoModerationRuleAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.AutoModerationRule! rule, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.AutoModerationRule!>!>!
-CordSharp.DiscordRest.CreateChannelInviteAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.InviteCreate! invite, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Invite!>!>!
-CordSharp.DiscordRest.CreateForumPostAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.ForumPostCreate! post, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
+CordSharp.DiscordRest.CreateAutoModerationRuleAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.AutoModerationRule! rule, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.AutoModerationRule!>!>!
+CordSharp.DiscordRest.CreateChannelInviteAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.InviteCreate! invite, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Invite!>!>!
+CordSharp.DiscordRest.CreateForumPostAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.ForumPostCreate! post, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
 CordSharp.DiscordRest.CreateGlobalCommandAsync(CordSharp.DiscordTypes.RestTypes.ApplicationCommand! command, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>!
-CordSharp.DiscordRest.CreateGuildBanAsync(ulong guild_id, ulong user_id, int delete_message_seconds = 0, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.CreateGuildChannelAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.ChannelCreate! channel, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
+CordSharp.DiscordRest.CreateGuildBanAsync(ulong guild_id, ulong user_id, int delete_message_seconds = 0, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.CreateGuildChannelAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.ChannelCreate! channel, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
 CordSharp.DiscordRest.CreateGuildCommandAsync(CordSharp.DiscordTypes.RestTypes.ApplicationCommand! command, ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>!
-CordSharp.DiscordRest.CreateGuildEmojiAsync(ulong guild_id, string! name, string! filepath, System.Collections.Generic.List<ulong>! roles = null, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Emoji!>!>!
+CordSharp.DiscordRest.CreateGuildEmojiAsync(ulong guild_id, string! name, string! filepath, System.Collections.Generic.List<ulong>? roles = null, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Emoji!>!>!
 CordSharp.DiscordRest.CreateGuildScheduledEventAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent! event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent!>!
-CordSharp.DiscordRest.CreateGuildSoundboardSoundAsync(ulong guild_id, string! name, string! filepath, double? volume = null, string! emoji_name = null, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.SoundboardSound!>!>!
-CordSharp.DiscordRest.CreateGuildStickerAsync(ulong guild_id, string! name, string! description, string! tags, string! filepath, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Sticker!>!>!
+CordSharp.DiscordRest.CreateGuildSoundboardSoundAsync(ulong guild_id, string! name, string! filepath, double? volume = null, string? emoji_name = null, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.SoundboardSound!>!>!
+CordSharp.DiscordRest.CreateGuildStickerAsync(ulong guild_id, string! name, string! description, string! tags, string! filepath, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Sticker!>!>!
 CordSharp.DiscordRest.CreateReactionAsync(ulong channelId, ulong messageId, CordSharp.DiscordTypes.RestTypes.Emoji! emoji, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.CreateRoleAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.Role! role, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Role!>!>!
-CordSharp.DiscordRest.CreateStageInstanceAsync(ulong channel_id, string! topic, bool send_start_notification = false, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.StageInstance!>!>!
+CordSharp.DiscordRest.CreateRoleAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.Role! role, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Role!>!>!
+CordSharp.DiscordRest.CreateStageInstanceAsync(ulong channel_id, string! topic, bool send_start_notification = false, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.StageInstance!>!>!
 CordSharp.DiscordRest.CreateTestEntitlementAsync(ulong sku_id, ulong owner_id, int owner_type, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Entitlement!>!>!
-CordSharp.DiscordRest.CreateThreadAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.DiscordThread! thread, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.Channel!>!
-CordSharp.DiscordRest.CreateWebhookAsync(ulong channel_id, string! name, string! avatarFile = null, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Webhook!>!>!
+CordSharp.DiscordRest.CreateThreadAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.DiscordThread! thread, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.Channel!>!
+CordSharp.DiscordRest.CreateWebhookAsync(ulong channel_id, string! name, string? avatarFile = null, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Webhook!>!>!
 CordSharp.DiscordRest.CrosspostMessageAsync(ulong channel_id, ulong message_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
 CordSharp.DiscordRest.DefaultAllowedMentions.get -> CordSharp.DiscordTypes.RestTypes.AllowedMentions!
 CordSharp.DiscordRest.DefaultAllowedMentions.set -> void
 CordSharp.DiscordRest.DeleteAllReactionsAsync(ulong channel_id, ulong message_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteAllReactionsForEmojiAsync(ulong channel_id, ulong message_id, CordSharp.DiscordTypes.RestTypes.Emoji! emoji, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteApplicationEmojiAsync(ulong emoji_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteAutoModerationRuleAsync(ulong guild_id, ulong rule_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteBulkMessageAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.MessageBulkDelete! payload, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteChannelAsync(ulong id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteChannelPermissionAsync(ulong channel_id, ulong overwrite_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteAutoModerationRuleAsync(ulong guild_id, ulong rule_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteBulkMessageAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.MessageBulkDelete! payload, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteChannelAsync(ulong id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteChannelPermissionAsync(ulong channel_id, ulong overwrite_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteGlobalCommandAsync(ulong command_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteGuildCommandAsync(ulong guild_id, ulong command_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteGuildEmojiAsync(ulong guild_id, ulong emoji_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteGuildEmojiAsync(ulong guild_id, ulong emoji_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteGuildScheduledEventAsync(ulong guild_id, ulong event_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteGuildSoundboardSoundAsync(ulong guild_id, ulong sound_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteGuildStickerAsync(ulong guild_id, ulong sticker_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteInviteAsync(string! code, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteMessageAsync(CordSharp.DiscordTypes.RestTypes.Message! message, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteMessageAsync(ulong channelId, ulong messageId, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteGuildSoundboardSoundAsync(ulong guild_id, ulong sound_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteGuildStickerAsync(ulong guild_id, ulong sticker_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteInviteAsync(string! code, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteMessageAsync(CordSharp.DiscordTypes.RestTypes.Message! message, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteMessageAsync(ulong channelId, ulong messageId, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteOwnReactionAsync(ulong channel_id, ulong message_id, CordSharp.DiscordTypes.RestTypes.Emoji! emoji, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteRoleAsync(ulong guild_id, ulong role_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteStageInstanceAsync(ulong channel_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteRoleAsync(ulong guild_id, ulong role_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteStageInstanceAsync(ulong channel_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteTestEntitlementAsync(ulong entitlement_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteUserReactionAsync(ulong channel_id, ulong message_id, CordSharp.DiscordTypes.RestTypes.Emoji! emoji, ulong user_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DeleteWebhookAsync(ulong webhook_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DeleteWebhookAsync(ulong webhook_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.DeleteWebhookMessageAsync(ulong webhook_id, string! webhook_token, ulong message_id, ulong? thread_id = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.DiscordRest(string! accessToken, CordSharp.DiscordClient! client, CordSharp.Logging.IDiscordLogger! logger, System.Net.Http.HttpMessageHandler! httpHandler = null) -> void
-CordSharp.DiscordRest.DiscordRest(string! accessToken, CordSharp.Logging.IDiscordLogger! logger = null, System.Net.Http.HttpMessageHandler! httpHandler = null) -> void
-CordSharp.DiscordRest.EditChannelPermissionsAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.PermissionOverwrite! overwrite, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.DiscordRest(string! accessToken, CordSharp.DiscordClient? client, CordSharp.Logging.IDiscordLogger? logger, System.Net.Http.HttpMessageHandler? httpHandler = null) -> void
+CordSharp.DiscordRest.DiscordRest(string! accessToken, CordSharp.Logging.IDiscordLogger? logger = null, System.Net.Http.HttpMessageHandler? httpHandler = null) -> void
+CordSharp.DiscordRest.EditChannelPermissionsAsync(ulong channel_id, CordSharp.DiscordTypes.RestTypes.PermissionOverwrite! overwrite, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.EditGlobalCommandAsync(ulong command_id, object! changes, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>!>!
 CordSharp.DiscordRest.EditGuildCommandAsync(ulong guild_id, ulong command_id, object! changes, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.ApplicationCommand!>!>!
 CordSharp.DiscordRest.EditWebhookMessageAsync(ulong webhook_id, string! webhook_token, ulong message_id, CordSharp.DiscordTypes.RestTypes.Message! message, ulong? thread_id = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
 CordSharp.DiscordRest.EndPollAsync(ulong channel_id, ulong message_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
 CordSharp.DiscordRest.ExecuteWebhookAsync(ulong webhook_id, string! webhook_token, CordSharp.DiscordTypes.RestTypes.WebhookMessage! message, bool wait = true, ulong? thread_id = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
-CordSharp.DiscordRest.FollowAnnouncementChannelAsync(ulong channel_id, ulong target_channel_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.FollowedChannel!>!>!
+CordSharp.DiscordRest.FollowAnnouncementChannelAsync(ulong channel_id, ulong target_channel_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.FollowedChannel!>!>!
 CordSharp.DiscordRest.ForwardMessageAsync(ulong to_channel_id, ulong from_channel_id, ulong message_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
 CordSharp.DiscordRest.GetAllGuildMembersAsync(ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.GuildMember!>!>!
 CordSharp.DiscordRest.GetAnswerVotersAsync(ulong channel_id, ulong message_id, int answer_id, ulong? after = null, int limit = 100, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.User!>!>!
@@ -297,7 +297,7 @@ CordSharp.DiscordRest.GetGuildEmojiAsync(ulong guild_id, ulong emoji_id, System.
 CordSharp.DiscordRest.GetGuildInvitesAsync(ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Invite!>!>!
 CordSharp.DiscordRest.GetGuildMemberAsync(ulong guildId, ulong userId, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.GuildMember!>!
 CordSharp.DiscordRest.GetGuildOnboardingAsync(ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Newtonsoft.Json.Linq.JObject!>!
-CordSharp.DiscordRest.GetGuildPruneCountAsync(ulong guild_id, int days = 7, System.Collections.Generic.List<ulong>! include_roles = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int?>!
+CordSharp.DiscordRest.GetGuildPruneCountAsync(ulong guild_id, int days = 7, System.Collections.Generic.List<ulong>? include_roles = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int?>!
 CordSharp.DiscordRest.GetGuildRoleAsync(ulong guild_id, ulong role_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.Role!>!
 CordSharp.DiscordRest.GetGuildRolesAsync(ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Role!>!>!
 CordSharp.DiscordRest.GetGuildScheduledEventAsync(ulong guild_id, ulong event_id, bool with_user_count = false, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent!>!
@@ -332,51 +332,51 @@ CordSharp.DiscordRest.ListGuildScheduledEventsAsync(ulong guild_id, bool with_us
 CordSharp.DiscordRest.ListGuildSoundboardSoundsAsync(ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.SoundboardSound!>!>!
 CordSharp.DiscordRest.ListGuildStickersAsync(ulong guild_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Sticker!>!>!
 CordSharp.DiscordRest.ListJoinedPrivateArchivedThreadsAsync(ulong channel_id, ulong? before = null, int? limit = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.ThreadList!>!
-CordSharp.DiscordRest.ListPrivateArchivedThreadsAsync(ulong channel_id, string! before = null, int? limit = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.ThreadList!>!
-CordSharp.DiscordRest.ListPublicArchivedThreadsAsync(ulong channel_id, string! before = null, int? limit = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.ThreadList!>!
+CordSharp.DiscordRest.ListPrivateArchivedThreadsAsync(ulong channel_id, string? before = null, int? limit = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.ThreadList!>!
+CordSharp.DiscordRest.ListPublicArchivedThreadsAsync(ulong channel_id, string? before = null, int? limit = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.ThreadList!>!
 CordSharp.DiscordRest.ListSkusAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Sku!>!>!
 CordSharp.DiscordRest.ListStickerPacksAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.StickerPack!>!>!
 CordSharp.DiscordRest.ListThreadMembersAsync(ulong thread_id, bool with_member = false, ulong? after = null, int limit = 100, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ThreadMember!>!>!
 CordSharp.DiscordRest.ModifyApplicationEmojiAsync(ulong emoji_id, string! name, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Emoji!>!>!
-CordSharp.DiscordRest.ModifyAutoModerationRuleAsync(ulong guild_id, ulong rule_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.AutoModerationRule!>!>!
-CordSharp.DiscordRest.ModifyChannelAsync(ulong channel_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
-CordSharp.DiscordRest.ModifyCurrentMemberAsync(ulong guild_id, string! nick, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.GuildMember!>!>!
+CordSharp.DiscordRest.ModifyAutoModerationRuleAsync(ulong guild_id, ulong rule_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.AutoModerationRule!>!>!
+CordSharp.DiscordRest.ModifyChannelAsync(ulong channel_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
+CordSharp.DiscordRest.ModifyCurrentMemberAsync(ulong guild_id, string! nick, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.GuildMember!>!>!
 CordSharp.DiscordRest.ModifyCurrentUserAsync(object! changes, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.User!>!>!
 CordSharp.DiscordRest.ModifyCurrentUserVoiceStateAsync(ulong guild_id, ulong channel_id, bool? suppress = null, bool requestToSpeak = false, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.ModifyGuildAsync(ulong guild_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Guild!>!>!
+CordSharp.DiscordRest.ModifyGuildAsync(ulong guild_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Guild!>!>!
 CordSharp.DiscordRest.ModifyGuildChannelPositionsAsync(ulong guild_id, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.PositionUpdate!>! positions, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.ModifyGuildEmojiAsync(ulong guild_id, ulong emoji_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Emoji!>!>!
-CordSharp.DiscordRest.ModifyGuildMemberAsync(ulong guildId, ulong userId, CordSharp.DiscordTypes.RestTypes.ModifyGuildMember! modify, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.GuildMember!>!>!
-CordSharp.DiscordRest.ModifyGuildOnboardingAsync(ulong guild_id, object! onboarding, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.ModifyGuildRoleAsync(ulong guild_id, ulong role_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Role!>!>!
-CordSharp.DiscordRest.ModifyGuildRolePositionsAsync(ulong guild_id, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.PositionUpdate!>! positions, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Role!>!>!>!
+CordSharp.DiscordRest.ModifyGuildEmojiAsync(ulong guild_id, ulong emoji_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Emoji!>!>!
+CordSharp.DiscordRest.ModifyGuildMemberAsync(ulong guildId, ulong userId, CordSharp.DiscordTypes.RestTypes.ModifyGuildMember! modify, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.GuildMember!>!>!
+CordSharp.DiscordRest.ModifyGuildOnboardingAsync(ulong guild_id, object! onboarding, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.ModifyGuildRoleAsync(ulong guild_id, ulong role_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Role!>!>!
+CordSharp.DiscordRest.ModifyGuildRolePositionsAsync(ulong guild_id, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.PositionUpdate!>! positions, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Role!>!>!>!
 CordSharp.DiscordRest.ModifyGuildScheduledEventAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent! event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent!>!
-CordSharp.DiscordRest.ModifyGuildSoundboardSoundAsync(ulong guild_id, ulong sound_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.SoundboardSound!>!>!
-CordSharp.DiscordRest.ModifyGuildStickerAsync(ulong guild_id, ulong sticker_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Sticker!>!>!
-CordSharp.DiscordRest.ModifyGuildWidgetAsync(ulong guild_id, bool enabled, ulong? channel_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.ModifyGuildSoundboardSoundAsync(ulong guild_id, ulong sound_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.SoundboardSound!>!>!
+CordSharp.DiscordRest.ModifyGuildStickerAsync(ulong guild_id, ulong sticker_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Sticker!>!>!
+CordSharp.DiscordRest.ModifyGuildWidgetAsync(ulong guild_id, bool enabled, ulong? channel_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.ModifyMessageAsync(CordSharp.DiscordTypes.RestTypes.Message! message, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
-CordSharp.DiscordRest.ModifyStageInstanceAsync(ulong channel_id, string! topic, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.StageInstance!>!>!
+CordSharp.DiscordRest.ModifyStageInstanceAsync(ulong channel_id, string! topic, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.StageInstance!>!>!
 CordSharp.DiscordRest.ModifyUserVoiceStateAsync(ulong guild_id, ulong user_id, ulong channel_id, bool suppress, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.ModifyWebhookAsync(ulong webhook_id, object! changes, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Webhook!>!>!
+CordSharp.DiscordRest.ModifyWebhookAsync(ulong webhook_id, object! changes, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Webhook!>!>!
 CordSharp.DiscordRest.OpenDmChannelAsync(ulong userId, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
-CordSharp.DiscordRest.PinMessageAsync(ulong channel_id, ulong message_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.PinMessageAsync(ulong channel_id, ulong message_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.RateLimiter.get -> CordSharp.Rest.RestRateLimiter!
-CordSharp.DiscordRest.RemoveGuildBanAsync(ulong guild_id, ulong user_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.RemoveGuildMemberAsync(ulong guild_id, ulong user_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.RemoveGuildMemberRoleAsync(ulong guild_id, ulong user_id, ulong role_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.RemoveGuildBanAsync(ulong guild_id, ulong user_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.RemoveGuildMemberAsync(ulong guild_id, ulong user_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.RemoveGuildMemberRoleAsync(ulong guild_id, ulong user_id, ulong role_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.RemoveThreadMemberAsync(ulong channel_id, ulong user_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.RequestAsync(System.Net.Http.HttpMethod! method, string! route, object! body = null, System.Collections.Generic.List<CordSharp.DiscordTypes.FormPart!>! files = null, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.RequestAsync<T>(System.Net.Http.HttpMethod! method, string! route, object! body = null, System.Collections.Generic.List<CordSharp.DiscordTypes.FormPart!>! files = null, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<T>!>!
+CordSharp.DiscordRest.RequestAsync(System.Net.Http.HttpMethod! method, string! route, object? body = null, System.Collections.Generic.List<CordSharp.DiscordTypes.FormPart!>? files = null, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.RequestAsync<T>(System.Net.Http.HttpMethod! method, string! route, object? body = null, System.Collections.Generic.List<CordSharp.DiscordTypes.FormPart!>? files = null, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<T>!>!
 CordSharp.DiscordRest.SearchGuildMembersAsync(ulong guild_id, string! query, int limit = 100, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.GuildMember!>!>!
 CordSharp.DiscordRest.SearchGuildMessagesAsync(ulong guild_id, CordSharp.DiscordTypes.RestTypes.GuildMessageSearch! search, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.GuildMessageSearchResult!>!>!
 CordSharp.DiscordRest.SendDmMessageAsync(ulong userId, CordSharp.DiscordTypes.RestTypes.Message! message, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
 CordSharp.DiscordRest.SendMessageAsync(ulong channelId, CordSharp.DiscordTypes.RestTypes.Message! message, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Message!>!>!
 CordSharp.DiscordRest.SendSoundboardSoundAsync(ulong channel_id, ulong sound_id, ulong? source_guild_id = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.SetRolesAsync(ulong guild_id, ulong user_id, ulong[]! roles, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.SetRolesAsync(ulong guild_id, ulong user_id, ulong[]! roles, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.SetVoiceChannelStatusAsync(ulong channel_id, string! status, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.StartThreadFromMessageAsync(ulong channel_id, ulong message_id, string! name, int? auto_archive_duration = null, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
+CordSharp.DiscordRest.StartThreadFromMessageAsync(ulong channel_id, ulong message_id, string! name, int? auto_archive_duration = null, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<CordSharp.DiscordTypes.RestTypes.Channel!>!>!
 CordSharp.DiscordRest.TriggerTypingIndicatorAsync(ulong channel_id, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
-CordSharp.DiscordRest.UnpinMessageAsync(ulong channel_id, ulong message_id, string! reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
+CordSharp.DiscordRest.UnpinMessageAsync(ulong channel_id, ulong message_id, string? reason = null, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Net.Http.HttpResponseMessage!>!
 CordSharp.DiscordRest.UpdateApplicationRoleConnectionMetadataAsync(System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationRoleConnectionMetadata!>! metadata, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordResponse<System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationRoleConnectionMetadata!>!>!>!
 CordSharp.DiscordShardManager
 CordSharp.DiscordShardManager.AddClientHandler(CordSharp.ClientHandler! handler) -> void
@@ -388,7 +388,7 @@ CordSharp.DiscordShardManager.GetShard(ulong guildId) -> CordSharp.DiscordClient
 CordSharp.DiscordShardManager.Guilds.get -> System.Collections.Generic.IEnumerable<CordSharp.DiscordTypes.RestTypes.GuildCreate!>!
 CordSharp.DiscordShardManager.Rest.get -> CordSharp.DiscordRest!
 CordSharp.DiscordShardManager.SessionStartLimit.get -> CordSharp.DiscordTypes.Gateway.SessionStartLimit!
-CordSharp.DiscordShardManager.SetPresence(CordSharp.DiscordTypes.Gateway.StatusTypes status, CordSharp.DiscordTypes.Gateway.Activity! activity = null) -> bool
+CordSharp.DiscordShardManager.SetPresence(CordSharp.DiscordTypes.Gateway.StatusTypes status, CordSharp.DiscordTypes.Gateway.Activity? activity = null) -> bool
 CordSharp.DiscordShardManager.ShardCount.get -> int
 CordSharp.DiscordShardManager.Shards.get -> System.Collections.Generic.IReadOnlyList<CordSharp.DiscordClient!>!
 CordSharp.DiscordShardManager.Start() -> void
@@ -405,7 +405,7 @@ CordSharp.DiscordTypes.FormPart.FormPart(System.Net.Http.HttpContent! httpConten
 CordSharp.DiscordTypes.FormPart.httpContent -> System.Net.Http.HttpContent!
 CordSharp.DiscordTypes.FormPart.name -> string!
 CordSharp.DiscordTypes.Gateway.Activity
-CordSharp.DiscordTypes.Gateway.Activity.Activity(string! name, CordSharp.DiscordTypes.Gateway.ActivityType type = CordSharp.DiscordTypes.Gateway.ActivityType.Playing, string! state = null, string! url = null) -> void
+CordSharp.DiscordTypes.Gateway.Activity.Activity(string! name, CordSharp.DiscordTypes.Gateway.ActivityType type = CordSharp.DiscordTypes.Gateway.ActivityType.Playing, string? state = null, string? url = null) -> void
 CordSharp.DiscordTypes.Gateway.Activity.name -> string!
 CordSharp.DiscordTypes.Gateway.Activity.state -> string!
 CordSharp.DiscordTypes.Gateway.Activity.type -> CordSharp.DiscordTypes.Gateway.ActivityType
@@ -439,10 +439,10 @@ CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_CREATE = 2 -> CordSharp.D
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_DELETE = 4 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_EMOJIS_UPDATE = 8 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_INTEGRATIONS_UPDATE = 10 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
-CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_MEMBERS_CHUNK = 14 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_MEMBER_ADD = 11 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_MEMBER_REMOVE = 12 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_MEMBER_UPDATE = 13 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
+CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_MEMBERS_CHUNK = 14 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_ROLE_CREATE = 15 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_ROLE_DELETE = 17 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_ROLE_UPDATE = 16 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
@@ -451,10 +451,10 @@ CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SCHEDULED_EVENT_DELETE = 
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SCHEDULED_EVENT_UPDATE = 19 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SCHEDULED_EVENT_USER_ADD = 21 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SCHEDULED_EVENT_USER_REMOVE = 22 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
-CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SOUNDBOARD_SOUNDS_UPDATE = 26 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SOUNDBOARD_SOUND_CREATE = 23 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SOUNDBOARD_SOUND_DELETE = 25 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SOUNDBOARD_SOUND_UPDATE = 24 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
+CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_SOUNDBOARD_SOUNDS_UPDATE = 26 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_STICKERS_UPDATE = 9 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.GUILD_UPDATE = 3 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.INTEGRATION_CREATE = 60 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
@@ -483,8 +483,8 @@ CordSharp.DiscordTypes.Gateway.DiscordEventTypes.STAGE_INSTANCE_UPDATE = 39 -> C
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.THREAD_CREATE = 32 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.THREAD_DELETE = 34 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.THREAD_LIST_SYNC = 35 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
-CordSharp.DiscordTypes.Gateway.DiscordEventTypes.THREAD_MEMBERS_UPDATE = 37 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.THREAD_MEMBER_UPDATE = 36 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
+CordSharp.DiscordTypes.Gateway.DiscordEventTypes.THREAD_MEMBERS_UPDATE = 37 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.THREAD_UPDATE = 33 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.TYPING_START = 51 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
 CordSharp.DiscordTypes.Gateway.DiscordEventTypes.UNKNOWN = -1 -> CordSharp.DiscordTypes.Gateway.DiscordEventTypes
@@ -571,7 +571,7 @@ CordSharp.DiscordTypes.Gateway.Presence
 CordSharp.DiscordTypes.Gateway.Presence.activities -> System.Collections.Generic.List<CordSharp.DiscordTypes.Gateway.Activity!>!
 CordSharp.DiscordTypes.Gateway.Presence.afk -> bool
 CordSharp.DiscordTypes.Gateway.Presence.Presence() -> void
-CordSharp.DiscordTypes.Gateway.Presence.Presence(CordSharp.DiscordTypes.Gateway.StatusTypes status = CordSharp.DiscordTypes.Gateway.StatusTypes.online, System.Collections.Generic.List<CordSharp.DiscordTypes.Gateway.Activity!>! activities = null, bool afk = false, long? since = null) -> void
+CordSharp.DiscordTypes.Gateway.Presence.Presence(CordSharp.DiscordTypes.Gateway.StatusTypes status = CordSharp.DiscordTypes.Gateway.StatusTypes.online, System.Collections.Generic.List<CordSharp.DiscordTypes.Gateway.Activity!>? activities = null, bool afk = false, long? since = null) -> void
 CordSharp.DiscordTypes.Gateway.Presence.since -> long?
 CordSharp.DiscordTypes.Gateway.Presence.status -> CordSharp.DiscordTypes.Gateway.StatusTypes
 CordSharp.DiscordTypes.Gateway.Ready
@@ -595,8 +595,8 @@ CordSharp.DiscordTypes.Gateway.RequestSoundboardSounds
 CordSharp.DiscordTypes.Gateway.RequestSoundboardSounds.guild_ids -> System.Collections.Generic.List<string!>!
 CordSharp.DiscordTypes.Gateway.RequestSoundboardSounds.RequestSoundboardSounds() -> void
 CordSharp.DiscordTypes.Gateway.Resumed
-CordSharp.DiscordTypes.Gateway.Resumed.Resumed() -> void
 CordSharp.DiscordTypes.Gateway.Resumed._trace -> System.Collections.Generic.List<string!>!
+CordSharp.DiscordTypes.Gateway.Resumed.Resumed() -> void
 CordSharp.DiscordTypes.Gateway.SessionStartLimit
 CordSharp.DiscordTypes.Gateway.SessionStartLimit.max_concurrency -> int
 CordSharp.DiscordTypes.Gateway.SessionStartLimit.remaining -> int
@@ -619,7 +619,7 @@ CordSharp.DiscordTypes.RestTypes.ActionRow
 CordSharp.DiscordTypes.RestTypes.ActionRow.ActionRow(System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null) -> void
 CordSharp.DiscordTypes.RestTypes.ActionRow.components -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>!
 CordSharp.DiscordTypes.RestTypes.AllowedMentions
-CordSharp.DiscordTypes.RestTypes.AllowedMentions.AllowedMentions(System.Collections.Generic.List<string!>! parse = null, System.Collections.Generic.List<ulong>! users = null, System.Collections.Generic.List<ulong>! roles = null, bool? replied_user = null) -> void
+CordSharp.DiscordTypes.RestTypes.AllowedMentions.AllowedMentions(System.Collections.Generic.List<string!>? parse = null, System.Collections.Generic.List<ulong>? users = null, System.Collections.Generic.List<ulong>? roles = null, bool? replied_user = null) -> void
 CordSharp.DiscordTypes.RestTypes.AllowedMentions.parse -> System.Collections.Generic.List<string!>!
 CordSharp.DiscordTypes.RestTypes.AllowedMentions.replied_user -> bool?
 CordSharp.DiscordTypes.RestTypes.AllowedMentions.roles -> System.Collections.Generic.List<ulong>!
@@ -645,7 +645,7 @@ CordSharp.DiscordTypes.RestTypes.ApplicationAuthorized.integration_type -> int?
 CordSharp.DiscordTypes.RestTypes.ApplicationAuthorized.scopes -> System.Collections.Generic.List<string!>!
 CordSharp.DiscordTypes.RestTypes.ApplicationAuthorized.user -> CordSharp.DiscordTypes.RestTypes.User!
 CordSharp.DiscordTypes.RestTypes.ApplicationCommand
-CordSharp.DiscordTypes.RestTypes.ApplicationCommand.ApplicationCommand(ulong? id, string! name, string! description, CordSharp.DiscordTypes.RestTypes.ApplicationCommandTypes type, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption!>! options, ulong? guild_id = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>! contexts = null) -> void
+CordSharp.DiscordTypes.RestTypes.ApplicationCommand.ApplicationCommand(ulong? id, string! name, string! description, CordSharp.DiscordTypes.RestTypes.ApplicationCommandTypes type, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption!>! options, ulong? guild_id = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>? contexts = null) -> void
 CordSharp.DiscordTypes.RestTypes.ApplicationCommand.contexts -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>!
 CordSharp.DiscordTypes.RestTypes.ApplicationCommand.description -> string!
 CordSharp.DiscordTypes.RestTypes.ApplicationCommand.description_localizations -> System.Collections.Generic.Dictionary<string!, string!>!
@@ -658,7 +658,7 @@ CordSharp.DiscordTypes.RestTypes.ApplicationCommand.nsfw -> bool?
 CordSharp.DiscordTypes.RestTypes.ApplicationCommand.options -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption!>!
 CordSharp.DiscordTypes.RestTypes.ApplicationCommand.type -> CordSharp.DiscordTypes.RestTypes.ApplicationCommandTypes
 CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption
-CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption.ApplicationCommandOption(string! name, string! description, CordSharp.DiscordTypes.RestTypes.CommandOptionType type, object! value, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption!>! options, bool? required, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.CommandOptionChoice!>! choices = null) -> void
+CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption.ApplicationCommandOption(string! name, string! description, CordSharp.DiscordTypes.RestTypes.CommandOptionType type, object! value, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption!>! options, bool? required, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.CommandOptionChoice!>? choices = null) -> void
 CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption.choices -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.CommandOptionChoice!>!
 CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption.description -> string!
 CordSharp.DiscordTypes.RestTypes.ApplicationCommandOption.description_localizations -> System.Collections.Generic.Dictionary<string!, string!>!
@@ -697,8 +697,8 @@ CordSharp.DiscordTypes.RestTypes.Attachment.id -> ulong
 CordSharp.DiscordTypes.RestTypes.Attachment.size -> int
 CordSharp.DiscordTypes.RestTypes.Attachment.url -> string!
 CordSharp.DiscordTypes.RestTypes.AuditLog
-CordSharp.DiscordTypes.RestTypes.AuditLog.AuditLog() -> void
 CordSharp.DiscordTypes.RestTypes.AuditLog.audit_log_entries -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.AuditLogEntry!>!
+CordSharp.DiscordTypes.RestTypes.AuditLog.AuditLog() -> void
 CordSharp.DiscordTypes.RestTypes.AuditLog.auto_moderation_rules -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.AutoModerationRule!>!
 CordSharp.DiscordTypes.RestTypes.AuditLog.guild_scheduled_events -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent!>!
 CordSharp.DiscordTypes.RestTypes.AuditLog.integrations -> System.Collections.Generic.List<Newtonsoft.Json.Linq.JObject!>!
@@ -845,8 +845,8 @@ CordSharp.DiscordTypes.RestTypes.ChannelPinResponce.ChannelPinResponce() -> void
 CordSharp.DiscordTypes.RestTypes.ChannelPinResponce.has_more -> bool
 CordSharp.DiscordTypes.RestTypes.ChannelPinResponce.items -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessagePin!>!
 CordSharp.DiscordTypes.RestTypes.ChannelPinsUpdate
-CordSharp.DiscordTypes.RestTypes.ChannelPinsUpdate.ChannelPinsUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.ChannelPinsUpdate.channel_id -> ulong
+CordSharp.DiscordTypes.RestTypes.ChannelPinsUpdate.ChannelPinsUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.ChannelPinsUpdate.guild_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.ChannelPinsUpdate.last_pin_timestamp -> string!
 CordSharp.DiscordTypes.RestTypes.ChannelType
@@ -878,7 +878,7 @@ CordSharp.DiscordTypes.RestTypes.CheckboxGroup.options -> System.Collections.Gen
 CordSharp.DiscordTypes.RestTypes.CheckboxGroup.required -> bool?
 CordSharp.DiscordTypes.RestTypes.CheckboxGroup.values -> System.Collections.Generic.List<string!>!
 CordSharp.DiscordTypes.RestTypes.ChoiceOption
-CordSharp.DiscordTypes.RestTypes.ChoiceOption.ChoiceOption(string! label, string! value, string! description = null, bool? default = null) -> void
+CordSharp.DiscordTypes.RestTypes.ChoiceOption.ChoiceOption(string! label, string! value, string? description = null, bool? default = null) -> void
 CordSharp.DiscordTypes.RestTypes.ChoiceOption.default -> bool?
 CordSharp.DiscordTypes.RestTypes.ChoiceOption.description -> string!
 CordSharp.DiscordTypes.RestTypes.ChoiceOption.label -> string!
@@ -947,7 +947,7 @@ CordSharp.DiscordTypes.RestTypes.Embed
 CordSharp.DiscordTypes.RestTypes.Embed.author -> CordSharp.DiscordTypes.RestTypes.EmbedAuthor!
 CordSharp.DiscordTypes.RestTypes.Embed.color -> int?
 CordSharp.DiscordTypes.RestTypes.Embed.description -> string!
-CordSharp.DiscordTypes.RestTypes.Embed.Embed(string! title = null, string! type = null, string! description = null, string! url = null, string! timestamp = null, int? color = null, CordSharp.DiscordTypes.RestTypes.EmbedFooter! footer = null, CordSharp.DiscordTypes.RestTypes.EmbedImage! image = null, CordSharp.DiscordTypes.RestTypes.EmbedThumbnail! thumbnail = null, CordSharp.DiscordTypes.RestTypes.EmbedImage! video = null, CordSharp.DiscordTypes.RestTypes.EmbedProvider! provider = null, CordSharp.DiscordTypes.RestTypes.EmbedAuthor! author = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.EmbedField!>! fields = null) -> void
+CordSharp.DiscordTypes.RestTypes.Embed.Embed(string? title = null, string? type = null, string? description = null, string? url = null, string? timestamp = null, int? color = null, CordSharp.DiscordTypes.RestTypes.EmbedFooter? footer = null, CordSharp.DiscordTypes.RestTypes.EmbedImage? image = null, CordSharp.DiscordTypes.RestTypes.EmbedThumbnail? thumbnail = null, CordSharp.DiscordTypes.RestTypes.EmbedImage? video = null, CordSharp.DiscordTypes.RestTypes.EmbedProvider? provider = null, CordSharp.DiscordTypes.RestTypes.EmbedAuthor? author = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.EmbedField!>? fields = null) -> void
 CordSharp.DiscordTypes.RestTypes.Embed.fields -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.EmbedField!>!
 CordSharp.DiscordTypes.RestTypes.Embed.footer -> CordSharp.DiscordTypes.RestTypes.EmbedFooter!
 CordSharp.DiscordTypes.RestTypes.Embed.image -> CordSharp.DiscordTypes.RestTypes.EmbedImage!
@@ -1024,8 +1024,8 @@ CordSharp.DiscordTypes.RestTypes.FileComponent.name -> string!
 CordSharp.DiscordTypes.RestTypes.FileComponent.size -> int?
 CordSharp.DiscordTypes.RestTypes.FileComponent.spoiler -> bool?
 CordSharp.DiscordTypes.RestTypes.FileUpload
-CordSharp.DiscordTypes.RestTypes.FileUpload.FileUpload(string! custom_id, int? min_values = null, int? max_values = null, bool? required = null, System.Collections.Generic.List<string!>! file_types = null) -> void
 CordSharp.DiscordTypes.RestTypes.FileUpload.file_types -> System.Collections.Generic.List<string!>!
+CordSharp.DiscordTypes.RestTypes.FileUpload.FileUpload(string! custom_id, int? min_values = null, int? max_values = null, bool? required = null, System.Collections.Generic.List<string!>? file_types = null) -> void
 CordSharp.DiscordTypes.RestTypes.FileUpload.max_values -> int?
 CordSharp.DiscordTypes.RestTypes.FileUpload.min_values -> int?
 CordSharp.DiscordTypes.RestTypes.FileUpload.required -> bool?
@@ -1037,7 +1037,7 @@ CordSharp.DiscordTypes.RestTypes.FollowedChannel.webhook_id -> ulong
 CordSharp.DiscordTypes.RestTypes.ForumPostCreate
 CordSharp.DiscordTypes.RestTypes.ForumPostCreate.applied_tags -> System.Collections.Generic.List<ulong>!
 CordSharp.DiscordTypes.RestTypes.ForumPostCreate.auto_archive_duration -> int?
-CordSharp.DiscordTypes.RestTypes.ForumPostCreate.ForumPostCreate(string! name, CordSharp.DiscordTypes.RestTypes.Message! message, System.Collections.Generic.List<ulong>! applied_tags = null) -> void
+CordSharp.DiscordTypes.RestTypes.ForumPostCreate.ForumPostCreate(string! name, CordSharp.DiscordTypes.RestTypes.Message! message, System.Collections.Generic.List<ulong>? applied_tags = null) -> void
 CordSharp.DiscordTypes.RestTypes.ForumPostCreate.message -> CordSharp.DiscordTypes.RestTypes.Message!
 CordSharp.DiscordTypes.RestTypes.ForumPostCreate.name -> string!
 CordSharp.DiscordTypes.RestTypes.ForumPostCreate.rate_limit_per_user -> int?
@@ -1083,33 +1083,33 @@ CordSharp.DiscordTypes.RestTypes.Guild.vanity_url_code -> string!
 CordSharp.DiscordTypes.RestTypes.Guild.verification_level -> int?
 CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions
 CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions.application_id -> ulong
-CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions.GuildApplicationCommandPermissions() -> void
 CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions.guild_id -> ulong
+CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions.GuildApplicationCommandPermissions() -> void
 CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions.id -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildApplicationCommandPermissions.permissions -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ApplicationCommandPermission!>!
 CordSharp.DiscordTypes.RestTypes.GuildBanEvent
-CordSharp.DiscordTypes.RestTypes.GuildBanEvent.GuildBanEvent() -> void
 CordSharp.DiscordTypes.RestTypes.GuildBanEvent.guild_id -> ulong
+CordSharp.DiscordTypes.RestTypes.GuildBanEvent.GuildBanEvent() -> void
 CordSharp.DiscordTypes.RestTypes.GuildBanEvent.user -> CordSharp.DiscordTypes.RestTypes.User!
 CordSharp.DiscordTypes.RestTypes.GuildChannelEvent
 CordSharp.DiscordTypes.RestTypes.GuildChannelEvent.channel_id -> ulong?
-CordSharp.DiscordTypes.RestTypes.GuildChannelEvent.GuildChannelEvent() -> void
 CordSharp.DiscordTypes.RestTypes.GuildChannelEvent.guild_id -> ulong
+CordSharp.DiscordTypes.RestTypes.GuildChannelEvent.GuildChannelEvent() -> void
 CordSharp.DiscordTypes.RestTypes.GuildCreate
 CordSharp.DiscordTypes.RestTypes.GuildCreate.channels -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Channel!>!
 CordSharp.DiscordTypes.RestTypes.GuildCreate.GuildCreate(string! joined_at, bool large, bool? unavailable, int member_count, CordSharp.DiscordTypes.RestTypes.VoiceState![]! voice_states, CordSharp.DiscordTypes.RestTypes.GuildMember![]! members, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Channel!>! channels, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Channel!>! threads, CordSharp.DiscordTypes.Gateway.Presence![]! presences, ulong id, string! name) -> void
 CordSharp.DiscordTypes.RestTypes.GuildCreate.joined_at -> string!
 CordSharp.DiscordTypes.RestTypes.GuildCreate.large -> bool
-CordSharp.DiscordTypes.RestTypes.GuildCreate.members -> CordSharp.DiscordTypes.RestTypes.GuildMember![]!
 CordSharp.DiscordTypes.RestTypes.GuildCreate.member_count -> int
+CordSharp.DiscordTypes.RestTypes.GuildCreate.members -> CordSharp.DiscordTypes.RestTypes.GuildMember![]!
 CordSharp.DiscordTypes.RestTypes.GuildCreate.presences -> CordSharp.DiscordTypes.Gateway.Presence![]!
 CordSharp.DiscordTypes.RestTypes.GuildCreate.threads -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Channel!>!
 CordSharp.DiscordTypes.RestTypes.GuildCreate.unavailable -> bool?
 CordSharp.DiscordTypes.RestTypes.GuildCreate.voice_states -> CordSharp.DiscordTypes.RestTypes.VoiceState![]!
 CordSharp.DiscordTypes.RestTypes.GuildEmojisUpdate
 CordSharp.DiscordTypes.RestTypes.GuildEmojisUpdate.emojis -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Emoji!>!
-CordSharp.DiscordTypes.RestTypes.GuildEmojisUpdate.GuildEmojisUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.GuildEmojisUpdate.guild_id -> ulong
+CordSharp.DiscordTypes.RestTypes.GuildEmojisUpdate.GuildEmojisUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.GuildEvent.GuildEventStatus
 CordSharp.DiscordTypes.RestTypes.GuildEvent.GuildEventStatus.ACTIVE = 2 -> CordSharp.DiscordTypes.RestTypes.GuildEvent.GuildEventStatus
 CordSharp.DiscordTypes.RestTypes.GuildEvent.GuildEventStatus.CANCELED = 4 -> CordSharp.DiscordTypes.RestTypes.GuildEvent.GuildEventStatus
@@ -1121,8 +1121,8 @@ CordSharp.DiscordTypes.RestTypes.GuildEventEntityTypes.STAGE_INSTANCE = 1 -> Cor
 CordSharp.DiscordTypes.RestTypes.GuildEventEntityTypes.VOICE = 2 -> CordSharp.DiscordTypes.RestTypes.GuildEventEntityTypes
 CordSharp.DiscordTypes.RestTypes.GuildMember
 CordSharp.DiscordTypes.RestTypes.GuildMember.communication_disabled_until -> System.DateTime?
-CordSharp.DiscordTypes.RestTypes.GuildMember.GuildMember(ulong? guild_id = null, CordSharp.DiscordTypes.RestTypes.User! user = null, string! nick = null, System.Collections.Generic.List<ulong>! roles = null, string! permissions = null) -> void
 CordSharp.DiscordTypes.RestTypes.GuildMember.guild_id -> ulong?
+CordSharp.DiscordTypes.RestTypes.GuildMember.GuildMember(ulong? guild_id = null, CordSharp.DiscordTypes.RestTypes.User? user = null, string? nick = null, System.Collections.Generic.List<ulong>? roles = null, string? permissions = null) -> void
 CordSharp.DiscordTypes.RestTypes.GuildMember.Id.get -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildMember.IsAdmin() -> bool
 CordSharp.DiscordTypes.RestTypes.GuildMember.IsBot.get -> bool
@@ -1134,8 +1134,8 @@ CordSharp.DiscordTypes.RestTypes.GuildMember.Username.get -> string!
 CordSharp.DiscordTypes.RestTypes.GuildMembersChunk
 CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.chunk_count -> int
 CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.chunk_index -> int
-CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.GuildMembersChunk() -> void
 CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.guild_id -> ulong
+CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.GuildMembersChunk() -> void
 CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.members -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.GuildMember!>!
 CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.nonce -> string!
 CordSharp.DiscordTypes.RestTypes.GuildMembersChunk.not_found -> System.Collections.Generic.List<string!>!
@@ -1180,32 +1180,32 @@ CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.description -> string?
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.entity_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.entity_metadata -> CordSharp.DiscordTypes.RestTypes.EventEntityMetadata!
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.entity_type -> CordSharp.DiscordTypes.RestTypes.GuildEventEntityTypes
+CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.guild_id -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.GuildScheduledEvent(ulong id, ulong guild_id, string! name, string! description, System.DateTimeOffset scheduled_start_time, System.DateTimeOffset scheduled_end_time, ulong? channel_id = null, ulong? creator_id = null, CordSharp.DiscordTypes.RestTypes.GuildEventEntityTypes entity_type = CordSharp.DiscordTypes.RestTypes.GuildEventEntityTypes.EXTERNAL, ulong? entity_id = null, CordSharp.DiscordTypes.RestTypes.User? creator = null, string! location = "discord") -> void
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.GuildScheduledEvent(ulong id, ulong guild_id, ulong? channel_id, ulong? creator_id, string! name, string! description, int privacy_level, CordSharp.DiscordTypes.RestTypes.GuildEventEntityTypes entity_type, ulong? entity_id, CordSharp.DiscordTypes.RestTypes.User! creator, string! scheduled_start_time, string! scheduled_end_time, CordSharp.DiscordTypes.RestTypes.EventEntityMetadata! entity_metadata) -> void
-CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.guild_id -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.id -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.name -> string!
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.privacy_level -> int
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.scheduled_end_time -> string!
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEvent.scheduled_start_time -> string!
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser
-CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser.GuildScheduledEventUser() -> void
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser.guild_id -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser.guild_scheduled_event_id -> ulong
+CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser.GuildScheduledEventUser() -> void
 CordSharp.DiscordTypes.RestTypes.GuildScheduledEventUser.user_id -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildStickersUpdate
-CordSharp.DiscordTypes.RestTypes.GuildStickersUpdate.GuildStickersUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.GuildStickersUpdate.guild_id -> ulong
+CordSharp.DiscordTypes.RestTypes.GuildStickersUpdate.GuildStickersUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.GuildStickersUpdate.stickers -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Sticker!>!
 CordSharp.DiscordTypes.RestTypes.GuildUnavailable
 CordSharp.DiscordTypes.RestTypes.GuildUnavailable.GuildUnavailable() -> void
 CordSharp.DiscordTypes.RestTypes.GuildUnavailable.id -> ulong
 CordSharp.DiscordTypes.RestTypes.GuildUnavailable.unavailable -> bool?
 CordSharp.DiscordTypes.RestTypes.Interaction
-CordSharp.DiscordTypes.RestTypes.Interaction.ApplicationId.get -> ulong
-CordSharp.DiscordTypes.RestTypes.Interaction.application_id -> ulong
-CordSharp.DiscordTypes.RestTypes.Interaction.AppPermissions.get -> CordSharp.DiscordTypes.RestTypes.Permissions
 CordSharp.DiscordTypes.RestTypes.Interaction.app_permissions -> string!
+CordSharp.DiscordTypes.RestTypes.Interaction.application_id -> ulong
+CordSharp.DiscordTypes.RestTypes.Interaction.ApplicationId.get -> ulong
+CordSharp.DiscordTypes.RestTypes.Interaction.AppPermissions.get -> CordSharp.DiscordTypes.RestTypes.Permissions
 CordSharp.DiscordTypes.RestTypes.Interaction.attachment_size_limit -> long?
 CordSharp.DiscordTypes.RestTypes.Interaction.authorizing_integration_owners -> System.Collections.Generic.Dictionary<string!, string!>!
 CordSharp.DiscordTypes.RestTypes.Interaction.AutocompleteAsync(System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.CommandOptionChoice!>! choices) -> System.Threading.Tasks.ValueTask<bool>
@@ -1217,30 +1217,30 @@ CordSharp.DiscordTypes.RestTypes.Interaction.DeferAsync(bool ephemeral = true) -
 CordSharp.DiscordTypes.RestTypes.Interaction.DeferUpdateAsync() -> System.Threading.Tasks.ValueTask<bool>
 CordSharp.DiscordTypes.RestTypes.Interaction.DeleteFollowupAsync(ulong messageId) -> System.Threading.Tasks.Task<bool>!
 CordSharp.DiscordTypes.RestTypes.Interaction.DeleteOriginalResponseAsync() -> System.Threading.Tasks.Task!
-CordSharp.DiscordTypes.RestTypes.Interaction.EditFollowupAsync(ulong messageId, string! content = null, CordSharp.DiscordTypes.RestTypes.Embed! embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>! embeds = null) -> System.Threading.Tasks.Task<bool>!
-CordSharp.DiscordTypes.RestTypes.Interaction.EditOriginalInteractionResponse(string! content = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.Embed! embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>! embeds = null) -> System.Threading.Tasks.ValueTask<bool>
+CordSharp.DiscordTypes.RestTypes.Interaction.EditFollowupAsync(ulong messageId, string? content = null, CordSharp.DiscordTypes.RestTypes.Embed? embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>? embeds = null) -> System.Threading.Tasks.Task<bool>!
+CordSharp.DiscordTypes.RestTypes.Interaction.EditOriginalInteractionResponse(string? content = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.Embed? embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>? embeds = null) -> System.Threading.Tasks.ValueTask<bool>
 CordSharp.DiscordTypes.RestTypes.Interaction.entitlements -> System.Collections.Generic.List<Newtonsoft.Json.Linq.JObject!>!
 CordSharp.DiscordTypes.RestTypes.Interaction.error -> CordSharp.DiscordTypes.RestTypes.CommandError
-CordSharp.DiscordTypes.RestTypes.Interaction.FollowupAsync(string! content = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.Embed! embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>! embeds = null, CordSharp.DiscordTypes.RestTypes.AllowedMentions! allowedMentions = null, CordSharp.DiscordTypes.RestTypes.Poll! poll = null, CordSharp.DiscordTypes.RestTypes.MessageFlags flags = CordSharp.DiscordTypes.RestTypes.MessageFlags.None) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.Message!>!
+CordSharp.DiscordTypes.RestTypes.Interaction.FollowupAsync(string? content = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.Embed? embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>? embeds = null, CordSharp.DiscordTypes.RestTypes.AllowedMentions? allowedMentions = null, CordSharp.DiscordTypes.RestTypes.Poll? poll = null, CordSharp.DiscordTypes.RestTypes.MessageFlags flags = CordSharp.DiscordTypes.RestTypes.MessageFlags.None) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.Message!>!
 CordSharp.DiscordTypes.RestTypes.Interaction.GetOriginalResponseAsync() -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.Message!>!
 CordSharp.DiscordTypes.RestTypes.Interaction.guild -> CordSharp.DiscordTypes.RestTypes.Guild!
 CordSharp.DiscordTypes.RestTypes.Interaction.guild_id -> ulong
 CordSharp.DiscordTypes.RestTypes.Interaction.guild_locale -> string!
 CordSharp.DiscordTypes.RestTypes.Interaction.id -> ulong
 CordSharp.DiscordTypes.RestTypes.Interaction.Interaction() -> void
-CordSharp.DiscordTypes.RestTypes.Interaction.InteractionResponseWithResultAsync(CordSharp.DiscordTypes.RestTypes.InteractionResponse! body, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! files = null) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.InteractionCallbackResponse!>!
+CordSharp.DiscordTypes.RestTypes.Interaction.InteractionResponseWithResultAsync(CordSharp.DiscordTypes.RestTypes.InteractionResponse! body, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? files = null) -> System.Threading.Tasks.Task<CordSharp.DiscordTypes.RestTypes.InteractionCallbackResponse!>!
 CordSharp.DiscordTypes.RestTypes.Interaction.LaunchActivityAsync() -> System.Threading.Tasks.ValueTask<bool>
 CordSharp.DiscordTypes.RestTypes.Interaction.locale -> string!
 CordSharp.DiscordTypes.RestTypes.Interaction.member -> CordSharp.DiscordTypes.RestTypes.GuildMember!
 CordSharp.DiscordTypes.RestTypes.Interaction.message -> CordSharp.DiscordTypes.RestTypes.Message!
-CordSharp.DiscordTypes.RestTypes.Interaction.RespondAsync(CordSharp.DiscordTypes.RestTypes.InteractionResponse! body, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! files = null) -> System.Threading.Tasks.ValueTask<bool>
-CordSharp.DiscordTypes.RestTypes.Interaction.RespondAsync(string! content = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.Embed! embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! files = null, CordSharp.DiscordTypes.RestTypes.AllowedMentions! allowedMentions = null, CordSharp.DiscordTypes.RestTypes.Poll! poll = null, CordSharp.DiscordTypes.RestTypes.MessageFlags flags = CordSharp.DiscordTypes.RestTypes.MessageFlags.None) -> System.Threading.Tasks.ValueTask<bool>
+CordSharp.DiscordTypes.RestTypes.Interaction.RespondAsync(CordSharp.DiscordTypes.RestTypes.InteractionResponse! body, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? files = null) -> System.Threading.Tasks.ValueTask<bool>
+CordSharp.DiscordTypes.RestTypes.Interaction.RespondAsync(string? content = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.Embed? embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? files = null, CordSharp.DiscordTypes.RestTypes.AllowedMentions? allowedMentions = null, CordSharp.DiscordTypes.RestTypes.Poll? poll = null, CordSharp.DiscordTypes.RestTypes.MessageFlags flags = CordSharp.DiscordTypes.RestTypes.MessageFlags.None) -> System.Threading.Tasks.ValueTask<bool>
 CordSharp.DiscordTypes.RestTypes.Interaction.RespondWithModalAsync(CordSharp.DiscordTypes.RestTypes.ModalSubmit! modalSubmit) -> System.Threading.Tasks.ValueTask<bool>
 CordSharp.DiscordTypes.RestTypes.Interaction.Rest.get -> CordSharp.DiscordRest!
 CordSharp.DiscordTypes.RestTypes.Interaction.Rest.set -> void
 CordSharp.DiscordTypes.RestTypes.Interaction.token -> string!
 CordSharp.DiscordTypes.RestTypes.Interaction.type -> CordSharp.DiscordTypes.RestTypes.InteractionType
-CordSharp.DiscordTypes.RestTypes.Interaction.UpdateMessageAsync(string! content = null, CordSharp.DiscordTypes.RestTypes.Embed! embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>! embeds = null) -> System.Threading.Tasks.ValueTask<bool>
+CordSharp.DiscordTypes.RestTypes.Interaction.UpdateMessageAsync(string? content = null, CordSharp.DiscordTypes.RestTypes.Embed? embed = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? files = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>? embeds = null) -> System.Threading.Tasks.ValueTask<bool>
 CordSharp.DiscordTypes.RestTypes.Interaction.user -> CordSharp.DiscordTypes.RestTypes.User!
 CordSharp.DiscordTypes.RestTypes.Interaction.User.get -> CordSharp.DiscordTypes.RestTypes.User!
 CordSharp.DiscordTypes.RestTypes.Interaction.version -> int
@@ -1252,7 +1252,7 @@ CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.components -> System.Co
 CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.content -> string!
 CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.embeds -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>!
 CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.flags -> int?
-CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.InteractionCallbackData(bool? tts = null, string! content = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>! embeds = null, int? flags = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! attachments = null, CordSharp.DiscordTypes.RestTypes.AllowedMentions! allowed_mentions = null, CordSharp.DiscordTypes.RestTypes.Poll! poll = null) -> void
+CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.InteractionCallbackData(bool? tts = null, string? content = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>? embeds = null, int? flags = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? attachments = null, CordSharp.DiscordTypes.RestTypes.AllowedMentions? allowed_mentions = null, CordSharp.DiscordTypes.RestTypes.Poll? poll = null) -> void
 CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.poll -> CordSharp.DiscordTypes.RestTypes.Poll!
 CordSharp.DiscordTypes.RestTypes.InteractionCallbackData.tts -> bool?
 CordSharp.DiscordTypes.RestTypes.InteractionCallbackInfo
@@ -1285,8 +1285,8 @@ CordSharp.DiscordTypes.RestTypes.InteractionContextTypes.BOT_DM = 1 -> CordSharp
 CordSharp.DiscordTypes.RestTypes.InteractionContextTypes.GUILD = 0 -> CordSharp.DiscordTypes.RestTypes.InteractionContextTypes
 CordSharp.DiscordTypes.RestTypes.InteractionContextTypes.PRIVATE_CHANNEL = 2 -> CordSharp.DiscordTypes.RestTypes.InteractionContextTypes
 CordSharp.DiscordTypes.RestTypes.InteractionData
-CordSharp.DiscordTypes.RestTypes.InteractionData.components -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>?
 CordSharp.DiscordTypes.RestTypes.InteractionData.component_type -> CordSharp.DiscordTypes.RestTypes.ComponentTypes?
+CordSharp.DiscordTypes.RestTypes.InteractionData.components -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>?
 CordSharp.DiscordTypes.RestTypes.InteractionData.custom_id -> string?
 CordSharp.DiscordTypes.RestTypes.InteractionData.embeds -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>?
 CordSharp.DiscordTypes.RestTypes.InteractionData.GetFlattenComponents() -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>!
@@ -1361,14 +1361,14 @@ CordSharp.DiscordTypes.RestTypes.Label
 CordSharp.DiscordTypes.RestTypes.Label.component -> CordSharp.DiscordTypes.RestTypes.MessageComponent!
 CordSharp.DiscordTypes.RestTypes.Label.description -> string!
 CordSharp.DiscordTypes.RestTypes.Label.label -> string!
-CordSharp.DiscordTypes.RestTypes.Label.Label(string! label, CordSharp.DiscordTypes.RestTypes.MessageComponent! component, string! description = null) -> void
+CordSharp.DiscordTypes.RestTypes.Label.Label(string! label, CordSharp.DiscordTypes.RestTypes.MessageComponent! component, string? description = null) -> void
 CordSharp.DiscordTypes.RestTypes.MediaGallery
 CordSharp.DiscordTypes.RestTypes.MediaGallery.items -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MediaGalleryItem!>!
 CordSharp.DiscordTypes.RestTypes.MediaGallery.MediaGallery(System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MediaGalleryItem!>! items) -> void
 CordSharp.DiscordTypes.RestTypes.MediaGalleryItem
 CordSharp.DiscordTypes.RestTypes.MediaGalleryItem.description -> string!
 CordSharp.DiscordTypes.RestTypes.MediaGalleryItem.media -> CordSharp.DiscordTypes.RestTypes.UnfurledMediaItem!
-CordSharp.DiscordTypes.RestTypes.MediaGalleryItem.MediaGalleryItem(CordSharp.DiscordTypes.RestTypes.UnfurledMediaItem! media, string! description = null, bool? spoiler = null) -> void
+CordSharp.DiscordTypes.RestTypes.MediaGalleryItem.MediaGalleryItem(CordSharp.DiscordTypes.RestTypes.UnfurledMediaItem! media, string? description = null, bool? spoiler = null) -> void
 CordSharp.DiscordTypes.RestTypes.MediaGalleryItem.spoiler -> bool?
 CordSharp.DiscordTypes.RestTypes.Message
 CordSharp.DiscordTypes.RestTypes.Message.allowed_mentions -> CordSharp.DiscordTypes.RestTypes.AllowedMentions!
@@ -1389,11 +1389,11 @@ CordSharp.DiscordTypes.RestTypes.Message.HasFlag(CordSharp.DiscordTypes.RestType
 CordSharp.DiscordTypes.RestTypes.Message.id -> ulong?
 CordSharp.DiscordTypes.RestTypes.Message.interaction_metadata -> CordSharp.DiscordTypes.RestTypes.MessageInteractionMetadata!
 CordSharp.DiscordTypes.RestTypes.Message.member -> CordSharp.DiscordTypes.RestTypes.GuildMember!
-CordSharp.DiscordTypes.RestTypes.Message.mentions -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.User!>!
 CordSharp.DiscordTypes.RestTypes.Message.mention_channels -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.ChannelMention!>!
 CordSharp.DiscordTypes.RestTypes.Message.mention_everyone -> bool?
 CordSharp.DiscordTypes.RestTypes.Message.mention_roles -> System.Collections.Generic.List<ulong>!
-CordSharp.DiscordTypes.RestTypes.Message.Message(ulong? id = null, ulong? channel_id = null, CordSharp.DiscordTypes.RestTypes.User! author = null, string! timestamp = null, string! content = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>! embeds = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, CordSharp.DiscordTypes.RestTypes.MessageReference! messageReference = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>! attachments = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.StickerItem!>! sticker_items = null, System.Collections.Generic.List<ulong>! sticker_ids = null) -> void
+CordSharp.DiscordTypes.RestTypes.Message.mentions -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.User!>!
+CordSharp.DiscordTypes.RestTypes.Message.Message(ulong? id = null, ulong? channel_id = null, CordSharp.DiscordTypes.RestTypes.User? author = null, string? timestamp = null, string? content = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Embed!>? embeds = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, CordSharp.DiscordTypes.RestTypes.MessageReference? messageReference = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.Attachment!>? attachments = null, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.StickerItem!>? sticker_items = null, System.Collections.Generic.List<ulong>? sticker_ids = null) -> void
 CordSharp.DiscordTypes.RestTypes.Message.message_reference -> CordSharp.DiscordTypes.RestTypes.MessageReference!
 CordSharp.DiscordTypes.RestTypes.Message.message_snapshots -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageSnapshot!>!
 CordSharp.DiscordTypes.RestTypes.Message.nonce -> string!
@@ -1471,32 +1471,32 @@ CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.channel_id -> ulong
 CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.emoji -> CordSharp.DiscordTypes.RestTypes.Emoji!
 CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.guild_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.member -> CordSharp.DiscordTypes.RestTypes.GuildMember!
-CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.MessageReactionAdd(ulong user_id, ulong channel_id, ulong message_id, CordSharp.DiscordTypes.RestTypes.GuildMember? member, ulong? guild_id, CordSharp.DiscordTypes.RestTypes.Emoji! emoji, bool burst, CordSharp.DiscordTypes.RestTypes.ReactionTypes type, ulong message_author_id, System.Collections.Generic.List<string!>? burst_colors) -> void
 CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.message_author_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.message_id -> ulong
+CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.MessageReactionAdd(ulong user_id, ulong channel_id, ulong message_id, CordSharp.DiscordTypes.RestTypes.GuildMember? member, ulong? guild_id, CordSharp.DiscordTypes.RestTypes.Emoji! emoji, bool burst, CordSharp.DiscordTypes.RestTypes.ReactionTypes type, ulong message_author_id, System.Collections.Generic.List<string!>? burst_colors) -> void
 CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.type -> CordSharp.DiscordTypes.RestTypes.ReactionTypes
 CordSharp.DiscordTypes.RestTypes.MessageReactionAdd.user_id -> ulong
 CordSharp.DiscordTypes.RestTypes.MessageReactionClear
 CordSharp.DiscordTypes.RestTypes.MessageReactionClear.channel_id -> ulong
 CordSharp.DiscordTypes.RestTypes.MessageReactionClear.emoji -> CordSharp.DiscordTypes.RestTypes.Emoji!
 CordSharp.DiscordTypes.RestTypes.MessageReactionClear.guild_id -> ulong?
-CordSharp.DiscordTypes.RestTypes.MessageReactionClear.MessageReactionClear() -> void
 CordSharp.DiscordTypes.RestTypes.MessageReactionClear.message_id -> ulong
+CordSharp.DiscordTypes.RestTypes.MessageReactionClear.MessageReactionClear() -> void
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.burst -> bool
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.channel_id -> ulong
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.emoji -> CordSharp.DiscordTypes.RestTypes.Emoji!
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.guild_id -> ulong?
-CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.MessageReactionRemove() -> void
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.message_id -> ulong
+CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.MessageReactionRemove() -> void
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.type -> CordSharp.DiscordTypes.RestTypes.ReactionTypes
 CordSharp.DiscordTypes.RestTypes.MessageReactionRemove.user_id -> ulong
 CordSharp.DiscordTypes.RestTypes.MessageReference
 CordSharp.DiscordTypes.RestTypes.MessageReference.channel_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.MessageReference.fail_if_not_exists -> bool?
 CordSharp.DiscordTypes.RestTypes.MessageReference.guild_id -> ulong?
-CordSharp.DiscordTypes.RestTypes.MessageReference.MessageReference(ulong? message_id = null, ulong? guild_id = null, ulong? channel_id = null, bool? fail_if_not_exists = null) -> void
 CordSharp.DiscordTypes.RestTypes.MessageReference.message_id -> ulong?
+CordSharp.DiscordTypes.RestTypes.MessageReference.MessageReference(ulong? message_id = null, ulong? guild_id = null, ulong? channel_id = null, bool? fail_if_not_exists = null) -> void
 CordSharp.DiscordTypes.RestTypes.MessageReference.type -> int
 CordSharp.DiscordTypes.RestTypes.MessageSnapshot
 CordSharp.DiscordTypes.RestTypes.MessageSnapshot.message -> CordSharp.DiscordTypes.RestTypes.Message!
@@ -1547,7 +1547,7 @@ CordSharp.DiscordTypes.RestTypes.ModifyGuildMember
 CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.channel_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.communication_disabled_until -> System.DateTime?
 CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.deaf -> bool?
-CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.ModifyGuildMember(string! nick = null, System.Collections.Generic.List<ulong>! roles = null, bool? mute = null, bool? deaf = null, ulong? channel_id = null, System.DateTime? communication_disabled_until = null) -> void
+CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.ModifyGuildMember(string? nick = null, System.Collections.Generic.List<ulong>? roles = null, bool? mute = null, bool? deaf = null, ulong? channel_id = null, System.DateTime? communication_disabled_until = null) -> void
 CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.mute -> bool?
 CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.nick -> string!
 CordSharp.DiscordTypes.RestTypes.ModifyGuildMember.roles -> System.Collections.Generic.List<ulong>!
@@ -1636,8 +1636,8 @@ CordSharp.DiscordTypes.RestTypes.Poll.question -> CordSharp.DiscordTypes.RestTyp
 CordSharp.DiscordTypes.RestTypes.Poll.results -> CordSharp.DiscordTypes.RestTypes.PollResults!
 CordSharp.DiscordTypes.RestTypes.PollAnswer
 CordSharp.DiscordTypes.RestTypes.PollAnswer.answer_id -> int?
-CordSharp.DiscordTypes.RestTypes.PollAnswer.PollAnswer(CordSharp.DiscordTypes.RestTypes.PollMedia! poll_media, int? answer_id = null) -> void
 CordSharp.DiscordTypes.RestTypes.PollAnswer.poll_media -> CordSharp.DiscordTypes.RestTypes.PollMedia!
+CordSharp.DiscordTypes.RestTypes.PollAnswer.PollAnswer(CordSharp.DiscordTypes.RestTypes.PollMedia! poll_media, int? answer_id = null) -> void
 CordSharp.DiscordTypes.RestTypes.PollAnswerCount
 CordSharp.DiscordTypes.RestTypes.PollAnswerCount.count -> int
 CordSharp.DiscordTypes.RestTypes.PollAnswerCount.id -> int
@@ -1645,7 +1645,7 @@ CordSharp.DiscordTypes.RestTypes.PollAnswerCount.me_voted -> bool
 CordSharp.DiscordTypes.RestTypes.PollAnswerCount.PollAnswerCount() -> void
 CordSharp.DiscordTypes.RestTypes.PollMedia
 CordSharp.DiscordTypes.RestTypes.PollMedia.emoji -> CordSharp.DiscordTypes.RestTypes.Emoji!
-CordSharp.DiscordTypes.RestTypes.PollMedia.PollMedia(string! text, CordSharp.DiscordTypes.RestTypes.Emoji! emoji = null) -> void
+CordSharp.DiscordTypes.RestTypes.PollMedia.PollMedia(string! text, CordSharp.DiscordTypes.RestTypes.Emoji? emoji = null) -> void
 CordSharp.DiscordTypes.RestTypes.PollMedia.text -> string!
 CordSharp.DiscordTypes.RestTypes.PollResults
 CordSharp.DiscordTypes.RestTypes.PollResults.answer_counts -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.PollAnswerCount!>!
@@ -1712,12 +1712,12 @@ CordSharp.DiscordTypes.RestTypes.Role.mentionable -> bool
 CordSharp.DiscordTypes.RestTypes.Role.name -> string!
 CordSharp.DiscordTypes.RestTypes.Role.permissions -> string!
 CordSharp.DiscordTypes.RestTypes.Role.position -> int
-CordSharp.DiscordTypes.RestTypes.Role.Role(string! name, ulong id = 0, int color = 0, bool hoist = false, string! icon = null, string! unicode_emoji = null, int position = 1, string! permissions = "0", bool managed = false, bool mentionable = true, int flags = 0) -> void
+CordSharp.DiscordTypes.RestTypes.Role.Role(string! name, ulong id = 0, int color = 0, bool hoist = false, string? icon = null, string? unicode_emoji = null, int position = 1, string! permissions = "0", bool managed = false, bool mentionable = true, int flags = 0) -> void
 CordSharp.DiscordTypes.RestTypes.Role.unicode_emoji -> string!
 CordSharp.DiscordTypes.RestTypes.RoleDelete
 CordSharp.DiscordTypes.RestTypes.RoleDelete.guild_id -> ulong
-CordSharp.DiscordTypes.RestTypes.RoleDelete.RoleDelete() -> void
 CordSharp.DiscordTypes.RestTypes.RoleDelete.role_id -> ulong
+CordSharp.DiscordTypes.RestTypes.RoleDelete.RoleDelete() -> void
 CordSharp.DiscordTypes.RestTypes.RoleUpdate
 CordSharp.DiscordTypes.RestTypes.RoleUpdate.guild_id -> ulong
 CordSharp.DiscordTypes.RestTypes.RoleUpdate.role -> CordSharp.DiscordTypes.RestTypes.Role!
@@ -1782,18 +1782,18 @@ CordSharp.DiscordTypes.RestTypes.SoundboardSound.emoji_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.SoundboardSound.emoji_name -> string!
 CordSharp.DiscordTypes.RestTypes.SoundboardSound.guild_id -> ulong?
 CordSharp.DiscordTypes.RestTypes.SoundboardSound.name -> string!
-CordSharp.DiscordTypes.RestTypes.SoundboardSound.SoundboardSound() -> void
 CordSharp.DiscordTypes.RestTypes.SoundboardSound.sound_id -> ulong
+CordSharp.DiscordTypes.RestTypes.SoundboardSound.SoundboardSound() -> void
 CordSharp.DiscordTypes.RestTypes.SoundboardSound.user -> CordSharp.DiscordTypes.RestTypes.User!
 CordSharp.DiscordTypes.RestTypes.SoundboardSound.volume -> double
 CordSharp.DiscordTypes.RestTypes.SoundboardSoundDelete
 CordSharp.DiscordTypes.RestTypes.SoundboardSoundDelete.guild_id -> ulong
-CordSharp.DiscordTypes.RestTypes.SoundboardSoundDelete.SoundboardSoundDelete() -> void
 CordSharp.DiscordTypes.RestTypes.SoundboardSoundDelete.sound_id -> ulong
+CordSharp.DiscordTypes.RestTypes.SoundboardSoundDelete.SoundboardSoundDelete() -> void
 CordSharp.DiscordTypes.RestTypes.SoundboardSoundsEvent
 CordSharp.DiscordTypes.RestTypes.SoundboardSoundsEvent.guild_id -> ulong
-CordSharp.DiscordTypes.RestTypes.SoundboardSoundsEvent.SoundboardSoundsEvent() -> void
 CordSharp.DiscordTypes.RestTypes.SoundboardSoundsEvent.soundboard_sounds -> System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.SoundboardSound!>!
+CordSharp.DiscordTypes.RestTypes.SoundboardSoundsEvent.SoundboardSoundsEvent() -> void
 CordSharp.DiscordTypes.RestTypes.StageInstance
 CordSharp.DiscordTypes.RestTypes.StageInstance.channel_id -> ulong
 CordSharp.DiscordTypes.RestTypes.StageInstance.guild_id -> ulong
@@ -1878,8 +1878,8 @@ CordSharp.DiscordTypes.RestTypes.ThreadMembersUpdate.member_count -> int
 CordSharp.DiscordTypes.RestTypes.ThreadMembersUpdate.removed_member_ids -> System.Collections.Generic.List<ulong>!
 CordSharp.DiscordTypes.RestTypes.ThreadMembersUpdate.ThreadMembersUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.ThreadMetadata
-CordSharp.DiscordTypes.RestTypes.ThreadMetadata.archived -> bool
 CordSharp.DiscordTypes.RestTypes.ThreadMetadata.archive_timestamp -> string!
+CordSharp.DiscordTypes.RestTypes.ThreadMetadata.archived -> bool
 CordSharp.DiscordTypes.RestTypes.ThreadMetadata.auto_archive_duration -> int
 CordSharp.DiscordTypes.RestTypes.ThreadMetadata.create_timestamp -> string!
 CordSharp.DiscordTypes.RestTypes.ThreadMetadata.invitable -> bool?
@@ -1889,7 +1889,7 @@ CordSharp.DiscordTypes.RestTypes.Thumbnail
 CordSharp.DiscordTypes.RestTypes.Thumbnail.description -> string!
 CordSharp.DiscordTypes.RestTypes.Thumbnail.media -> CordSharp.DiscordTypes.RestTypes.UnfurledMediaItem!
 CordSharp.DiscordTypes.RestTypes.Thumbnail.spoiler -> bool?
-CordSharp.DiscordTypes.RestTypes.Thumbnail.Thumbnail(CordSharp.DiscordTypes.RestTypes.UnfurledMediaItem! media, string! description = null, bool? spoiler = null) -> void
+CordSharp.DiscordTypes.RestTypes.Thumbnail.Thumbnail(CordSharp.DiscordTypes.RestTypes.UnfurledMediaItem! media, string? description = null, bool? spoiler = null) -> void
 CordSharp.DiscordTypes.RestTypes.TypingStart
 CordSharp.DiscordTypes.RestTypes.TypingStart.channel_id -> ulong
 CordSharp.DiscordTypes.RestTypes.TypingStart.guild_id -> ulong?
@@ -1935,8 +1935,8 @@ CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate
 CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate.guild_id -> ulong
 CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate.id -> ulong
 CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate.StartTime.get -> System.DateTimeOffset?
-CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate.VoiceChannelStartTimeUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate.voice_start_time -> long?
+CordSharp.DiscordTypes.RestTypes.VoiceChannelStartTimeUpdate.VoiceChannelStartTimeUpdate() -> void
 CordSharp.DiscordTypes.RestTypes.VoiceChannelStatusUpdate
 CordSharp.DiscordTypes.RestTypes.VoiceChannelStatusUpdate.guild_id -> ulong
 CordSharp.DiscordTypes.RestTypes.VoiceChannelStatusUpdate.id -> ulong
@@ -1987,19 +1987,19 @@ CordSharp.DiscordTypes.RestTypes.WebhookMessage
 CordSharp.DiscordTypes.RestTypes.WebhookMessage.avatar_url -> string!
 CordSharp.DiscordTypes.RestTypes.WebhookMessage.thread_name -> string!
 CordSharp.DiscordTypes.RestTypes.WebhookMessage.username -> string!
-CordSharp.DiscordTypes.RestTypes.WebhookMessage.WebhookMessage(string! content = null) -> void
+CordSharp.DiscordTypes.RestTypes.WebhookMessage.WebhookMessage(string? content = null) -> void
 CordSharp.DiscordTypes.SessionData
 CordSharp.DiscordTypes.SessionData.resume_gateway -> string!
 CordSharp.DiscordTypes.SessionData.sequence_number -> int
-CordSharp.DiscordTypes.SessionData.SessionData() -> void
 CordSharp.DiscordTypes.SessionData.session_id -> string!
+CordSharp.DiscordTypes.SessionData.SessionData() -> void
 CordSharp.HttpReceiveResult
 CordSharp.HttpReceiveResult.<Clone>$() -> CordSharp.HttpReceiveResult!
-CordSharp.HttpReceiveResult.Body.get -> string!
+CordSharp.HttpReceiveResult.Body.get -> string?
 CordSharp.HttpReceiveResult.Body.init -> void
-CordSharp.HttpReceiveResult.Deconstruct(out int StatusCode, out string! Body) -> void
+CordSharp.HttpReceiveResult.Deconstruct(out int StatusCode, out string? Body) -> void
 CordSharp.HttpReceiveResult.Equals(CordSharp.HttpReceiveResult? other) -> bool
-CordSharp.HttpReceiveResult.HttpReceiveResult(int StatusCode, string! Body = null) -> void
+CordSharp.HttpReceiveResult.HttpReceiveResult(int StatusCode, string? Body = null) -> void
 CordSharp.HttpReceiveResult.StatusCode.get -> int
 CordSharp.HttpReceiveResult.StatusCode.init -> void
 CordSharp.IDiscordClient
@@ -2034,7 +2034,7 @@ CordSharp.Rest.DiscordErrorExtensions
 CordSharp.Rest.RestRateLimiter
 CordSharp.Rest.RestRateLimiter.GlobalPerSecond.get -> int
 CordSharp.Rest.RestRateLimiter.GlobalPerSecond.set -> void
-CordSharp.Rest.RestRateLimiter.RestRateLimiter(System.Func<System.DateTime>! clock = null, System.Func<System.TimeSpan, System.Threading.CancellationToken, System.Threading.Tasks.Task!>! delay = null) -> void
+CordSharp.Rest.RestRateLimiter.RestRateLimiter(System.Func<System.DateTime>? clock = null, System.Func<System.TimeSpan, System.Threading.CancellationToken, System.Threading.Tasks.Task!>? delay = null) -> void
 CordSharp.Rest.RestRateLimiter.Update(System.Net.Http.HttpMethod! method, string! path, System.Net.Http.HttpResponseMessage! response, System.TimeSpan? retryAfter = null) -> void
 CordSharp.Rest.RestRateLimiter.WaitTurnAsync(System.Net.Http.HttpMethod! method, string! path, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
 CordSharp.SlashCommands.SlashCommandContext
@@ -2044,7 +2044,7 @@ CordSharp.SlashCommands.SlashCommandContext.GetDiscordType() -> CordSharp.Builde
 CordSharp.SlashCommands.SlashCommandContext.guildId -> ulong
 CordSharp.SlashCommands.SlashCommandContext.module -> string!
 CordSharp.SlashCommands.SlashCommandContext.name -> string!
-CordSharp.SlashCommands.SlashCommandContext.SlashCommandContext(ulong guildId, string! module, string! description, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>! allowedContexts = null) -> void
+CordSharp.SlashCommands.SlashCommandContext.SlashCommandContext(ulong guildId, string! module, string! description, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>? allowedContexts = null) -> void
 CordSharp.SlashCommands.SlashCommandContext.subCommands -> System.Collections.Generic.List<CordSharp.SlashCommands.SlashSubCommandContext!>!
 CordSharp.SlashCommands.SlashCommandData
 CordSharp.SlashCommands.SlashCommandData.Channel -> CordSharp.DiscordTypes.RestTypes.Channel!
@@ -2052,14 +2052,14 @@ CordSharp.SlashCommands.SlashCommandData.command -> string!
 CordSharp.SlashCommands.SlashCommandData.DeferAsync(bool ephemeral = true) -> System.Threading.Tasks.Task!
 CordSharp.SlashCommands.SlashCommandData.DeleteOriginalResponseAsync() -> System.Threading.Tasks.Task!
 CordSharp.SlashCommands.SlashCommandData.error -> CordSharp.DiscordTypes.RestTypes.CommandError
-CordSharp.SlashCommands.SlashCommandData.FollowupAsync(string! message = null, bool ephemeral = true, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! components = null, CordSharp.DiscordTypes.RestTypes.Embed! embed = null) -> System.Threading.Tasks.Task!
+CordSharp.SlashCommands.SlashCommandData.FollowupAsync(string? message = null, bool ephemeral = true, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>? components = null, CordSharp.DiscordTypes.RestTypes.Embed? embed = null) -> System.Threading.Tasks.Task!
 CordSharp.SlashCommands.SlashCommandData.FromDiscord.get -> bool
 CordSharp.SlashCommands.SlashCommandData.GuildId -> ulong
 CordSharp.SlashCommands.SlashCommandData.LaunchActivityAsync() -> System.Threading.Tasks.Task<bool>!
 CordSharp.SlashCommands.SlashCommandData.moduleName -> string!
 CordSharp.SlashCommands.SlashCommandData.Options -> System.Collections.Generic.List<CordSharp.SlashCommands.SlashCommandDataOption!>!
-CordSharp.SlashCommands.SlashCommandData.RespondAsync(string! message = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.MessageComponent! components = null, CordSharp.DiscordTypes.RestTypes.Embed! embed = null) -> System.Threading.Tasks.Task!
-CordSharp.SlashCommands.SlashCommandData.RespondAsync(string! message, bool ephemeral, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! componentsList, CordSharp.DiscordTypes.RestTypes.Embed! embed = null) -> System.Threading.Tasks.Task!
+CordSharp.SlashCommands.SlashCommandData.RespondAsync(string! message, bool ephemeral, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.MessageComponent!>! componentsList, CordSharp.DiscordTypes.RestTypes.Embed? embed = null) -> System.Threading.Tasks.Task!
+CordSharp.SlashCommands.SlashCommandData.RespondAsync(string? message = null, bool ephemeral = false, CordSharp.DiscordTypes.RestTypes.MessageComponent? components = null, CordSharp.DiscordTypes.RestTypes.Embed? embed = null) -> System.Threading.Tasks.Task!
 CordSharp.SlashCommands.SlashCommandData.RespondWithModalAsync(CordSharp.DiscordTypes.RestTypes.ModalSubmit! modal) -> System.Threading.Tasks.Task<bool>!
 CordSharp.SlashCommands.SlashCommandData.result -> string!
 CordSharp.SlashCommands.SlashCommandData.SlashCommandData() -> void
@@ -2072,9 +2072,10 @@ CordSharp.SlashCommands.SlashCommandDataOption.SlashCommandDataOption(string! ke
 CordSharp.SlashCommands.SlashCommandDataOption.Type -> CordSharp.DiscordTypes.RestTypes.CommandOptionType
 CordSharp.SlashCommands.SlashCommandDataOption.Value -> object!
 CordSharp.SlashCommands.SlashCommandManager
+CordSharp.SlashCommands.SlashCommandManager._client -> CordSharp.DiscordClient!
 CordSharp.SlashCommands.SlashCommandManager.AddCommand(CordSharp.DiscordTypes.RestTypes.Guild! guild, string! name, string! description, System.Collections.Generic.List<CordSharp.SlashCommands.SlashCommandOption!>! options, System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>! func, string! module) -> void
-CordSharp.SlashCommands.SlashCommandManager.AddGlobalCommand(string! name, string! description, System.Collections.Generic.List<CordSharp.SlashCommands.SlashCommandOption!>! options, System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>! func, string! module, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>! allowedContexts = null) -> void
-CordSharp.SlashCommands.SlashCommandManager.AddGlobalSubCommand(CordSharp.SlashCommands.SlashSubCommandContext! context, System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>! func, string! module, bool publishOnDiscord = true, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>! allowedContexts = null) -> void
+CordSharp.SlashCommands.SlashCommandManager.AddGlobalCommand(string! name, string! description, System.Collections.Generic.List<CordSharp.SlashCommands.SlashCommandOption!>! options, System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>! func, string! module, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>? allowedContexts = null) -> void
+CordSharp.SlashCommands.SlashCommandManager.AddGlobalSubCommand(CordSharp.SlashCommands.SlashSubCommandContext! context, System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>! func, string! module, bool publishOnDiscord = true, System.Collections.Generic.List<CordSharp.DiscordTypes.RestTypes.InteractionContextTypes>? allowedContexts = null) -> void
 CordSharp.SlashCommands.SlashCommandManager.AddSubCommand(ulong guild_id, CordSharp.SlashCommands.SlashSubCommandContext! context, System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>! func, string! module, bool publishOnDiscord = true) -> void
 CordSharp.SlashCommands.SlashCommandManager.ClearCommands(ulong guild_id) -> System.Threading.Tasks.Task!
 CordSharp.SlashCommands.SlashCommandManager.CommandRan -> System.Action<CordSharp.SlashCommands.SlashCommandData!, string!, bool>!
@@ -2091,17 +2092,16 @@ CordSharp.SlashCommands.SlashCommandManager.UpdateDiscord() -> System.Threading.
 CordSharp.SlashCommands.SlashCommandManager.UpdateDiscord(ulong guild_id) -> System.Threading.Tasks.Task<bool>!
 CordSharp.SlashCommands.SlashCommandManager.UpdateDiscord(ulong guild_id, string! name) -> System.Threading.Tasks.Task!
 CordSharp.SlashCommands.SlashCommandManager.ValidateAndGetFunction(CordSharp.SlashCommands.SlashCommandData! command, out System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>! func) -> bool
-CordSharp.SlashCommands.SlashCommandManager._client -> CordSharp.DiscordClient!
 CordSharp.SlashCommands.SlashCommandOption
 CordSharp.SlashCommands.SlashCommandOption.choices -> System.Collections.Generic.Dictionary<string!, string!>!
 CordSharp.SlashCommands.SlashCommandOption.description -> string!
 CordSharp.SlashCommands.SlashCommandOption.isRequired -> bool
 CordSharp.SlashCommands.SlashCommandOption.name -> string!
-CordSharp.SlashCommands.SlashCommandOption.SlashCommandOption(string! name, CordSharp.DiscordTypes.RestTypes.CommandOptionType type, string! description, System.Collections.Generic.Dictionary<string!, string!>! choices = null, bool isRequired = true) -> void
+CordSharp.SlashCommands.SlashCommandOption.SlashCommandOption(string! name, CordSharp.DiscordTypes.RestTypes.CommandOptionType type, string! description, System.Collections.Generic.Dictionary<string!, string!>? choices = null, bool isRequired = true) -> void
 CordSharp.SlashCommands.SlashCommandOption.ToDiscordType() -> CordSharp.Builders.SlashCommandOptionBuilder!
 CordSharp.SlashCommands.SlashCommandOption.type -> CordSharp.DiscordTypes.RestTypes.CommandOptionType
 CordSharp.SlashCommands.SlashSubCommandContext
-CordSharp.SlashCommands.SlashSubCommandContext.AddOption(string! name, CordSharp.DiscordTypes.RestTypes.CommandOptionType type, string! description, System.Collections.Generic.Dictionary<string!, string!>! choises = null, bool isRequired = true) -> void
+CordSharp.SlashCommands.SlashSubCommandContext.AddOption(string! name, CordSharp.DiscordTypes.RestTypes.CommandOptionType type, string! description, System.Collections.Generic.Dictionary<string!, string!>? choises = null, bool isRequired = true) -> void
 CordSharp.SlashCommands.SlashSubCommandContext.AddOption<OptionType>(string! name, CordSharp.DiscordTypes.RestTypes.CommandOptionType type, string! description, bool isRequired = true) -> void
 CordSharp.SlashCommands.SlashSubCommandContext.description -> string!
 CordSharp.SlashCommands.SlashSubCommandContext.func -> System.Func<CordSharp.SlashCommands.SlashCommandData!, System.Threading.Tasks.Task!>!
@@ -2139,8 +2139,8 @@ static CordSharp.Builders.EmbedBuilder.MentionList(System.Collections.Generic.IE
 static CordSharp.Builders.EmbedBuilder.Truncate(string! text, int limit) -> string!
 static CordSharp.DiscordClient.CreateAsync(string! token, CordSharp.DiscordClientOptions! options, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<CordSharp.DiscordClient!>!
 static CordSharp.DiscordClient.CreateAsync(string! token, CordSharp.Logging.IDiscordLogger! logger, uint messagesToCache = 400) -> System.Threading.Tasks.Task<CordSharp.DiscordClient!>!
-static CordSharp.DiscordHttpReceiver.For(CordSharp.DiscordClient! client, CordSharp.Logging.IDiscordLogger! logger = null) -> CordSharp.DiscordHttpReceiver!
-static CordSharp.DiscordHttpReceiver.For(CordSharp.DiscordShardManager! shards, CordSharp.Logging.IDiscordLogger! logger = null) -> CordSharp.DiscordHttpReceiver!
+static CordSharp.DiscordHttpReceiver.For(CordSharp.DiscordClient! client, CordSharp.Logging.IDiscordLogger? logger = null) -> CordSharp.DiscordHttpReceiver!
+static CordSharp.DiscordHttpReceiver.For(CordSharp.DiscordShardManager! shards, CordSharp.Logging.IDiscordLogger? logger = null) -> CordSharp.DiscordHttpReceiver!
 static CordSharp.DiscordShardManager.CreateAsync(string! token, CordSharp.Logging.IDiscordLogger! logger, int? shardCount = null, uint messagesToCache = 400) -> System.Threading.Tasks.Task<CordSharp.DiscordShardManager!>!
 static CordSharp.DiscordShardManager.ShardIdFor(ulong guildId, int shardCount) -> int
 static CordSharp.DiscordTypes.Gateway.Activity.CustomStatus(string! text) -> CordSharp.DiscordTypes.Gateway.Activity!

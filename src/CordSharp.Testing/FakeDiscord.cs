@@ -6,7 +6,7 @@ namespace CordSharp.Testing;
 /// <summary>
 ///     A <see cref="DiscordClient" /> without network for unit tests: REST goes to a <see cref="FakeDiscordHandler" />,
 ///     and gateway events are fed in as JSON with <see cref="Receive" /> or <see cref="Dispatch" />. Handlers run as
-///     they do live (on the thread pool), <see cref="RecordingHandler.WaitFor" /> waits for them.
+///     they do live (on the thread pool), <see cref="RecordingHandler.WaitFor(string)" /> waits for them.
 /// </summary>
 public static class FakeDiscord
 {

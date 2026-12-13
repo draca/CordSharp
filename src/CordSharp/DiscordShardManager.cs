@@ -67,8 +67,8 @@ namespace CordSharp
             return CreateAsync(token, logger, shardCount, messagesToCache, null);
         }
 
-        internal static async Task<DiscordShardManager> CreateAsync(string token, IDiscordLogger logger,
-            int? shardCount, uint messagesToCache, HttpMessageHandler httpHandler)
+        internal static async Task<DiscordShardManager> CreateAsync(string token, IDiscordLogger? logger,
+            int? shardCount, uint messagesToCache, HttpMessageHandler? httpHandler)
         {
             if (shardCount is <= 0)
             {
@@ -178,7 +178,7 @@ namespace CordSharp
         }
 
         /// <summary>Sets the presence on every shard</summary>
-        public bool SetPresence(StatusTypes status, Activity activity = null)
+        public bool SetPresence(StatusTypes status, Activity? activity = null)
         {
             bool all = true;
             foreach (DiscordClient shard in shards)

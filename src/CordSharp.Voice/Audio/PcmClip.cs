@@ -11,7 +11,7 @@ namespace CordSharp.Voice.Audio
     /// </summary>
     public sealed class PcmClip
     {
-        public PcmClip(short[] samples, string name = null)
+        public PcmClip(short[] samples, string? name = null)
         {
             ArgumentNullException.ThrowIfNull(samples);
             Samples = samples;
@@ -29,7 +29,7 @@ namespace CordSharp.Voice.Audio
         public long SizeBytes => Samples.LongLength * sizeof(short);
 
         /// <summary>From raw s16le 48 kHz stereo bytes</summary>
-        public static PcmClip FromBytes(ReadOnlySpan<byte> pcm, string name = null)
+        public static PcmClip FromBytes(ReadOnlySpan<byte> pcm, string? name = null)
         {
             int usable = pcm.Length - pcm.Length % (sizeof(short) * PcmFormat.Channels);
             return new PcmClip(MemoryMarshal.Cast<byte, short>(pcm[..usable]).ToArray(), name);

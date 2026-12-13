@@ -34,9 +34,9 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public bool? tts;
 
-        public InteractionCallbackData(bool? tts = null, string content = null,
-            List<MessageComponent> components = null, List<Embed> embeds = null, int? flags = null,
-            List<Attachment> attachments = null, AllowedMentions allowed_mentions = null, Poll poll = null)
+        public InteractionCallbackData(bool? tts = null, string? content = null,
+            List<MessageComponent>? components = null, List<Embed>? embeds = null, int? flags = null,
+            List<Attachment>? attachments = null, AllowedMentions? allowed_mentions = null, Poll? poll = null)
         {
             this.tts = tts;
             this.content = content == null || content.Length < DiscordConstants.MaxMessageLength

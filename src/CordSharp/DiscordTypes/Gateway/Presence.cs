@@ -37,7 +37,7 @@ namespace CordSharp.DiscordTypes.Gateway
         [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public string url;
 
-        public Activity(string name, ActivityType type = ActivityType.Playing, string state = null, string url = null)
+        public Activity(string name, ActivityType type = ActivityType.Playing, string? state = null, string? url = null)
         {
             this.name = name;
             this.type = type;
@@ -67,7 +67,7 @@ namespace CordSharp.DiscordTypes.Gateway
         {
         }
 
-        public Presence(StatusTypes status = StatusTypes.online, List<Activity> activities = null, bool afk = false,
+        public Presence(StatusTypes status = StatusTypes.online, List<Activity>? activities = null, bool afk = false,
             long? since = null)
         {
             this.activities = activities ?? new List<Activity>();

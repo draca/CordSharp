@@ -69,7 +69,7 @@ namespace CordSharp.SlashCommands
         }
 
         public void AddOption(string name, CommandOptionType type, string description,
-            Dictionary<string, string> choises = null, bool isRequired = true)
+            Dictionary<string, string>? choises = null, bool isRequired = true)
         {
             options.Add(new SlashCommandOption(name, type, description, choises, isRequired));
         }

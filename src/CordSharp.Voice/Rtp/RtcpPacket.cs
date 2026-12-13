@@ -18,7 +18,7 @@ namespace CordSharp.Voice.Rtp
         public RtcpType type;
 
         public RtcpPacket(byte version, RtcpType type, uint senderSsrc, List<RtcpReceiverReport> rtcpReceiverReports,
-            RtcpSenderReport rtcpSenderReport)
+            RtcpSenderReport? rtcpSenderReport)
         {
             this.version = version;
             this.type = type;

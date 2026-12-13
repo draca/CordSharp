@@ -14,7 +14,7 @@ namespace CordSharp
     /// <summary>The answer to a request Discord sent, for the web server to send back.</summary>
     /// <param name="StatusCode">HTTP status</param>
     /// <param name="Body">Json body, null for none</param>
-    public sealed record HttpReceiveResult(int StatusCode, string Body = null);
+    public sealed record HttpReceiveResult(int StatusCode, string? Body = null);
 
     /// <summary>
     ///     Takes the requests Discord POSTs to the bot's web server, for an app that has an Interactions Endpoint URL
@@ -81,11 +81,11 @@ namespace CordSharp
         /// <param name="clientFor">The client that handles a guild (shard), null asks for any; null when none is connected</param>
         /// <param name="publicKeyHex">
         ///     The app's public key (Developer Portal, General Information), null to fetch it from Discord. With it the
-        ///     first request doesn't wait for Discord; <see cref="LoadKeyAsync" /> still replaces it with Discord's.
+        ///     first request doesn't wait for Discord; <see cref="LoadKeyAsync()" /> still replaces it with Discord's.
         /// </param>
         /// <exception cref="ArgumentException">The key is not 64 hex digits</exception>
-        public DiscordHttpReceiver(Func<ulong?, DiscordClient> clientFor, IDiscordLogger logger = null,
-            string publicKeyHex = null)
+        public DiscordHttpReceiver(Func<ulong?, DiscordClient?> clientFor, IDiscordLogger? logger = null,
+            string? publicKeyHex = null)
         {
             this.clientFor = clientFor;
             this.logger = logger ?? NullDiscordLogger.Instance;
@@ -107,7 +107,7 @@ namespace CordSharp
         ///     REST-only mode, for an app without a gateway connection. A slash command registered on
         ///     <see cref="Commands" /> runs there; every other interaction goes to <paramref name="interactionReceived" />,
         ///     webhook events to <paramref name="eventReceived" />. Both run on the thread pool; an exception is logged.
-        ///     Responses (<see cref="Interaction.RespondAsync" /> and the rest) go through <paramref name="rest" />.
+        ///     Responses (<c>Interaction.RespondAsync</c> and the rest) go through <paramref name="rest" />.
         /// </summary>
         /// <param name="rest">REST client with the bot token, e.g. <c>new DiscordRest(token)</c></param>
         /// <param name="interactionReceived">Interactions that are not a registered command, null to drop them</param>
@@ -115,8 +115,8 @@ namespace CordSharp
         /// <param name="publicKeyHex">As in the other constructor: null fetches it from Discord</param>
         /// <exception cref="ArgumentNullException"><paramref name="rest" /> is null</exception>
         public DiscordHttpReceiver(DiscordRest rest, Func<Interaction, Task> interactionReceived,
-            Func<WebhookEventBody, Task> eventReceived = null, IDiscordLogger logger = null,
-            string publicKeyHex = null) : this((Func<ulong?, DiscordClient>)null, logger, publicKeyHex)
+            Func<WebhookEventBody, Task>? eventReceived = null, IDiscordLogger? logger = null,
+            string? publicKeyHex = null) : this((Func<ulong?, DiscordClient>)null, logger, publicKeyHex)
         {
             restOnly = rest ?? throw new ArgumentNullException(nameof(rest));
             restOnlyCommands = new SlashCommandManager(this.logger, rest);
@@ -130,12 +130,12 @@ namespace CordSharp
         /// </summary>
         public SlashCommandManager Commands => restOnly != null ? restOnlyCommands : clientFor(null)?.Commands;
 
-        public static DiscordHttpReceiver For(DiscordClient client, IDiscordLogger logger = null)
+        public static DiscordHttpReceiver For(DiscordClient client, IDiscordLogger? logger = null)
         {
             return new DiscordHttpReceiver(_ => client, logger);
         }
 
-        public static DiscordHttpReceiver For(DiscordShardManager shards, IDiscordLogger logger = null)
+        public static DiscordHttpReceiver For(DiscordShardManager shards, IDiscordLogger? logger = null)
         {
             return new DiscordHttpReceiver(
                 guildId => guildId is > 0 ? shards.GetShard(guildId.Value) : shards.Shards.FirstOrDefault(), logger);

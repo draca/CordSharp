@@ -17,6 +17,10 @@
         <!-- XML docs in the package; members without a comment, or with only some parameters described, are not a warning -->
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
         <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
+        <!-- RS0026/RS0027 flag overloads that have optional parameters (RespondAsync, DiscordRest, CreateAsync, ...),
+             because adding a parameter to one later breaks compiled callers. The overloads stay as the API's style;
+             once released, a new parameter goes in a new overload instead. -->
+        <NoWarn>$(NoWarn);RS0026;RS0027</NoWarn>
 
         <!-- Debugging into the package: symbols package, SourceLink (built into the SDK), deterministic in CI -->
         <IncludeSymbols>true</IncludeSymbols>

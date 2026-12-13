@@ -26,7 +26,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonConverter(typeof(SnowflakeListConverter))] [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public List<ulong> users;
 
-        public AllowedMentions(List<string> parse = null, List<ulong> users = null, List<ulong> roles = null,
+        public AllowedMentions(List<string>? parse = null, List<ulong>? users = null, List<ulong>? roles = null,
             bool? replied_user = null)
         {
             this.parse = parse ?? new List<string>();

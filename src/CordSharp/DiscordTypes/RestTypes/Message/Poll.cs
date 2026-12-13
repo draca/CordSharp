@@ -11,7 +11,7 @@ namespace CordSharp.DiscordTypes.RestTypes
 
         public string text;
 
-        public PollMedia(string text, Emoji emoji = null)
+        public PollMedia(string text, Emoji? emoji = null)
         {
             this.text = text;
             this.emoji = emoji;

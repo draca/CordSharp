@@ -12,7 +12,7 @@ public class RtpPacketTests
     public void PlainPacketHeaderLayout()
     {
         RtpDataPacket packet = new(0x1234, 0xAABBCCDD, 0x01020304, Audio);
-        int length = packet.ToBinary(null, 0, out Span<byte> bytes, (EncryptionMode)(-1));
+        int length = packet.ToBinary(null!, 0, out Span<byte> bytes, (EncryptionMode)(-1));
 
         Assert.Equal(12 + Audio.Length, length);
         Assert.Equal(0x80, bytes[0]); // RTP version 2

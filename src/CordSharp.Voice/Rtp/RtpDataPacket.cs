@@ -14,7 +14,7 @@ namespace CordSharp.Voice.Rtp
         public byte[] audio;
         public byte[] extensionHeader;
 
-        public RtpDataPacket(ushort sequence, uint timestamp, uint SSRC, byte[] audio, byte[] extensionHeader = null)
+        public RtpDataPacket(ushort sequence, uint timestamp, uint SSRC, byte[] audio, byte[]? extensionHeader = null)
         {
             VersionFlags = 0x80;
             PayloadType = 0x78;

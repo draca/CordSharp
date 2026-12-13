@@ -137,7 +137,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         }
 
         /// <summary>Sends any interaction response</summary>
-        public async ValueTask<bool> RespondAsync(InteractionResponse body, List<Attachment> files = null)
+        public async ValueTask<bool> RespondAsync(InteractionResponse body, List<Attachment>? files = null)
         {
             if (string.IsNullOrEmpty(token) || id == 0)
             {
@@ -164,7 +164,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         ///     instance). Null when the request failed.
         /// </summary>
         public async Task<InteractionCallbackResponse> InteractionResponseWithResultAsync(InteractionResponse body,
-            List<Attachment> files = null)
+            List<Attachment>? files = null)
         {
             if (string.IsNullOrEmpty(token) || id == 0)
             {
@@ -189,9 +189,9 @@ namespace CordSharp.DiscordTypes.RestTypes
         }
 
         /// <param name="files">Attachments created with file data (the Attachment constructors that take a file)</param>
-        public async ValueTask<bool> RespondAsync(string content = null, bool ephemeral = false, Embed embed = null,
-            List<MessageComponent> components = null, List<Attachment> files = null,
-            AllowedMentions allowedMentions = null, Poll poll = null, MessageFlags flags = MessageFlags.None)
+        public async ValueTask<bool> RespondAsync(string? content = null, bool ephemeral = false, Embed? embed = null,
+            List<MessageComponent>? components = null, List<Attachment>? files = null,
+            AllowedMentions? allowedMentions = null, Poll? poll = null, MessageFlags flags = MessageFlags.None)
         {
             if (ephemeral)
             {
@@ -215,8 +215,8 @@ namespace CordSharp.DiscordTypes.RestTypes
         }
 
         /// <summary>For component clicks: edits the message the component is on (UPDATE_MESSAGE)</summary>
-        public async ValueTask<bool> UpdateMessageAsync(string content = null, Embed embed = null,
-            List<MessageComponent> components = null, List<Attachment> files = null, List<Embed> embeds = null)
+        public async ValueTask<bool> UpdateMessageAsync(string? content = null, Embed? embed = null,
+            List<MessageComponent>? components = null, List<Attachment>? files = null, List<Embed>? embeds = null)
         {
             InteractionResponse body = new(InteractionCallbackType.UPDATE_MESSAGE,
                 new InteractionCallbackData(content: content, components: components, embeds: embeds ?? ToList(embed),
@@ -263,9 +263,9 @@ namespace CordSharp.DiscordTypes.RestTypes
             return await RespondAsync(body);
         }
 
-        public async ValueTask<bool> EditOriginalInteractionResponse(string content = null, bool ephemeral = false,
-            Embed embed = null, List<MessageComponent> components = null, List<Attachment> files = null,
-            List<Embed> embeds = null)
+        public async ValueTask<bool> EditOriginalInteractionResponse(string? content = null, bool ephemeral = false,
+            Embed? embed = null, List<MessageComponent>? components = null, List<Attachment>? files = null,
+            List<Embed>? embeds = null)
         {
             Message body = new(content: content, components: components, embeds: embeds ?? ToList(embed),
                 attachments: AttachmentsFor(files));
@@ -293,9 +293,9 @@ namespace CordSharp.DiscordTypes.RestTypes
         ///     a follow-up can be public after an ephemeral deferral and the other way round.
         /// </summary>
         /// <returns>The sent message, null when it failed</returns>
-        public async Task<Message> FollowupAsync(string content = null, bool ephemeral = false, Embed embed = null,
-            List<MessageComponent> components = null, List<Attachment> files = null, List<Embed> embeds = null,
-            AllowedMentions allowedMentions = null, Poll poll = null, MessageFlags flags = MessageFlags.None)
+        public async Task<Message> FollowupAsync(string? content = null, bool ephemeral = false, Embed? embed = null,
+            List<MessageComponent>? components = null, List<Attachment>? files = null, List<Embed>? embeds = null,
+            AllowedMentions? allowedMentions = null, Poll? poll = null, MessageFlags flags = MessageFlags.None)
         {
             if (ephemeral)
             {
@@ -315,8 +315,8 @@ namespace CordSharp.DiscordTypes.RestTypes
             return response.Value;
         }
 
-        public async Task<bool> EditFollowupAsync(ulong messageId, string content = null, Embed embed = null,
-            List<MessageComponent> components = null, List<Attachment> files = null, List<Embed> embeds = null)
+        public async Task<bool> EditFollowupAsync(ulong messageId, string? content = null, Embed? embed = null,
+            List<MessageComponent>? components = null, List<Attachment>? files = null, List<Embed>? embeds = null)
         {
             Message body = new(content: content, components: components, embeds: embeds ?? ToList(embed),
                 attachments: AttachmentsFor(files));

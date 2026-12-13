@@ -75,7 +75,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public int? rate_limit_per_user;
 
-        public ForumPostCreate(string name, Message message, List<ulong> applied_tags = null)
+        public ForumPostCreate(string name, Message message, List<ulong>? applied_tags = null)
         {
             this.name = name;
             this.message = message;

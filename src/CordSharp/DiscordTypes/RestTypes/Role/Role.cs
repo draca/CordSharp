@@ -19,8 +19,8 @@ namespace CordSharp.DiscordTypes.RestTypes
         public int position;
         public string unicode_emoji;
 
-        public Role(string name, ulong id = 0, int color = 0, bool hoist = false, string icon = null,
-            string unicode_emoji = null, int position = 1, string permissions = "0", bool managed = false,
+        public Role(string name, ulong id = 0, int color = 0, bool hoist = false, string? icon = null,
+            string? unicode_emoji = null, int position = 1, string permissions = "0", bool managed = false,
             bool mentionable = true, int flags = 0)
         {
             this.id = id;

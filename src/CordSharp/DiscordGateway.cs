@@ -21,7 +21,7 @@ namespace CordSharp
         private ClientWebSocket clientWebSocket = new();
 
         public DiscordGateway(IDiscordClient client, IDiscordLogger logger,
-            EventHandler<WebSocketCloseStatus> disconnectCallback)
+            EventHandler<WebSocketCloseStatus>? disconnectCallback)
         {
             this.logger = logger;
             this.client = client;

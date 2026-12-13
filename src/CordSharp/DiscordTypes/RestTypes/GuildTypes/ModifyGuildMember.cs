@@ -24,7 +24,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonConverter(typeof(SnowflakeListConverter))] [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public List<ulong> roles;
 
-        public ModifyGuildMember(string nick = null, List<ulong> roles = null, bool? mute = null, bool? deaf = null,
+        public ModifyGuildMember(string? nick = null, List<ulong>? roles = null, bool? mute = null, bool? deaf = null,
             ulong? channel_id = null, DateTime? communication_disabled_until = null)
         {
             this.nick = nick;

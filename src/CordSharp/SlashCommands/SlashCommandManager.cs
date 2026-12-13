@@ -223,7 +223,7 @@ namespace CordSharp.SlashCommands
         }
 
         public void AddGlobalCommand(string name, string description, List<SlashCommandOption> options,
-            Func<SlashCommandData, Task> func, string module, List<InteractionContextTypes> allowedContexts = null)
+            Func<SlashCommandData, Task> func, string module, List<InteractionContextTypes>? allowedContexts = null)
         {
             SlashCommandContext slashCommandContext;
             lock (lockobj)
@@ -239,7 +239,7 @@ namespace CordSharp.SlashCommands
         }
 
         public void AddGlobalSubCommand(SlashSubCommandContext context, Func<SlashCommandData, Task> func,
-            string module, bool publishOnDiscord = true, List<InteractionContextTypes> allowedContexts = null)
+            string module, bool publishOnDiscord = true, List<InteractionContextTypes>? allowedContexts = null)
         {
             SlashCommandContext slashCommandContext = null;
             lock (lockobj)

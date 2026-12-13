@@ -43,7 +43,7 @@ namespace CordSharp.DiscordTypes.RestTypes
         [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
         public string username;
 
-        public WebhookMessage(string content = null) : base(content: content)
+        public WebhookMessage(string? content = null) : base(content: content)
         {
         }
     }

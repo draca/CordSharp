@@ -76,15 +76,15 @@ namespace CordSharp.SlashCommands
             GuildId = arg.guild_id != 0 ? arg.guild_id : arg.channel?.guild_id ?? 0;
         }
 
-        public Task RespondAsync(string message = null, bool ephemeral = false,
-            MessageComponent components = null, Embed embed = null)
+        public Task RespondAsync(string? message = null, bool ephemeral = false,
+            MessageComponent? components = null, Embed? embed = null)
         {
             return RespondAsync(message, ephemeral, components == null ? null : [components], embed);
         }
 
         /// <summary>A response with several component rows</summary>
         public async Task RespondAsync(string message, bool ephemeral, List<MessageComponent> componentsList,
-            Embed embed = null)
+            Embed? embed = null)
         {
             if (arg != null)
             {
@@ -132,8 +132,8 @@ namespace CordSharp.SlashCommands
             }
         }
 
-        public async Task FollowupAsync(string message = null, bool ephemeral = true,
-            List<MessageComponent> components = null, Embed embed = null)
+        public async Task FollowupAsync(string? message = null, bool ephemeral = true,
+            List<MessageComponent>? components = null, Embed? embed = null)
         {
             if (arg != null)
             {

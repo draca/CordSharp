@@ -14,7 +14,7 @@ namespace CordSharp.SlashCommands
         public List<SlashSubCommandContext> subCommands;
 
         public SlashCommandContext(ulong guildId, string module, string description,
-            List<InteractionContextTypes> allowedContexts = null)
+            List<InteractionContextTypes>? allowedContexts = null)
         {
             this.module = module;
             name = module.ToLower();

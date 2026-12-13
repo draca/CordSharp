@@ -186,8 +186,8 @@ namespace CordSharp
         ///     bot and not per connection.
         /// </param>
         /// <param name="sharedCommands">Command registry to use instead of a new one, so a command added once runs on every shard</param>
-        internal DiscordClient(string token, IDiscordLogger logger, uint messagesToCache, HttpMessageHandler httpHandler,
-            DiscordRest sharedRest = null, SlashCommandManager sharedCommands = null)
+        internal DiscordClient(string token, IDiscordLogger? logger, uint messagesToCache, HttpMessageHandler? httpHandler,
+            DiscordRest? sharedRest = null, SlashCommandManager? sharedCommands = null)
         {
             this.token = token;
             this.logger = logger ?? NullDiscordLogger.Instance;
@@ -435,7 +435,7 @@ namespace CordSharp
         /// <param name="name">The handler method, for the log when it fails</param>
         /// <param name="apply">Updates the cache before the handlers run, false skips the handlers (nothing changed)</param>
         private void On<T>(DiscordEventTypes type, string name, Func<ClientHandler, T, Task> call,
-            Func<T, bool> apply = null) where T : class
+            Func<T, bool>? apply = null) where T : class
         {
             On<T>(type, payload =>
             {
@@ -579,7 +579,7 @@ namespace CordSharp
             state.SetState(ClientState.Disconnected);
         }
 
-        internal void HandleDisconnect(object sender, WebSocketCloseStatus closeStatus)
+        internal void HandleDisconnect(object? sender, WebSocketCloseStatus closeStatus)
         {
             int closeCode = (int)closeStatus;
             _ = logger.WriteLog($"HandleDisconnect close code {closeCode}", LogLevel.Debug);
@@ -774,7 +774,7 @@ namespace CordSharp
         }
 
         /// <summary>Sets the bot's status and, optionally, an activity (e.g. <see cref="Activity.CustomStatus" />)</summary>
-        public bool SetPresence(StatusTypes status, Activity activity = null)
+        public bool SetPresence(StatusTypes status, Activity? activity = null)
         {
             _ = logger.WriteLog($"SendPresence {status} {activity?.name}", LogLevel.Debug);
             GatewayPacketD<Presence> presencePacket = new();
@@ -836,8 +836,8 @@ namespace CordSharp
         /// </summary>
         /// <param name="query">Username prefix, "" with limit 0 for all members</param>
         /// <param name="userIds">Specific users instead of a query (max 100)</param>
-        public bool RequestGuildMembers(ulong guildId, string query = "", int limit = 0, IEnumerable<ulong> userIds = null,
-            bool presences = false, string nonce = null)
+        public bool RequestGuildMembers(ulong guildId, string query = "", int limit = 0, IEnumerable<ulong>? userIds = null,
+            bool presences = false, string? nonce = null)
         {
             RequestGuildMembers request = new()
             {

@@ -11,7 +11,7 @@ public class RtpPaddingTests
     private static readonly byte[] Key = Enumerable.Range(1, 32).Select(i => (byte)i).ToArray();
 
     /// <summary>An rtpsize packet as a Discord client sends it: clear header, encrypted body, 4 byte nonce</summary>
-    private static byte[] Packet(byte[] body, bool padding, byte[] extension = null)
+    private static byte[] Packet(byte[] body, bool padding, byte[]? extension = null)
     {
         byte flags = (byte)(0x80 | (padding ? 0x20 : 0) | (extension != null ? 0x10 : 0));
         byte[] header = [flags, 0x78, 0, 1, 0, 0, 0, 2, 0, 0, 0, 3];

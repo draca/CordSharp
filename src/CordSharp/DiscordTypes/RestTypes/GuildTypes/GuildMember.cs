@@ -22,8 +22,8 @@ namespace CordSharp.DiscordTypes.RestTypes
 
         public User user;
 
-        public GuildMember(ulong? guild_id = null, User user = null, string nick = null, List<ulong> roles = null,
-            string permissions = null)
+        public GuildMember(ulong? guild_id = null, User? user = null, string? nick = null, List<ulong>? roles = null,
+            string? permissions = null)
         {
             this.guild_id = guild_id;
             this.user = user;

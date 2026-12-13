@@ -157,8 +157,9 @@ await receiver.Commands.UpdateDiscord();
   `LibSodium`, `Opus` and `Gateway`, plus `DiscordGateway`, are `internal`. Still public because the API or the bot uses
   them: `ConcurrentList` (`client.messages`), `StateMachine` (`client.state`), `OpusFrameDecoder`, `EncryptionMode`,
   `Sodium_aead_aes256gcm`. `PublicApiAnalyzers` tracks the rest in `PublicAPI.Unshipped.txt` (RS0016/RS0017 on any
-  change); move it to `PublicAPI.Shipped.txt` with the first release. It also reports RS0026/RS0027 (optional parameters
-  on overloads), left as warnings for now.
+  change); move it to `PublicAPI.Shipped.txt` with the first release. RS0026/RS0027 (optional parameters
+  on overloads) are turned off in `CordSharp.Package.props` (2026-12-13): the overloads are the API's style, and after
+  the first release a new parameter goes in a new overload.
 - **Cancellation.** Done 2026-12-11: every async `DiscordRest` method takes an optional `CancellationToken ct` as its
   last parameter (a test checks new ones do too). The client's own async helpers and `Interaction.RespondAsync` don't yet.
 - **Lifecycle and configuration.** Done 2026-12-11: `CreateAsync(token, DiscordClientOptions, ct)`, `StartAsync(ct)`

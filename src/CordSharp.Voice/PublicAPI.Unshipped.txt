@@ -60,7 +60,7 @@ CordSharp.Voice.Audio.MixResult.Silence = 1 -> CordSharp.Voice.Audio.MixResult
 CordSharp.Voice.Audio.PcmClip
 CordSharp.Voice.Audio.PcmClip.Duration.get -> System.TimeSpan
 CordSharp.Voice.Audio.PcmClip.Name.get -> string!
-CordSharp.Voice.Audio.PcmClip.PcmClip(short[]! samples, string! name = null) -> void
+CordSharp.Voice.Audio.PcmClip.PcmClip(short[]! samples, string? name = null) -> void
 CordSharp.Voice.Audio.PcmClip.Samples.get -> short[]!
 CordSharp.Voice.Audio.PcmClip.SizeBytes.get -> long
 CordSharp.Voice.Audio.PcmClipTrack
@@ -77,7 +77,7 @@ CordSharp.Voice.Audio.PcmPushTrack.PcmPushTrack() -> void
 CordSharp.Voice.Audio.PcmPushTrack.Write(System.ReadOnlySpan<short> samples) -> void
 CordSharp.Voice.Audio.StreamTrack
 CordSharp.Voice.Audio.StreamTrack.Buffered.get -> int
-CordSharp.Voice.Audio.StreamTrack.StreamTrack(System.IO.Stream! stream, System.Action! onFinished = null, int bufferFrames = 150, int prerollFrames = 50, System.TimeSpan? prerollTimeout = null) -> void
+CordSharp.Voice.Audio.StreamTrack.StreamTrack(System.IO.Stream! stream, System.Action? onFinished = null, int bufferFrames = 150, int prerollFrames = 50, System.TimeSpan? prerollTimeout = null) -> void
 CordSharp.Voice.Audio.StreamTrack.Underruns.get -> int
 CordSharp.Voice.Audio.TrackEndedEventArgs
 CordSharp.Voice.Audio.TrackEndedEventArgs.Reason.get -> CordSharp.Voice.Audio.TrackEndReason
@@ -202,7 +202,7 @@ CordSharp.Voice.VoiceSpeakingEventArgs.Ssrc.init -> void
 CordSharp.Voice.VoiceSpeakingEventArgs.UserId.get -> ulong
 CordSharp.Voice.VoiceSpeakingEventArgs.UserId.init -> void
 CordSharp.Voice.VoiceSpeakingEventArgs.VoiceSpeakingEventArgs() -> void
-static CordSharp.Voice.Audio.PcmClip.FromBytes(System.ReadOnlySpan<byte> pcm, string! name = null) -> CordSharp.Voice.Audio.PcmClip!
+static CordSharp.Voice.Audio.PcmClip.FromBytes(System.ReadOnlySpan<byte> pcm, string? name = null) -> CordSharp.Voice.Audio.PcmClip!
 static CordSharp.Voice.Audio.PcmFormat.FramesToTime(long frames) -> System.TimeSpan
 static CordSharp.Voice.Audio.PcmFormat.TimeToFrames(System.TimeSpan time) -> long
 static CordSharp.Voice.Gateway.VoicePacket.Decode(byte[]! packet) -> CordSharp.Voice.Gateway.VoicePacket!
@@ -216,6 +216,6 @@ static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.SodiumMacSize.get -> int
 static CordSharp.Voice.LibSodium.Sodium_aead_aes256gcm.SodiumNonceSize.get -> int
 static CordSharp.Voice.VoiceAvailability.IsAvailable.get -> bool
 static CordSharp.Voice.VoiceAvailability.Problem.get -> string?
-static CordSharp.Voice.VoiceClientExtensions.CreateVoice(this CordSharp.DiscordClient! client, CordSharp.DiscordTypes.RestTypes.Channel! channel, System.EventHandler<System.EventArgs!>! empty, System.EventHandler<System.Net.WebSockets.WebSocketCloseStatus>! playerDc, System.EventHandler<System.EventArgs!>! playerVoiceReady, bool forceRejoin = false, bool receiveAudio = false, CordSharp.Voice.Audio.AudioMixer! mixer = null) -> CordSharp.Voice.VoiceClient!
+static CordSharp.Voice.VoiceClientExtensions.CreateVoice(this CordSharp.DiscordClient! client, CordSharp.DiscordTypes.RestTypes.Channel! channel, System.EventHandler<System.EventArgs!>! empty, System.EventHandler<System.Net.WebSockets.WebSocketCloseStatus>! playerDc, System.EventHandler<System.EventArgs!>! playerVoiceReady, bool forceRejoin = false, bool receiveAudio = false, CordSharp.Voice.Audio.AudioMixer? mixer = null) -> CordSharp.Voice.VoiceClient!
 virtual CordSharp.Voice.Audio.MixerTrack.OnFinished(CordSharp.Voice.Audio.TrackEndReason reason) -> void
 virtual CordSharp.Voice.VoiceClient.OnReceiveAudioChanged(bool receive) -> void
